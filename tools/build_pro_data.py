@@ -361,6 +361,34 @@ def leg_points(T, icao, ref, legs):
     return dedup
 
 
+def missed_leg_list(T, icao, ref, legs):
+    """11/27/26: the coded missed approach, leg by leg (path terminator, turn direction, course,
+    altitude, fix), so the app can fly the missed as the procedure says it — curved turns included."""
+    out = []
+    for lg in legs:
+        leg = {"pt": lg["pt"]}
+        if lg["turn"] in ("L", "R"):
+            leg["turn"] = lg["turn"]
+        if lg["course"] is not None:
+            leg["course"] = round(lg["course"] / 10, 1)  # CIFP courses are tenths of a degree, magnetic
+        if lg["alt1"]:
+            leg["alt"] = lg["alt1"]
+        if lg["fix"]:
+            p = fix_position(T, icao, lg["fix"], lg["fixSec"])
+            if p:
+                e, n = to_local(p[0], p[1], ref)
+                leg["fix"] = {"id": lg["fix"], "e": e, "n": n}
+        # the VOR the leg is flown on (its recommended navaid), so ILS/VOR missed approaches are
+        # flown on the real radio — e.g. "PGY R-336 to DEGLE"
+        nav = lg["vhf"] or (lg["fix"] if lg["fixSec"] == "D " else "")
+        p = T["vhf"].get(nav) if nav else None
+        if p and p[0] is not None:
+            e, n = to_local(p[0], p[1], ref)
+            leg["navaid"] = {"id": nav, "e": e, "n": n}
+        out.append(leg)
+    return out
+
+
 def match_cifp(T, icao, proc):
     """Find the CIFP procedure id for a d-TPP plate (e.g. 'ILS RWY 27' -> 'I27')."""
     letters = {"ILS": "I", "LOC": "L", "RNAV": "RP", "VOR": "VDS"}[proc["type"]]
@@ -390,16 +418,90 @@ def match_cifp(T, icao, proc):
     return best[1] if best else None
 
 
-def build_procedure(T, icao, ref, proc):
-    pid = match_cifp(T, icao, proc)
+# 11/27/26: FALLBACK matcher — only ever used when match_cifp() above finds nothing, so every plate
+# that already matches keeps exactly the same CIFP procedure (Connor's rule: plates that work stay
+# untouched). It never takes an id the main matcher already gave another plate at the same airport.
+FALLBACK_LETTERS = {"ILS": "IL", "LOC": "L", "RNAV": "RP", "VOR": "VDS"}
+
+
+def plate_variant_any(name):
+    """Variant letter from the plate name, ANY letter (the main matcher only reads W-Z),
+    e.g. "ILS V RWY 13R (CONVERGING)" -> V, "RNAV (GPS) Y RWY 27" -> Y."""
+    m = re.search(r"\b([A-Z])\s+(?:OR\s|RWY)", name.upper())
+    return m.group(1) if m else None
+
+
+def norm_rwy(r):
+    """'9L' -> '09L', '9' -> '09' (CIFP always pads; plate names don't)."""
+    if not r:
+        return r
+    m = re.match(r"^(\d{1,2})([LRC]?)$", r)
+    return m.group(1).zfill(2) + m.group(2) if m else r
+
+
+def match_cifp_fallback(T, icao, proc, taken):
+    letters = FALLBACK_LETTERS[proc["type"]]
+    if proc["type"] == "ILS" and "OR LOC" not in proc["name"].upper():
+        letters = "I"  # an ILS-only plate never falls back to a localizer-only procedure
+    rwy = norm_rwy(proc["runway"])
+    var = plate_variant_any(proc["name"]) if rwy else proc["variant"]
+    cands = []  # (rank, pid, variant)
+    for (a, pid) in T["legs"].keys():
+        if a != icao or pid[0] not in letters or pid in taken:
+            continue
+        rest = pid[1:]
+        if rwy:
+            m = re.match(r"^(\d{1,2}[LRC]?)-?([A-Z])?$", rest)
+            if not m:
+                continue
+            if norm_rwy(m.group(1)) != rwy:
+                continue
+            cands.append((letters.index(pid[0]), pid, m.group(2)))
+        else:
+            if any(ch.isdigit() for ch in rest):
+                continue
+            cands.append((letters.index(pid[0]), pid, rest[-1] if rest else None))
+    if not cands:
+        return None
+    exact = sorted(c for c in cands if c[2] == var)
+    if exact:
+        return exact[0][1]
+    # only one coded procedure for this runway (or circling) and the letters don't contradict
+    if len({c[2] for c in cands}) == 1 and (var is None or cands[0][2] is None):
+        return sorted(cands)[0][1]
+    return None
+
+
+def unmatched_reason(T, icao, proc):
+    if icao not in T["apt"]:
+        return "airport not in FAA coded data"
+    ids = [pid for (a, pid) in T["legs"].keys() if a == icao]
+    if not ids:
+        return "no coded approaches at this airport (often military)"
+    letters = FALLBACK_LETTERS[proc["type"]]
+    same = [p for p in ids if p[0] in letters]
+    if not same:
+        return "no coded procedure of this type"
+    if proc["runway"]:
+        rw = norm_rwy(proc["runway"])
+        if not any(norm_rwy((re.match(r"^(\d{1,2}[LRC]?)", p[1:]) or [None, None])[1]) == rw for p in same):
+            return "no coded procedure for this runway"
+    return "naming mismatch"
+
+
+def build_procedure(T, icao, ref, proc, pid=None):
+    if pid is None:
+        pid = match_cifp(T, icao, proc)
     out = {"name": proc["name"], "type": proc["type"], "runway": proc["runway"],
            "pdfs": proc["pdfs"], "amdt": proc["amdt"], "amdtDate": proc["amdtDate"], "flyable": False}
     if not pid:
+        out["unflyableReason"] = "no matching FAA coded procedure"
         return out
     legs = sorted(T["legs"][(icao, pid)], key=lambda l: (l["route"], l["trans"], l["seq"]))
     finals = [l for l in legs if l["route"] != "A"]
     trans = [l for l in legs if l["route"] == "A"]
     if not finals:
+        out["unflyableReason"] = "coded procedure has no final approach"
         return out
     # final approach = legs up to and including the MAP; everything after is the missed approach
     route_key = finals[0]["route"]
@@ -411,6 +513,7 @@ def build_procedure(T, icao, ref, proc):
     final_legs, missed_legs = finals[:map_idx + 1], finals[map_idx + 1:]
     fixes = leg_points(T, icao, ref, final_legs)
     if len(fixes) < 2:
+        out["unflyableReason"] = "fewer than 2 locatable fixes on final"
         return out
 
     rwy = T["rwy"].get((icao, "RW" + proc["runway"])) if proc["runway"] else None
@@ -432,6 +535,7 @@ def build_procedure(T, icao, ref, proc):
     if geo_course is not None:
         course = geo_course
     if course is None:
+        out["unflyableReason"] = "no final approach course"
         return out
 
     vert = next((l["vert"] for l in reversed(final_legs) if l["vert"]), None)
@@ -444,6 +548,7 @@ def build_procedure(T, icao, ref, proc):
         "missed": [{"id": p["id"], "e": p["e"], "n": p["n"], "alt": p["alt"]}
                    for p in leg_points(T, icao, ref, missed_legs) if not p.get("hold")][:4],
         "missedAlt": max([l["alt1"] for l in missed_legs if l["alt1"]] or [0]) or None,
+        "missedLegs": missed_leg_list(T, icao, ref, missed_legs),
     })
     if proc["type"] in ("ILS", "LOC"):
         loc = next((v for (a, _), v in T["loc"].items() if a == icao and v["rwy"] == "RW" + (proc["runway"] or "")), None)
@@ -460,6 +565,7 @@ def build_procedure(T, icao, ref, proc):
         p = T["vhf"].get(nav) if nav else None
         if not p:
             result["flyable"] = False
+            result["unflyableReason"] = "approach VOR not in FAA coded data"
         else:
             ve, vn = to_local(p[0], p[1], ref)
             result["navaid"] = {"id": nav, "e": ve, "n": vn}
@@ -499,18 +605,37 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
     for f in os.listdir(apt_dir):  # last cycle's files
         os.remove(os.path.join(apt_dir, f))
 
-    index, flyable, total = [], 0, 0
+    index, flyable, total, fallback_matched, fallback_flyable = [], 0, 0, 0, 0
+    misses = {}  # (icao, plate name) -> reason, for the debug list
     for icao in sorted(airports):
         a = airports[icao]
         ref = T["apt"].get(icao)
         if not ref or ref["lat"] is None:
             ref = None
+        primary = [match_cifp(T, icao, p) if ref else None for p in a["procs"]]
+        taken = {pid for pid in primary if pid}
         procs = []
-        for p in a["procs"]:
+        for p, pid in zip(a["procs"], primary):
             total += 1
-            bp = build_procedure(T, icao, ref, p) if ref else {
+            used_fallback = False
+            if ref and not pid:
+                pid = match_cifp_fallback(T, icao, p, taken)
+                if pid:
+                    taken.add(pid)
+                    used_fallback = True
+                    fallback_matched += 1
+                    p = dict(p, runway=norm_rwy(p["runway"]))  # so the runway/localizer lookups find it
+            if not pid:
+                misses[(icao, p["name"])] = unmatched_reason(T, icao, p)
+            bp = build_procedure(T, icao, ref, p, pid) if ref else {
                 "name": p["name"], "type": p["type"], "runway": p["runway"], "pdfs": p["pdfs"],
-                "amdt": p["amdt"], "amdtDate": p["amdtDate"], "flyable": False}
+                "amdt": p["amdt"], "amdtDate": p["amdtDate"], "flyable": False,
+                "unflyableReason": "airport not in FAA coded data"}
+            if not pid and ref:
+                bp["unflyableReason"] = misses[(icao, p["name"])]
+            if used_fallback:
+                bp["matchedBy"] = "fallback"
+                fallback_flyable += bp["flyable"]
             flyable += bp["flyable"]
             procs.append(bp)
         doc = {"icao": icao, "faa": a["faa"], "name": a["name"], "city": a["city"], "state": a["state"],
@@ -522,15 +647,19 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
 
     # Debug list (11/15/26): plates that didn't match any CIFP procedure, with the airport's CIFP ids,
     # so naming mismatches can be fixed from the real data.
+    # 11/27/26: every plate that still isn't flyable, with WHY, plus a tally by reason.
     unmatched = []
+    reasons = {}
     for icao in sorted(airports):
         ids = sorted({pid for (a, pid) in T["legs"].keys() if a == icao})
         for p in airports[icao]["procs"]:
-            if not (T["apt"].get(icao) and match_cifp(T, icao, p)):
+            why = misses.get((icao, p["name"])) or ("airport not in FAA coded data" if icao not in T["apt"] else None)
+            if why:
+                reasons[why] = reasons.get(why, 0) + 1
                 unmatched.append({"apt": icao, "name": p["name"], "type": p["type"], "rwy": p["runway"],
-                                  "var": p["variant"], "cifpIds": ids, "hasAirport": icao in T["apt"]})
+                                  "var": p["variant"], "reason": why, "cifpIds": ids, "hasAirport": icao in T["apt"]})
     with open(os.path.join(pro, "unmatched.json"), "w") as fh:
-        json.dump({"count": len(unmatched), "items": unmatched}, fh, separators=(",", ":"))
+        json.dump({"count": len(unmatched), "reasons": reasons, "items": unmatched}, fh, separators=(",", ":"))
 
     with open(os.path.join(pro, "airports.json"), "w") as fh:
         json.dump({"cycle": cycle, "airports": index}, fh, separators=(",", ":"))
@@ -538,7 +667,8 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
             "expires": (eff + dt.timedelta(days=28)).isoformat(),
             "plateBaseURL": f"https://aeronav.faa.gov/d-tpp/{cycle}/",
             "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "airportCount": len(index), "approachCount": total, "flyableCount": flyable}
+            "airportCount": len(index), "approachCount": total, "flyableCount": flyable,
+            "fallbackMatchedCount": fallback_matched, "fallbackFlyableCount": fallback_flyable}
     with open(os.path.join(pro, "meta.json"), "w") as fh:
         json.dump(meta, fh, indent=1)
     print(json.dumps(meta, indent=1))
