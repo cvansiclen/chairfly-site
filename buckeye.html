@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChairFly at the Buckeye Air Fair</title>
+<meta name="description" content="Met ChairFly at the AOPA Fly-In at the Buckeye Air Fair? Get the App Store link emailed to you for your iPad.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChairFly">
+<meta property="og:title" content="ChairFly at the Buckeye Air Fair">
+<meta property="og:description" content="Get ChairFly on your iPad. Drop your email and we'll send you the App Store link.">
+<meta property="og:url" content="https://chairflytrainer.com/buckeye">
+<meta property="og:image" content="https://chairflytrainer.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+  :root {
+    --navy-950: #070c28; --navy-900: #0e1951; --navy-800: #182869; --navy-700: #24357f;
+    --paper: #f6f4ef; --amber: #e8a33d; --amber-dim: #c98a2b;
+    --hairline-dark: rgba(246, 244, 239, 0.18);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: var(--navy-900); color: var(--paper);
+    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.55; -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--amber); }
+  .hero { position: relative; height: 580px; overflow: hidden; background: #2dadd0; }
+  .hero svg.land { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; }
+  .hero .inner { position: relative; z-index: 2; max-width: 520px; margin: 0 auto; padding: 24px 22px 0; text-align: center; }
+  .hero .top { justify-content: center; }
+  .hero .kicker { margin: 26px 0 6px; font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: #ffffff; text-shadow: 0 1px 2px rgba(7,12,40,0.35); }
+  .hero .flyin { display: block; width: min(330px, 86%); margin: 0 auto; filter: drop-shadow(0 2px 3px rgba(7,12,40,0.25)); }
+  .streak { animation: drift 9s linear infinite; }
+  @keyframes drift { from { transform: translateX(-60px); } to { transform: translateX(460px); } }
+  .plane { position: absolute; z-index: 1; top: 392px; left: -80px; width: 58px; animation: fly 15s linear infinite; }
+  @keyframes fly { from { transform: translateX(0) translateY(0); } 50% { transform: translateX(55vw) translateY(-10px); } to { transform: translateX(calc(100vw + 160px)) translateY(0); } }
+  @media (prefers-reduced-motion: reduce) { .plane, .streak { animation: none; } .plane { left: 68%; } }
+  body { background: #b3240f; }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 30px 22px 48px; }
+  .top { display: flex; align-items: center; gap: 14px; }
+  .top img { width: 56px; height: 56px; border-radius: 13px; box-shadow: 0 8px 20px -8px rgba(7,12,40,0.6); }
+  .top .brand { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.6rem; letter-spacing: 0.02em; color: #ffffff; text-shadow: 0 1px 2px rgba(7,12,40,0.3); }
+  h1 {
+    margin: 0; font-family: "Big Shoulders Display", "Arial Narrow", sans-serif; font-weight: 800; color: #ffffff;
+    text-transform: uppercase; font-size: clamp(2.6rem, 11vw, 3.6rem); line-height: 0.95; text-wrap: balance;
+  }
+  h1 span { color: #ffd27a; }
+  .lede { margin: 14px 0 0; font-size: 1.05rem; color: #ffffff; }
+  .card {
+    margin-top: 24px; background: #ffffff; color: var(--navy-900);
+    border-radius: 14px; padding: 22px; box-shadow: 0 18px 40px -20px rgba(60,8,0,0.6);
+  }
+  label.field { display: block; font-family: "IBM Plex Mono", monospace; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: #454b63; margin: 0 0 6px; }
+  input[type="email"] {
+    width: 100%; font: inherit; font-size: 1.05rem; color: var(--navy-900);
+    background: #f3f7fa; border: 1.5px solid #c9d3df; border-radius: 8px;
+    padding: 14px 14px; margin-bottom: 16px; outline: none;
+  }
+  input:focus { border-color: #2dadd0; background: #ffffff; }
+  .check { display: flex; gap: 12px; align-items: flex-start; font-size: 0.95rem; color: #2b3150; margin: 2px 0 20px; cursor: pointer; }
+  .check input { width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--navy-900); flex: none; }
+  .btn {
+    display: block; width: 100%; font: inherit; font-weight: 700; font-size: 1.05rem;
+    background: var(--navy-900); color: #ffffff; border: 0; border-radius: 8px;
+    padding: 16px 20px; cursor: pointer; min-height: 52px;
+  }
+  .btn:hover { background: var(--navy-700); }
+  .btn:disabled { opacity: 0.6; cursor: default; }
+  .btn-ghost { background: transparent; color: var(--navy-900); border: 1.5px solid #c9d3df; margin-top: 12px; }
+  .btn-ghost:hover { background: #f3f7fa; }
+  .done { display: none; text-align: center; padding: 8px 0; }
+  .done h2 { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 2rem; margin: 0 0 6px; color: #d9361a; }
+  .done p { margin: 0 0 6px; color: #2b3150; }
+  .card.sent form { display: none; }
+  .card.sent .done { display: block; }
+  .paper-note { display: none; margin: 0 0 16px; font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; color: #d9361a; }
+  .paper .paper-note { display: block; }
+  .alt { margin-top: 26px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .alt p { margin: 0; font-size: 0.95rem; color: #ffffff; flex: 1 1 200px; }
+  .alt img { height: 44px; display: block; }
+  .show { margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.3); color: #ffffff; }
+  .show h3 { margin: 0 0 8px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 1.5rem; color: #ffd27a; }
+  .show p { margin: 0 0 10px; }
+  .meta { font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; letter-spacing: 0.04em; color: rgba(255,255,255,0.85); }
+  footer { margin-top: 36px; font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; display: flex; gap: 16px; flex-wrap: wrap; }
+  footer a { color: rgba(255,255,255,0.85); text-decoration: none; }
+  footer a:hover { color: #ffffff; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="land" viewBox="0 0 400 580" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#ffffff" opacity="0.55">
+      <ellipse cx="60" cy="300" rx="70" ry="22"></ellipse><ellipse cx="110" cy="286" rx="46" ry="24"></ellipse>
+      <ellipse cx="330" cy="250" rx="80" ry="20"></ellipse><ellipse cx="300" cy="238" rx="40" ry="20"></ellipse>
+    </g>
+    <g fill="#7fd0e6">
+                  <rect class="streak" x="40" y="408" width="110" height="3" rx="1.5" style="animation-delay:-7s"></rect>
+    </g>
+    <path d="M0 470 L30 446 L58 458 L86 430 L118 452 L150 424 L178 444 L206 418 L240 446 L270 428 L300 450 L330 426 L364 448 L400 432 L400 580 L0 580 Z" fill="#e8331a"></path>
+    <path d="M150 424 L170 470 L140 500 Z M270 428 L300 475 L262 492 Z M86 430 L100 470 L70 486 Z" fill="#c8240f" opacity="0.7"></path>
+    <path d="M0 505 L70 490 L140 502 L210 486 L290 500 L360 488 L400 496 L400 580 L0 580 Z" fill="#fd5c14"></path>
+    <path d="M0 536 L120 528 L240 534 L400 526 L400 580 L0 580 Z" fill="#ff7a22"></path>
+    <path d="M0 562 L90 556 L200 563 L310 555 L400 560 L400 580 L0 580 Z" fill="#b3240f"></path>
+    <g fill="#ffffff">
+      <rect x="36" y="500" width="8" height="40" rx="4"></rect>
+      <rect x="25" y="510" width="6" height="16" rx="3"></rect><rect x="25" y="522" width="13" height="5"></rect>
+      <rect x="47" y="505" width="6" height="18" rx="3"></rect><rect x="42" y="518" width="11" height="5"></rect>
+      <rect x="358" y="508" width="7" height="32" rx="3.5"></rect>
+      <rect x="368" y="514" width="5" height="14" rx="2.5"></rect><rect x="362" y="524" width="11" height="4"></rect>
+    </g>
+  </svg>
+  <svg class="plane" viewBox="0 0 60 24" aria-hidden="true"><path fill="#8c1e14" d="M2 12 L52 9 L58 12 L52 15 L6 16 Z M24 11 L32 11 L36 2 L30 2 Z M5 12 L0 3 L5 3 L12 11 Z M24 14 L28 22 L32 22 L31 14 Z"></path></svg>
+  <div class="inner">
+    <a class="top" href="/" style="text-decoration:none;color:inherit">
+      <img src="/chairfly-logo.png" alt="">
+      <span class="brand">ChairFly</span>
+    </a>
+    <p class="kicker">Proudly exhibiting at the</p>
+    <img class="flyin" src="/aopa-flyin-buckeye.webp" alt="AOPA Fly-In at the Buckeye Air Fair, Buckeye, AZ (BXK), February 26 to 28">
+  </div>
+</header>
+
+<main class="wrap" id="page">
+  <h1>Glad you <span>flew by.</span></h1>
+  <p class="lede">Drop your email and ChairFly will send you the App Store link, so it's waiting when you pick up your iPad.</p>
+
+  <div class="card" id="card">
+    <form id="buckeye-form" name="buckeye-list" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="buckeye-list">
+      <input type="hidden" name="source" id="source" value="buckeye-2027-booth">
+      <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+      <p class="paper-note">Paper sign-up entry mode</p>
+
+      <label class="field" for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+
+      <label class="check">
+        <input type="checkbox" name="updates" value="yes" id="updates">
+        <span>Send me ChairFly news and updates, too.</span>
+      </label>
+
+      <button type="submit" class="btn" id="submit">Email me the link</button>
+    </form>
+
+    <div class="done" role="status" aria-live="polite">
+      <h2>You're all set</h2>
+      <p>The App Store link will land in your inbox in a minute or two. Open it on your iPad.</p>
+      <button type="button" class="btn btn-ghost" id="another">Add another email</button>
+    </div>
+  </div>
+
+  <div class="alt">
+    <p>Already holding your iPad? Grab it straight from the App Store.</p>
+    <a href="https://apps.apple.com/app/chairfly/id6805243067"><img src="/app-store-badge.svg" alt="Download on the App Store"></a>
+  </div>
+
+  <section class="show">
+    <h3>iPad exclusive</h3>
+    <p>Tilt your iPad to fly, scan your instruments, and get your reps on the ground. ChairFly Pro puts published FAA approaches in your hands, including the RNAV (GPS) RWY 17 right here at Buckeye.</p>
+    <p class="meta">Buckeye Municipal (BXK) · Buckeye, AZ · Feb 26–28, 2027</p>
+  </section>
+
+  <footer>
+    <a href="/">chairflytrainer.com</a>
+    <a href="/pro">ChairFly Pro</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/support.html">Support</a>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var paper = params.has('paper');
+  if (paper) {
+    document.getElementById('page').classList.add('paper');
+    document.getElementById('source').value = 'buckeye-2027-paper';
+  }
+
+  var form = document.getElementById('buckeye-form');
+  var card = document.getElementById('card');
+  var btn = document.getElementById('submit');
+
+  function post(data) {
+    return fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(data).toString()
+    });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    btn.disabled = true;
+    var email = form.email.value.trim();
+    // 1) Save to the Buckeye list (name, opt-in, source).
+    // 2) Send through the existing "ipad-link" form, which emails the App Store link.
+    Promise.allSettled([
+      post(new FormData(form)),
+      post({ 'form-name': 'ipad-link', email: email })
+    ]).finally(function () {
+      card.classList.add('sent');
+      form.reset();
+      if (paper) document.getElementById('source').value = 'buckeye-2027-paper';
+      btn.disabled = false;
+    });
+  });
+
+  document.getElementById('another').addEventListener('click', function () {
+    card.classList.remove('sent');
+    form.email.focus();
+  });
+})();
+</script>
+</body>
+</html>

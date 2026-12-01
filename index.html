@@ -891,6 +891,33 @@
   .pro-band .go{display:inline-flex;align-items:center;gap:10px;background:#ffd24a;color:#000;text-decoration:none;font:700 15px Inter,sans-serif;letter-spacing:.02em;padding:16px 26px;border-radius:12px;white-space:nowrap;transition:transform .15s}
   .pro-band .go:hover{transform:translateX(3px)}
   @media(max-width:480px){.pro-band .wm{font-size:18px}.pro-band .go{width:100%;justify-content:center}}
+
+  /* ---------- BUCKEYE AIR FAIR BAND ---------- */
+  section.buckeye-band{padding:0}
+  .buckeye-band{position:relative;overflow:hidden;background:#2dadd0;height:270px}
+  .buckeye-band a.bb-link{position:absolute;inset:0;display:block;text-decoration:none;color:#fff}
+  .bb-land{position:absolute;left:0;bottom:0;width:100%;height:64px}
+  .bb-cloud{position:absolute;background:rgba(255,255,255,.55);border-radius:999px}
+  .bb-tow{position:absolute;top:44px;left:50%;display:flex;align-items:center;transform:translateX(120vw)}
+  .bb-plane{width:64px;height:auto;flex:none}
+  .bb-rope{width:46px;height:2px;background:#8c1e14;flex:none;margin:0 -2px}
+  .bb-banner{background:#fff;color:#b3240f;border:3px solid #8c1e14;border-radius:4px;padding:10px 18px;font:800 clamp(22px,5.6vw,34px)/1 "Big Shoulders Display",sans-serif;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;transform-origin:left center}
+  .bb-sub{position:absolute;left:0;right:0;top:118px;text-align:center;font:500 13px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;color:#fff;text-shadow:0 1px 2px rgba(7,12,40,.35);opacity:0;transition:opacity .6s ease .2s;padding:0 16px}
+  .bb-sub b{display:inline-block;margin-top:12px;background:#fff;color:#b3240f;font:700 15px/1 "IBM Plex Sans",sans-serif;letter-spacing:0;text-shadow:none;padding:11px 18px;border-radius:999px;box-shadow:0 6px 14px -8px rgba(7,12,40,.5)}
+  .buckeye-band.go .bb-tow{animation:bbIn 2.6s cubic-bezier(.2,.7,.25,1) forwards}
+  .buckeye-band.go .bb-plane,.buckeye-band.go .bb-rope{animation:bbOff 2.4s ease-in 3s forwards}
+  .buckeye-band.go .bb-banner{animation:bbWave 2.8s ease-in-out 2.6s infinite alternate}
+  .buckeye-band.go .bb-sub{opacity:1;transition-delay:2.2s}
+  @keyframes bbIn{from{transform:translateX(120vw)}to{transform:translateX(calc(-1 * var(--bb-center,50%)))}}
+  @keyframes bbOff{0%{transform:translateX(0);opacity:1}85%{opacity:1}100%{transform:translateX(-120vw);opacity:0}}
+  @keyframes bbWave{from{transform:skewY(-1deg)}to{transform:skewY(1deg)}}
+  .buckeye-band a.bb-link:hover .bb-banner{background:#fff6e6}
+  @media (prefers-reduced-motion:reduce){
+    .bb-tow,.buckeye-band.go .bb-tow{animation:none;transform:translateX(calc(-1 * var(--bb-center,50%)))}
+    .bb-plane,.bb-rope{visibility:hidden}
+    .bb-sub{opacity:1}
+    .buckeye-band.go .bb-banner{animation:none}
+  }
 </style>
 
 </head>
@@ -1059,6 +1086,24 @@
       </div>
       <a class="go" href="/pro">Check it out &rarr;</a>
     </div>
+  </section>
+
+  <section class="buckeye-band" id="buckeye-band" aria-label="ChairFly at the AOPA Fly-In, Buckeye Air Fair">
+    <a class="bb-link" href="/buckeye">
+      <span class="bb-cloud" style="width:90px;height:24px;left:5%;top:18px"></span>
+      <span class="bb-cloud" style="width:110px;height:28px;right:8%;top:30px"></span>
+      <svg class="bb-land" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 38 L30 18 L58 30 L90 6 L120 26 L150 2 L182 24 L214 8 L246 28 L276 10 L306 30 L338 6 L370 26 L400 14 L400 80 L0 80 Z" fill="#e8331a"></path>
+        <path d="M0 56 L80 44 L160 54 L240 42 L320 52 L400 44 L400 80 L0 80 Z" fill="#fd5c14"></path>
+        <path d="M0 70 L130 64 L260 70 L400 63 L400 80 L0 80 Z" fill="#ff7a22"></path>
+      </svg>
+      <div class="bb-tow" id="bb-tow">
+        <svg class="bb-plane" viewBox="0 0 60 24" aria-hidden="true"><g transform="translate(60,0) scale(-1,1)"><path fill="#8c1e14" d="M2 12 L52 9 L58 12 L52 15 L6 16 Z M24 11 L32 11 L36 2 L30 2 Z M5 12 L0 3 L5 3 L12 11 Z M24 14 L28 22 L32 22 L31 14 Z"></path></g></svg>
+        <span class="bb-rope"></span>
+        <span class="bb-banner" id="bb-banner">See you at Buckeye!</span>
+      </div>
+      <p class="bb-sub">AOPA Fly-In at the Buckeye Air Fair &middot; Feb 26&ndash;28, 2027 &middot; BXK<br><b>Come fly ChairFly at our display &rarr;</b></p>
+    </a>
   </section>
 
   <section id="who-its-for">
@@ -1431,6 +1476,25 @@
     var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(paint, 60); }, { passive: true });
     window.addEventListener('resize', paint); paint();
   });
+})();
+</script>
+
+<script>
+(function () {
+  var band = document.getElementById('buckeye-band');
+  if (!band) return;
+  var tow = document.getElementById('bb-tow'), banner = document.getElementById('bb-banner');
+  function center() {
+    // park the banner (not the plane) in the middle of the band
+    var offset = tow.offsetWidth - banner.offsetWidth / 2;
+    tow.style.setProperty('--bb-center', offset + 'px');
+  }
+  center(); window.addEventListener('resize', center);
+  if (!('IntersectionObserver' in window)) { band.classList.add('go'); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { band.classList.add('go'); io.disconnect(); } });
+  }, { threshold: 0.5 });
+  io.observe(band);
 })();
 </script>
 </body>
