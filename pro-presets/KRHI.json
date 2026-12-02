@@ -1,0 +1,165 @@
+{
+ "ILS OR LOC RWY 09": {
+  "type": "ILS",
+  "runway": "09",
+  "finalCourse": 91.2,
+  "threshold": {
+   "e": -0.839,
+   "n": 0.008,
+   "elev": 1623,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "ARSHA+4",
+    "e": -10.387,
+    "n": 0.217,
+    "alt": 3500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ARSHA",
+    "e": -6.388,
+    "n": 0.126,
+    "alt": 3500,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ZINGI",
+    "e": -2.732,
+    "n": 0.049,
+    "alt": 2180,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW09",
+    "e": -0.839,
+    "n": 0.008,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ARSHA",
+    "e": -6.388,
+    "n": 0.126,
+    "alt": 3500
+   }
+  ],
+  "missedAlt": 3500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 91.0,
+    "alt": 2100
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "ARSHA",
+     "e": -6.388,
+     "n": 0.126
+    },
+    "alt": 3500
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 91.0,
+    "fix": {
+     "id": "ARSHA",
+     "e": -6.388,
+     "n": 0.126
+    },
+    "alt": 3500
+   }
+  ],
+  "missedText": "Climb to 2100 then climbing right turn to 3500 direct ARSHA LOM/RHI VOR/DME 6.8 DME and hold, continue climb-in-hold to 3500.",
+  "minimums": [
+   {
+    "label": "S-ILS 9",
+    "kind": "ILS",
+    "altitudeFt": 1823,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF or DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 9 ZINGI",
+    "kind": "LOC",
+    "altitudeFt": 2040,
+    "heightFt": 417,
+    "visibility": "\u00bd SM",
+    "note": "With ZINGI (DME from RHI)."
+   },
+   {
+    "label": "S-LOC 9",
+    "kind": "LOC",
+    "altitudeFt": 2180,
+    "heightFt": 557,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215b)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2180,
+    "heightFt": 557,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 2260-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.446,
+   "n": -0.021
+  },
+  "circleRunways": [
+   "9",
+   "27",
+   "15",
+   "33"
+  ],
+  "transitions": [
+   {
+    "id": "RHI",
+    "fixes": [
+     {
+      "id": "RHI",
+      "e": 0.38,
+      "n": 0.154,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "ARSHA",
+      "e": -6.388,
+      "n": 0.126,
+      "alt": 3500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "8F",
+  "name": "ILS OR LOC RWY 09",
+  "pdfs": [
+   "05085IL9.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

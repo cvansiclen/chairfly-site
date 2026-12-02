@@ -1,0 +1,167 @@
+{
+ "LOC RWY 11": {
+  "type": "LOC",
+  "runway": "11",
+  "finalCourse": 110.2,
+  "threshold": {
+   "e": -0.367,
+   "n": 0.185,
+   "elev": 482,
+   "tch": 45
+  },
+  "gpaDeg": 3.03,
+  "fixes": [
+   {
+    "id": "ALAKE",
+    "e": -13.465,
+    "n": 4.979,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "LYMON",
+    "e": -4.657,
+    "n": 1.761,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.367,
+    "n": 0.185,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ALAKE",
+    "e": -13.465,
+    "n": 4.979,
+    "alt": 2400
+   }
+  ],
+  "missedAlt": 2400,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 290.0,
+    "alt": 2400
+   },
+   {
+    "pt": "CF",
+    "course": 173.0,
+    "fix": {
+     "id": "ALAKE",
+     "e": -13.465,
+     "n": 4.979
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "BIB",
+     "e": -13.652,
+     "n": 12.643
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 290.0,
+    "fix": {
+     "id": "ALAKE",
+     "e": -13.465,
+     "n": 4.979
+    },
+    "alt": 2400
+   }
+  ],
+  "missedText": "Climbing right turn to 2400 on heading 290\u00b0 and BIB VORTAC R-173 to ALAKE INT/I-LZW 14.8 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-11",
+    "kind": "LOC",
+    "altitudeFt": 920,
+    "heightFt": 438,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u00bc)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 920,
+    "heightFt": 438,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 940-1)."
+   }
+  ],
+  "localizer": {
+   "id": "I-LZW",
+   "e": 0.367,
+   "n": -0.133
+  },
+  "circleRunways": [
+   "11",
+   "29",
+   "4",
+   "22"
+  ],
+  "transitions": [
+   {
+    "id": "BIB",
+    "fixes": [
+     {
+      "id": "BIB",
+      "e": -13.652,
+      "n": 12.643,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "ALAKE",
+      "e": -13.465,
+      "n": 4.979,
+      "alt": 2100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ENL",
+    "fixes": [
+     {
+      "id": "ENL",
+      "e": -46.88,
+      "n": -15.678,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "ALAKE",
+      "e": -13.465,
+      "n": 4.979,
+      "alt": 2600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "7",
+  "name": "LOC RWY 11",
+  "pdfs": [
+   "05428L11.PDF"
+  ],
+  "amdtDate": "05/19/2022",
+  "flyable": true
+ }
+}

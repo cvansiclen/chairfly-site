@@ -1,0 +1,298 @@
+{
+ "ILS OR LOC RWY 04": {
+  "type": "ILS",
+  "runway": "04",
+  "finalCourse": 42.5,
+  "threshold": {
+   "e": -0.417,
+   "n": -0.456,
+   "elev": 592,
+   "tch": 56
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HUSKK+4",
+    "e": -6.569,
+    "n": -7.171,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HUSKK",
+    "e": -3.867,
+    "n": -4.222,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW04",
+    "e": -0.417,
+    "n": -0.456,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HUSKK",
+    "e": -3.867,
+    "n": -4.222,
+    "alt": 2300
+   }
+  ],
+  "missedAlt": 2300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 43.0,
+    "alt": 1500
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "HUSKK",
+     "e": -3.867,
+     "n": -4.222
+    },
+    "alt": 2300
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 43.0,
+    "fix": {
+     "id": "HUSKK",
+     "e": -3.867,
+     "n": -4.222
+    },
+    "alt": 2300
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing left turn to 2300 direct HUSKK LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 4",
+    "kind": "ILS",
+    "altitudeFt": 792,
+    "heightFt": 200,
+    "visibility": "RVR 2400",
+    "note": "ADF required. Pro starts you in the hold-in-lieu at HUSKK."
+   },
+   {
+    "label": "S-LOC 4",
+    "kind": "LOC",
+    "altitudeFt": 1020,
+    "heightFt": 428,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013D RVR 4000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1040,
+    "heightFt": 442,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1100-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.587,
+   "n": 0.639
+  },
+  "towerName": "Springfield Tower",
+  "towerFreq": "121.3",
+  "circleRunways": [
+   "4",
+   "22",
+   "13",
+   "31"
+  ],
+  "transitions": [
+   {
+    "id": "SPI",
+    "fixes": [
+     {
+      "id": "SPI",
+      "e": -0.013,
+      "n": -0.292,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "HUSKK",
+      "e": -3.867,
+      "n": -4.222,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "25H",
+  "name": "ILS OR LOC RWY 04",
+  "pdfs": [
+   "00518IL4.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "ILS OR LOC RWY 31": {
+  "type": "ILS",
+  "runway": "31",
+  "finalCourse": 307.7,
+  "threshold": {
+   "e": 0.452,
+   "n": -0.403,
+   "elev": 590,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "CALDE+4",
+    "e": 6.985,
+    "n": -5.456,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CALDE",
+    "e": 3.82,
+    "n": -3.01,
+    "alt": 2100,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW31",
+    "e": 0.452,
+    "n": -0.403,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CALDE",
+    "e": 3.82,
+    "n": -3.01,
+    "alt": 3100
+   }
+  ],
+  "missedAlt": 3100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 308.0,
+    "alt": 1700
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "CALDE",
+     "e": 3.82,
+     "n": -3.01
+    },
+    "alt": 3100
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 308.0,
+    "fix": {
+     "id": "CALDE",
+     "e": 3.82,
+     "n": -3.01
+    },
+    "alt": 3100
+   }
+  ],
+  "missedText": "Climb to 1700 then climbing left turn to 3100 direct CALDE LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 31",
+    "kind": "ILS",
+    "altitudeFt": 790,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF or DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 31",
+    "kind": "LOC",
+    "altitudeFt": 1200,
+    "heightFt": 610,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C 1\u215c)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1200,
+    "heightFt": 602,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.644,
+   "n": 0.444
+  },
+  "towerName": "Springfield Tower",
+  "towerFreq": "121.3",
+  "circleRunways": [
+   "31",
+   "13",
+   "4",
+   "22"
+  ],
+  "transitions": [
+   {
+    "id": "SPI",
+    "fixes": [
+     {
+      "id": "SPI",
+      "e": -0.013,
+      "n": -0.292,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CALDE",
+      "e": 3.82,
+      "n": -3.01,
+      "alt": 2600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2D",
+  "name": "ILS OR LOC RWY 31",
+  "pdfs": [
+   "00518IL31.PDF"
+  ],
+  "amdtDate": "09/03/2026",
+  "flyable": true
+ }
+}

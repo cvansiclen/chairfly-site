@@ -1,0 +1,185 @@
+{
+ "RNAV (GPS) U RWY 28R": {
+  "type": "RNAV",
+  "runway": "28R",
+  "finalCourse": 277.9,
+  "threshold": {
+   "e": 0.871,
+   "n": -0.085,
+   "elev": 13,
+   "tch": 68
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "JANYY",
+    "e": 9.932,
+    "n": -1.357,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RAACL",
+    "e": 6.208,
+    "n": -0.821,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "SHLTN",
+    "e": 3.442,
+    "n": -0.506,
+    "alt": 914,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "SAPPP",
+    "e": 1.84,
+    "n": -0.325,
+    "alt": 399,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW28R",
+    "e": 0.871,
+    "n": -0.085,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "VIKYU",
+    "e": -11.556,
+    "n": 2.975,
+    "alt": 3200
+   }
+  ],
+  "missedAlt": 3200,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 284.0,
+    "alt": 3200
+   },
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "VIKYU",
+     "e": -11.556,
+     "n": 2.975
+    },
+    "alt": 3200
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 104.0,
+    "fix": {
+     "id": "VIKYU",
+     "e": -11.556,
+     "n": 2.975
+    },
+    "alt": 3200
+   }
+  ],
+  "missedText": "Continue on the depicted track to Rwy 28R. From Rwy 28R, climb to 3200 direct VIKYU and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 914,
+    "heightFt": 901,
+    "visibility": "3 SM",
+    "note": "Cross SHLTN, then fly visual to the airport along the depicted track to Rwy 28R. Radar required."
+   }
+  ],
+  "towerName": "San Francisco Tower",
+  "towerFreq": "120.5",
+  "transitions": [
+   {
+    "id": "ARCHI",
+    "fixes": [
+     {
+      "id": "ARCHI",
+      "e": 24.909,
+      "n": -1.705,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "TRBOW",
+      "e": 19.793,
+      "n": -2.793,
+      "alt": 6000,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GAROW",
+      "e": 14.863,
+      "n": -2.072,
+      "alt": 4000,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "JANYY",
+      "e": 9.932,
+      "n": -1.357,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "EDDYY",
+    "fixes": [
+     {
+      "id": "EDDYY",
+      "e": 15.376,
+      "n": -11.248,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "SIDBY",
+      "e": 13.077,
+      "n": -7.134,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "JANYY",
+      "e": 9.932,
+      "n": -1.357,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0",
+  "name": "RNAV (GPS) U RWY 28R",
+  "pdfs": [
+   "00375RU28R.PDF"
+  ],
+  "amdtDate": "07/09/2026",
+  "flyable": true
+ }
+}

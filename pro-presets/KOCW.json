@@ -1,0 +1,213 @@
+{
+ "LOC RWY 05": {
+  "type": "LOC",
+  "runway": "05",
+  "finalCourse": 43.6,
+  "threshold": {
+   "e": -0.364,
+   "n": -0.265,
+   "elev": 35,
+   "tch": 46
+  },
+  "gpaDeg": 3.41,
+  "fixes": [
+   {
+    "id": "RNW+4",
+    "e": -6.077,
+    "n": -6.162,
+    "alt": 1600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RNW",
+    "e": -3.268,
+    "n": -3.314,
+    "alt": 1600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.399,
+    "n": -0.301,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "RNW",
+    "e": -3.268,
+    "n": -3.314,
+    "alt": 1600
+   }
+  ],
+  "missedAlt": 1600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 45.0,
+    "alt": 1000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "RNW",
+     "e": -3.268,
+     "n": -3.314
+    },
+    "alt": 1600,
+    "navaid": {
+     "id": "RNW",
+     "e": -3.268,
+     "n": -3.314
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 45.0,
+    "fix": {
+     "id": "RNW",
+     "e": -3.268,
+     "n": -3.314
+    },
+    "alt": 1600,
+    "navaid": {
+     "id": "RNW",
+     "e": -3.268,
+     "n": -3.314
+    }
+   }
+  ],
+  "missedText": "Climb to 1000, then climbing right turn to 1600 direct RNW NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-5",
+    "kind": "LOC",
+    "altitudeFt": 480,
+    "heightFt": 445,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u215c). ADF required. Pro starts you in the hold-in-lieu at RNW."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 540,
+    "heightFt": 503,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 17 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "I-OCW",
+   "e": 0.202,
+   "n": 0.369
+  },
+  "circleRunways": [
+   "5",
+   "23",
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "TYI",
+    "fixes": [
+     {
+      "id": "TYI",
+      "e": -28.225,
+      "n": 28.493,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "RNW",
+      "e": -3.268,
+      "n": -3.314,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ISO",
+    "fixes": [
+     {
+      "id": "ISO",
+      "e": -26.256,
+      "n": -8.488,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "RNW",
+      "e": -3.268,
+      "n": -3.314,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "EWN",
+    "fixes": [
+     {
+      "id": "EWN",
+      "e": -3.938,
+      "n": -29.668,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "RNW",
+      "e": -3.268,
+      "n": -3.314,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "PEARS",
+    "fixes": [
+     {
+      "id": "PEARS",
+      "e": 6.589,
+      "n": 12.09,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "RNW",
+      "e": -3.268,
+      "n": -3.314,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1D",
+  "name": "LOC RWY 05",
+  "pdfs": [
+   "05916L5.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

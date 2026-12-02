@@ -1,0 +1,197 @@
+{
+ "ILS OR LOC RWY 20": {
+  "type": "ILS",
+  "runway": "20",
+  "finalCourse": 204.2,
+  "threshold": {
+   "e": 0.296,
+   "n": 0.647,
+   "elev": 270,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "LEADS",
+    "e": 5.409,
+    "n": 12.016,
+    "alt": 3500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "WESIE",
+    "e": 2.721,
+    "n": 6.044,
+    "alt": 2200,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "PETGE",
+    "e": 1.525,
+    "n": 3.385,
+    "alt": 1260,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW20",
+    "e": 0.296,
+    "n": 0.647,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CTR",
+    "e": -8.143,
+    "n": 10.278,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 204.0,
+    "alt": 1300
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "CTR",
+     "e": -8.143,
+     "n": 10.278
+    },
+    "alt": 4000,
+    "navaid": {
+     "id": "CTR",
+     "e": -8.143,
+     "n": 10.278
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 95.0,
+    "fix": {
+     "id": "CTR",
+     "e": -8.143,
+     "n": 10.278
+    },
+    "alt": 4000,
+    "navaid": {
+     "id": "CTR",
+     "e": -8.143,
+     "n": 10.278
+    }
+   }
+  ],
+  "missedText": "Climb to 1300 then climbing right turn to 4000 direct CTR VOR/DME and hold, continue climb-in-hold to 4000.",
+  "minimums": [
+   {
+    "label": "S-ILS 20",
+    "kind": "ILS",
+    "altitudeFt": 520,
+    "heightFt": 250,
+    "visibility": "RVR 2400"
+   },
+   {
+    "label": "S-LOC 20 PETGE",
+    "kind": "LOC",
+    "altitudeFt": 800,
+    "heightFt": 530,
+    "visibility": "RVR 2400",
+    "note": "With PETGE."
+   },
+   {
+    "label": "S-LOC 20",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 990,
+    "visibility": "RVR 4000",
+    "note": "Cat A (Cat B RVR 5500, C\u2013E 2\u00bd)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 990,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1260-1\u00bd). With PETGE: 1160-1\u00bc. Circling Rwy 15 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.381,
+   "n": -0.859
+  },
+  "towerName": "Westfield Tower",
+  "towerFreq": "125.075",
+  "circleRunways": [
+   "20",
+   "2",
+   "15",
+   "33"
+  ],
+  "transitions": [
+   {
+    "id": "GDM",
+    "fixes": [
+     {
+      "id": "GDM",
+      "e": 34.015,
+      "n": 15.511,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "LEADS",
+      "e": 5.409,
+      "n": 12.016,
+      "alt": 3500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "CTR",
+    "fixes": [
+     {
+      "id": "CTR",
+      "e": -8.143,
+      "n": 10.278,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "LEADS",
+      "e": 5.409,
+      "n": 12.016,
+      "alt": 3500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "8D",
+  "name": "ILS OR LOC RWY 20",
+  "pdfs": [
+   "00446IL20.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

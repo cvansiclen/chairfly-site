@@ -1,0 +1,135 @@
+{
+ "ILS OR LOC RWY 04": {
+  "type": "ILS",
+  "runway": "04",
+  "finalCourse": 38.1,
+  "threshold": {
+   "e": -0.316,
+   "n": -0.379,
+   "elev": 763,
+   "tch": 41
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "RAYOK",
+    "e": -8.558,
+    "n": -10.894,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "QUINCY",
+    "e": -2.701,
+    "n": -3.419,
+    "alt": 2100,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW04",
+    "e": -0.316,
+    "n": -0.379,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "UI",
+    "e": -2.701,
+    "n": -3.419,
+    "alt": 2300
+   }
+  ],
+  "missedAlt": 2300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 38.0,
+    "alt": 1800
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "UI",
+     "e": -2.701,
+     "n": -3.419
+    },
+    "alt": 2300,
+    "navaid": {
+     "id": "UI",
+     "e": -2.701,
+     "n": -3.419
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 38.0,
+    "fix": {
+     "id": "UI",
+     "e": -2.701,
+     "n": -3.419
+    },
+    "alt": 2300,
+    "navaid": {
+     "id": "UI",
+     "e": -2.701,
+     "n": -3.419
+    }
+   }
+  ],
+  "missedText": "Climb to 1800 then climbing right turn to 2300 direct QUINCY LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 4",
+    "kind": "ILS",
+    "altitudeFt": 963,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required; radar for entry at RAYOK."
+   },
+   {
+    "label": "S-LOC 4",
+    "kind": "LOC",
+    "altitudeFt": 1160,
+    "heightFt": 397,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1180,
+    "heightFt": 412,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1220-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.511,
+   "n": 0.672
+  },
+  "circleRunways": [
+   "4",
+   "22",
+   "13",
+   "31"
+  ],
+  "amdt": "19",
+  "name": "ILS OR LOC RWY 04",
+  "pdfs": [
+   "00862IL4.PDF"
+  ],
+  "amdtDate": "12/26/2024",
+  "flyable": true
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "ILS OR LOC RWY 36": {
+  "type": "ILS",
+  "runway": "36",
+  "finalCourse": 358.7,
+  "threshold": {
+   "e": 0.096,
+   "n": -0.754,
+   "elev": 694,
+   "tch": 54
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GIMGE",
+    "e": 0.44,
+    "n": -14.356,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "BURNS",
+    "e": 0.252,
+    "n": -7.719,
+    "alt": 3000,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW36",
+    "e": 0.096,
+    "n": -0.754,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BRL",
+    "e": 9.133,
+    "n": -3.412,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 359.0,
+    "alt": 2800
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "BRL",
+     "e": 9.133,
+     "n": -3.412
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "BRL",
+     "e": 9.133,
+     "n": -3.412
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 288.0,
+    "fix": {
+     "id": "BRL",
+     "e": 9.133,
+     "n": -3.412
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "BRL",
+     "e": 9.133,
+     "n": -3.412
+    }
+   }
+  ],
+  "missedText": "Climb to 2800 then climbing right turn to 3000 direct BRL VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 36",
+    "kind": "ILS",
+    "altitudeFt": 894,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 36",
+    "kind": "LOC",
+    "altitudeFt": 1140,
+    "heightFt": 446,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C \u215e, D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1180,
+    "heightFt": 482,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.067,
+   "n": 0.421
+  },
+  "circleRunways": [
+   "36",
+   "18",
+   "12",
+   "30"
+  ],
+  "transitions": [
+   {
+    "id": "HAKAV",
+    "fixes": [
+     {
+      "id": "HAKAV",
+      "e": 19.577,
+      "n": -12.684,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GIMGE",
+      "e": 0.44,
+      "n": -14.356,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "BRL",
+    "fixes": [
+     {
+      "id": "BRL",
+      "e": 9.133,
+      "n": -3.412,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "BURNS",
+      "e": 0.252,
+      "n": -7.719,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "10C",
+  "name": "ILS OR LOC RWY 36",
+  "pdfs": [
+   "00069IL36.PDF"
+  ],
+  "amdtDate": "06/20/2019",
+  "flyable": true
+ }
+}

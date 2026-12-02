@@ -1,0 +1,168 @@
+{
+ "ILS OR LOC RWY 33": {
+  "type": "ILS",
+  "runway": "33",
+  "finalCourse": 334.3,
+  "threshold": {
+   "e": 0.245,
+   "n": -0.499,
+   "elev": 2281,
+   "tch": 58
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "WABVA+4",
+    "e": 5.084,
+    "n": -10.555,
+    "alt": 4600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "WABVA",
+    "e": 3.349,
+    "n": -6.951,
+    "alt": 4600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "WENNI",
+    "e": 1.329,
+    "n": -2.749,
+    "alt": 3140,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW33",
+    "e": 0.245,
+    "n": -0.499,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JST",
+    "e": 0.035,
+    "n": 0.065,
+    "alt": 4600
+   }
+  ],
+  "missedAlt": 4600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 334.0,
+    "alt": 3700
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "JST",
+     "e": 0.035,
+     "n": 0.065
+    },
+    "alt": 4600,
+    "navaid": {
+     "id": "JST",
+     "e": 0.035,
+     "n": 0.065
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 230.0,
+    "fix": {
+     "id": "JST",
+     "e": 0.035,
+     "n": 0.065
+    },
+    "alt": 4600,
+    "navaid": {
+     "id": "JST",
+     "e": 0.035,
+     "n": 0.065
+    }
+   }
+  ],
+  "missedText": "Climb to 3700 then climbing right turn to 4600 direct JST VOR/DME and hold, continue climb-in-hold to 4600.",
+  "minimums": [
+   {
+    "label": "S-ILS 33",
+    "kind": "ILS",
+    "altitudeFt": 2481,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "DME required. Pro starts you in the hold-in-lieu at WABVA."
+   },
+   {
+    "label": "S-LOC 33",
+    "kind": "LOC",
+    "altitudeFt": 2600,
+    "heightFt": 319,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2700,
+    "heightFt": 416,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 2880-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.329,
+   "n": 0.692
+  },
+  "towerName": "Johnstown Tower",
+  "towerFreq": "125.75",
+  "circleRunways": [
+   "33",
+   "15",
+   "5",
+   "23"
+  ],
+  "transitions": [
+   {
+    "id": "JST",
+    "fixes": [
+     {
+      "id": "JST",
+      "e": 0.035,
+      "n": 0.065,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "WABVA",
+      "e": 3.349,
+      "n": -6.951,
+      "alt": 4800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "7C",
+  "name": "ILS OR LOC RWY 33",
+  "pdfs": [
+   "00898IL33.PDF"
+  ],
+  "amdtDate": "11/30/2023",
+  "flyable": true
+ }
+}

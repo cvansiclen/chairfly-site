@@ -1,0 +1,150 @@
+{
+ "LOC RWY 05": {
+  "type": "LOC",
+  "runway": "05",
+  "finalCourse": 48.5,
+  "threshold": {
+   "e": -0.243,
+   "n": -0.105,
+   "elev": 1254,
+   "tch": 41
+  },
+  "gpaDeg": 2.97,
+  "fixes": [
+   {
+    "id": "CAMOR+4",
+    "e": -7.609,
+    "n": -6.624,
+    "alt": 4300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CAMOR",
+    "e": -4.613,
+    "n": -3.974,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW05",
+    "e": -0.243,
+    "n": -0.105,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "VV",
+    "e": -4.613,
+    "n": -3.974,
+    "alt": 4300
+   }
+  ],
+  "missedAlt": 4300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 49.0,
+    "alt": 2600
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "VV",
+     "e": -4.613,
+     "n": -3.974
+    },
+    "alt": 4300,
+    "navaid": {
+     "id": "VV",
+     "e": -4.613,
+     "n": -3.974
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 49.0,
+    "fix": {
+     "id": "VV",
+     "e": -4.613,
+     "n": -3.974
+    },
+    "alt": 4300,
+    "navaid": {
+     "id": "VV",
+     "e": -4.613,
+     "n": -3.974
+    }
+   }
+  ],
+  "missedText": "Climb to 2600 then climbing left turn to 4300 direct CAMOR NDB and hold, continue climb-in-hold to 4300.",
+  "minimums": [
+   {
+    "label": "S-LOC 5",
+    "kind": "LOC",
+    "altitudeFt": 1660,
+    "heightFt": 406,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u215b). ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1920,
+    "heightFt": 656,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 2260-1\u00bd). Circling NA for Cat C south of Rwy 5-23."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.356,
+   "n": 0.425
+  },
+  "circleRunways": [
+   "5",
+   "23",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "MGW",
+    "fixes": [
+     {
+      "id": "MGW",
+      "e": -12.605,
+      "n": -22.606,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CAMOR",
+      "e": -4.613,
+      "n": -3.974,
+      "alt": 4400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "4D",
+  "name": "LOC RWY 05",
+  "pdfs": [
+   "00096L5.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

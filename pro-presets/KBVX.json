@@ -1,0 +1,165 @@
+{
+ "LOC RWY 08": {
+  "type": "LOC",
+  "runway": "08",
+  "finalCourse": 78.7,
+  "threshold": {
+   "e": -0.663,
+   "n": -0.201,
+   "elev": 463,
+   "tch": 44
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "NICIN+4",
+    "e": -10.432,
+    "n": -2.143,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "NICIN",
+    "e": -6.508,
+    "n": -1.366,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "CUCAL",
+    "e": -4.236,
+    "n": -0.912,
+    "alt": 1660,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.703,
+    "n": -0.209,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MUSSO",
+    "e": 13.893,
+    "n": 11.368,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 79.0,
+    "alt": 2000
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 20.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 235.0,
+    "fix": {
+     "id": "MUSSO",
+     "e": 13.893,
+     "n": 11.368
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "ARG",
+     "e": 33.385,
+     "n": 23.614
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 55.0,
+    "fix": {
+     "id": "MUSSO",
+     "e": 13.893,
+     "n": 11.368
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "ARG",
+     "e": 33.385,
+     "n": 23.614
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 then climbing left turn to 3000 on heading 020\u00b0 and on ARG VORTAC R-235 to MUSSO/ARG 23 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-8",
+    "kind": "LOC",
+    "altitudeFt": 880,
+    "heightFt": 417,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 980,
+    "heightFt": 515,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1000-1). Circling NA north of Rwy 8-26 and to Rwy 18."
+   }
+  ],
+  "localizer": {
+   "id": "I-BVX",
+   "e": 0.487,
+   "n": -0.056
+  },
+  "circleRunways": [
+   "8",
+   "26",
+   "36"
+  ],
+  "circleDirection": "south",
+  "transitions": [
+   {
+    "id": "ARG",
+    "fixes": [
+     {
+      "id": "ARG",
+      "e": 33.385,
+      "n": 23.614,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "NICIN",
+      "e": -6.508,
+      "n": -1.366,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2",
+  "name": "LOC RWY 08",
+  "pdfs": [
+   "05442L8.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

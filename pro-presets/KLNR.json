@@ -1,0 +1,142 @@
+{
+ "LOC RWY 27": {
+  "type": "LOC",
+  "runway": "27",
+  "finalCourse": 269.7,
+  "threshold": {
+   "e": 0.499,
+   "n": 0.049,
+   "elev": 717,
+   "tch": 33
+  },
+  "gpaDeg": 3.05,
+  "fixes": [
+   {
+    "id": "PUDEE+4",
+    "e": 10.499,
+    "n": 0.113,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "PUDEE",
+    "e": 6.499,
+    "n": 0.085,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "BOCAY",
+    "e": 3.055,
+    "n": 0.066,
+    "alt": 1580,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.551,
+    "n": 0.049,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LENRE",
+    "e": 5.17,
+    "n": 7.946,
+    "alt": 3300
+   }
+  ],
+  "missedAlt": 3300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 270.0,
+    "alt": 2200
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 70.0,
+    "alt": 3300
+   },
+   {
+    "pt": "CF",
+    "course": 224.0,
+    "fix": {
+     "id": "LENRE",
+     "e": 5.17,
+     "n": 7.946
+    },
+    "alt": 3300,
+    "navaid": {
+     "id": "DLL",
+     "e": 18.201,
+     "n": 20.338
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 44.0,
+    "fix": {
+     "id": "LENRE",
+     "e": 5.17,
+     "n": 7.946
+    },
+    "alt": 3300,
+    "navaid": {
+     "id": "DLL",
+     "e": 18.201,
+     "n": 20.338
+    }
+   }
+  ],
+  "missedText": "Climb to 2200 then climbing right turn to 3300 on heading 070\u00b0 and on DLL R-224 to LENRE/DLL VORTAC 18 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-LOC 27",
+    "kind": "LOC",
+    "altitudeFt": 1360,
+    "heightFt": 643,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. DME and radar required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1520,
+    "heightFt": 803,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 18, 36 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "I-LNR",
+   "e": -0.448,
+   "n": 0.084
+  },
+  "circleRunways": [
+   "27",
+   "9",
+   "18",
+   "36"
+  ],
+  "amdt": "1A",
+  "name": "LOC RWY 27",
+  "pdfs": [
+   "00235L27.PDF"
+  ],
+  "amdtDate": "05/14/2026",
+  "flyable": true
+ }
+}

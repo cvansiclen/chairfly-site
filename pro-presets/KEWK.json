@@ -1,0 +1,188 @@
+{
+ "ILS OR LOC RWY 17": {
+  "type": "ILS",
+  "runway": "17",
+  "finalCourse": 174.0,
+  "threshold": {
+   "e": -0.104,
+   "n": 0.46,
+   "elev": 1530,
+   "tch": 54
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HARVS+4",
+    "e": -1.024,
+    "n": 9.214,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HARVS",
+    "e": -0.606,
+    "n": 5.236,
+    "alt": 3200,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.104,
+    "n": 0.46,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HARVS",
+    "e": -0.606,
+    "n": 5.236,
+    "alt": 3200
+   }
+  ],
+  "missedAlt": 3200,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 174.0,
+    "alt": 2500
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "HARVS",
+     "e": -0.606,
+     "n": 5.236
+    },
+    "alt": 3200
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 174.0,
+    "fix": {
+     "id": "HARVS",
+     "e": -0.606,
+     "n": 5.236
+    },
+    "alt": 3200
+   }
+  ],
+  "missedText": "Climb to 2500 then climbing left turn to 3200 direct HARVS LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 1730,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 2000,
+    "heightFt": 470,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2000,
+    "heightFt": 466,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 8, 26 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.034,
+   "n": -0.857
+  },
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "STONS",
+    "fixes": [
+     {
+      "id": "STONS",
+      "e": -8.536,
+      "n": 8.477,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HARVS",
+      "e": -0.606,
+      "n": 5.236,
+      "alt": 3200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "FLOSS",
+    "fixes": [
+     {
+      "id": "FLOSS",
+      "e": 5.691,
+      "n": 4.995,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HARVS",
+      "e": -0.606,
+      "n": 5.236,
+      "alt": 3200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "WAIVE",
+    "fixes": [
+     {
+      "id": "WAIVE",
+      "e": -9.733,
+      "n": 0.004,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HARVS",
+      "e": -0.606,
+      "n": 5.236,
+      "alt": 3200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "5",
+  "name": "ILS OR LOC RWY 17",
+  "pdfs": [
+   "05582IL17.PDF"
+  ],
+  "amdtDate": "07/11/2024",
+  "flyable": true
+ }
+}

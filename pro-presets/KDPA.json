@@ -1,0 +1,173 @@
+{
+ "ILS OR LOC RWY 10": {
+  "type": "ILS",
+  "runway": "10",
+  "finalCourse": 97.0,
+  "threshold": {
+   "e": -0.462,
+   "n": 0.394,
+   "elev": 756,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "LYLLE+4",
+    "e": -10.012,
+    "n": 1.572,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "LYLLE",
+    "e": -6.043,
+    "n": 1.078,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "HOVUB",
+    "e": -2.128,
+    "n": 0.599,
+    "alt": 1340,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW10",
+    "e": -0.462,
+    "n": 0.394,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JOT",
+    "e": -3.522,
+    "n": -21.58,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 97.0,
+    "alt": 1200
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "JOT",
+     "e": -3.522,
+     "n": -21.58
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "JOT",
+     "e": -3.522,
+     "n": -21.58
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 282.0,
+    "fix": {
+     "id": "JOT",
+     "e": -3.522,
+     "n": -21.58
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "JOT",
+     "e": -3.522,
+     "n": -21.58
+    }
+   }
+  ],
+  "missedText": "Climb to 1200 then climbing right turn to 2600 direct JOT VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 10",
+    "kind": "ILS",
+    "altitudeFt": 956,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 10",
+    "kind": "LOC",
+    "altitudeFt": 1220,
+    "heightFt": 464,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215c)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 501,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1360-1). Circling Rwy 15, 28, 33 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.481,
+   "n": 0.277
+  },
+  "towerName": "DuPage Tower",
+  "towerFreq": "120.9",
+  "circleRunways": [
+   "10",
+   "28",
+   "2L",
+   "20R",
+   "2R",
+   "20L",
+   "15",
+   "33"
+  ],
+  "transitions": [
+   {
+    "id": "DPA",
+    "fixes": [
+     {
+      "id": "DPA",
+      "e": -4.58,
+      "n": -0.921,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "LYLLE",
+      "e": -6.043,
+      "n": 1.078,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "9",
+  "name": "ILS OR LOC RWY 10",
+  "pdfs": [
+   "05104IL10.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

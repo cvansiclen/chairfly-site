@@ -1,0 +1,169 @@
+{
+ "ILS OR LOC RWY 33": {
+  "type": "ILS",
+  "runway": "33",
+  "finalCourse": 330.3,
+  "threshold": {
+   "e": 0.276,
+   "n": -0.369,
+   "elev": 831,
+   "tch": 56
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "NEWBN+4",
+    "e": 5.302,
+    "n": -9.07,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "NEWBN",
+    "e": 3.272,
+    "n": -5.623,
+    "alt": 2900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW33",
+    "e": 0.276,
+    "n": -0.369,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "NEWBN",
+    "e": 3.272,
+    "n": -5.623,
+    "alt": 3100
+   }
+  ],
+  "missedAlt": 3100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 329.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "NEWBN",
+     "e": 3.272,
+     "n": -5.623
+    },
+    "alt": 3100
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 329.0,
+    "fix": {
+     "id": "NEWBN",
+     "e": 3.272,
+     "n": -5.623
+    },
+    "alt": 3100
+   }
+  ],
+  "missedText": "Climb to 2000 then climbing right turn to 3100 direct NEWBN LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 33",
+    "kind": "ILS",
+    "altitudeFt": 1031,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 33",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 429,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C \u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1420,
+    "heightFt": 587,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1480-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.284,
+   "n": 0.588
+  },
+  "circleRunways": [
+   "33",
+   "15",
+   "1",
+   "19"
+  ],
+  "transitions": [
+   {
+    "id": "TOP",
+    "fixes": [
+     {
+      "id": "TOP",
+      "e": -16.0,
+      "n": 6.458,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "NEWBN",
+      "e": 3.272,
+      "n": -5.623,
+      "alt": 3100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "RUGBB",
+    "fixes": [
+     {
+      "id": "RUGBB",
+      "e": 3.769,
+      "n": 0.008,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "NEWBN",
+      "e": 3.272,
+      "n": -5.623,
+      "alt": 3100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1D",
+  "name": "ILS OR LOC RWY 33",
+  "pdfs": [
+   "05481IL33.PDF"
+  ],
+  "amdtDate": "10/02/2025",
+  "flyable": true
+ }
+}

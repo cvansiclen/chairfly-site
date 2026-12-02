@@ -1,0 +1,164 @@
+{
+ "ILS OR LOC RWY 35L": {
+  "type": "ILS",
+  "runway": "35L",
+  "finalCourse": 354.0,
+  "threshold": {
+   "e": -0.167,
+   "n": -0.547,
+   "elev": 845,
+   "tch": 61
+  },
+  "gpaDeg": 2.76,
+  "fixes": [
+   {
+    "id": "HISER+4",
+    "e": 0.83,
+    "n": -10.057,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HISER",
+    "e": 0.412,
+    "n": -6.079,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW35L",
+    "e": -0.167,
+    "n": -0.547,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GFK",
+    "e": -0.431,
+    "n": 0.375,
+    "alt": 3600
+   }
+  ],
+  "missedAlt": 3600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 354.0,
+    "alt": 3600
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "GFK",
+     "e": -0.431,
+     "n": 0.375
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "GFK",
+     "e": -0.431,
+     "n": 0.375
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 178.0,
+    "fix": {
+     "id": "GFK",
+     "e": -0.431,
+     "n": 0.375
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "GFK",
+     "e": -0.431,
+     "n": 0.375
+    }
+   }
+  ],
+  "missedText": "Climb to 3600 then right turn direct GFK VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 35L",
+    "kind": "ILS",
+    "altitudeFt": 1045,
+    "heightFt": 200,
+    "visibility": "RVR 2400",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 35L",
+    "kind": "LOC",
+    "altitudeFt": 1200,
+    "heightFt": 355,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013E RVR 3000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 415,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1300-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.311,
+   "n": 0.824
+  },
+  "towerName": "Grand Forks Tower",
+  "towerFreq": "118.4",
+  "circleRunways": [
+   "35L",
+   "17R",
+   "35R",
+   "17L",
+   "9L",
+   "27R",
+   "9R",
+   "27L"
+  ],
+  "transitions": [
+   {
+    "id": "GFK",
+    "fixes": [
+     {
+      "id": "GFK",
+      "e": -0.431,
+      "n": 0.375,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "HISER",
+      "e": 0.412,
+      "n": -6.079,
+      "alt": 3600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "12E",
+  "name": "ILS OR LOC RWY 35L",
+  "pdfs": [
+   "05187IL35L.PDF"
+  ],
+  "amdtDate": "06/12/2025",
+  "flyable": true
+ }
+}

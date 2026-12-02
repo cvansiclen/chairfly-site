@@ -1,0 +1,155 @@
+{
+ "LOC RWY 24": {
+  "type": "LOC",
+  "runway": "24",
+  "finalCourse": 241.0,
+  "threshold": {
+   "e": 0.395,
+   "n": 0.22,
+   "elev": 2087,
+   "tch": 51
+  },
+  "gpaDeg": 3.25,
+  "fixes": [
+   {
+    "id": "AKQON+4",
+    "e": 8.6,
+    "n": 4.78,
+    "alt": 4300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "AKQON",
+    "e": 5.105,
+    "n": 2.835,
+    "alt": 4000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "BUNTE",
+    "e": 2.422,
+    "n": 1.346,
+    "alt": 2940,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 1.743,
+    "n": 0.97,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "AKQON",
+    "e": 5.105,
+    "n": 2.835,
+    "alt": 4800
+   }
+  ],
+  "missedAlt": 4800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 241.0,
+    "alt": 3900
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "AKQON",
+     "e": 5.105,
+     "n": 2.835
+    },
+    "alt": 4800
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 241.0,
+    "fix": {
+     "id": "AKQON",
+     "e": 5.105,
+     "n": 2.835
+    },
+    "alt": 4800
+   }
+  ],
+  "missedText": "(Do not exceed 210K until AKQON.) Climb to 3900 then climbing left turn to 4800 direct AKQON and hold.",
+  "minimums": [
+   {
+    "label": "S-LOC 24 BUNTE",
+    "kind": "LOC",
+    "altitudeFt": 2640,
+    "heightFt": 553,
+    "visibility": "\u00be SM",
+    "note": "With BUNTE. RNP approach GPS; DME or radar required. Pro starts you in the hold-in-lieu at AKQON."
+   },
+   {
+    "label": "S-LOC 24",
+    "kind": "LOC",
+    "altitudeFt": 2940,
+    "heightFt": 853,
+    "visibility": "\u00be SM",
+    "note": "Cat A (Cat B 1, C\u2013D 2\u00bd)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2940,
+    "heightFt": 853,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "I-VJI",
+   "e": -0.595,
+   "n": -0.381
+  },
+  "circleRunways": [
+   "24",
+   "6"
+  ],
+  "transitions": [
+   {
+    "id": "GZG",
+    "fixes": [
+     {
+      "id": "GZG",
+      "e": -1.392,
+      "n": 8.481,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "AKQON",
+      "e": 5.105,
+      "n": 2.835,
+      "alt": 6500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "6",
+  "name": "LOC RWY 24",
+  "pdfs": [
+   "05719L24.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

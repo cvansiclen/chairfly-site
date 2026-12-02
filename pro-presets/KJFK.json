@@ -1,0 +1,252 @@
+{
+ "RNAV (GPS) Z RWY 13L": {
+  "type": "RNAV",
+  "runway": "13L",
+  "finalCourse": 78.4,
+  "threshold": {
+   "e": -0.164,
+   "n": 1.058,
+   "elev": 13,
+   "tch": 58
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "ASALT",
+    "e": -9.734,
+    "n": -4.67,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CNRSE",
+    "e": -4.996,
+    "n": 0.068,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "LEISA",
+    "e": -3.429,
+    "n": 1.817,
+    "alt": 1246,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "SILJY",
+    "e": -2.19,
+    "n": 2.179,
+    "alt": 835,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "ROBJE",
+    "e": -1.037,
+    "n": 1.897,
+    "alt": 450,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW13L",
+    "e": -0.164,
+    "n": 1.058,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DVETO",
+    "e": 3.302,
+    "n": -2.277,
+    "alt": 4000
+   },
+   {
+    "id": "HIRBO",
+    "e": 23.138,
+    "n": 3.928,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "DVETO",
+     "e": 3.302,
+     "n": -2.277
+    },
+    "alt": 4000
+   },
+   {
+    "pt": "CF",
+    "course": 73.0,
+    "fix": {
+     "id": "HIRBO",
+     "e": 23.138,
+     "n": 3.928
+    },
+    "alt": 4000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 79.0,
+    "fix": {
+     "id": "HIRBO",
+     "e": 23.138,
+     "n": 3.928
+    },
+    "alt": 4000
+   }
+  ],
+  "missedText": "(Do not exceed 210K until DVETO.) Climb to 4000 on the extended visual approach track to Rwy 13L, then direct DVETO and track 073\u00b0 to HIRBO and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 1260,
+    "heightFt": 1247,
+    "visibility": "2 SM",
+    "note": "Cross LEISA, then fly visual to the airport via the lead-in lights to Rwy 13L. Radar required; close adherence to the track required for noise abatement."
+   }
+  ],
+  "towerName": "Kennedy Tower",
+  "towerFreq": "119.1",
+  "amdt": "1",
+  "name": "RNAV (GPS) Z RWY 13L",
+  "pdfs": [
+   "00610RZ13L.PDF"
+  ],
+  "amdtDate": "09/05/2024",
+  "flyable": true
+ },
+ "RNAV (GPS) Z RWY 13R": {
+  "type": "RNAV",
+  "runway": "13R",
+  "finalCourse": 72.2,
+  "threshold": {
+   "e": -1.331,
+   "n": 0.65,
+   "elev": 13,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "ASALT",
+    "e": -9.734,
+    "n": -4.67,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "NUCRI",
+    "e": -5.956,
+    "n": -0.839,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "PEEBO",
+    "e": -3.621,
+    "n": 1.614,
+    "alt": 921,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAYMA",
+    "e": -2.365,
+    "n": 1.643,
+    "alt": 520,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW13R",
+    "e": -1.331,
+    "n": 0.65,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ZACHS",
+    "e": 8.474,
+    "n": -8.799,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 134.0,
+    "alt": 1300
+   },
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "ZACHS",
+     "e": 8.474,
+     "n": -8.799
+    },
+    "alt": 2000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 134.0,
+    "fix": {
+     "id": "ZACHS",
+     "e": 8.474,
+     "n": -8.799
+    },
+    "alt": 2000
+   }
+  ],
+  "missedText": "(Do not exceed 185K until Rwy 13R.) Climb to 1300 on the extended visual approach track to Rwy 13R, then climb to 2000 direct ZACHS and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 940,
+    "heightFt": 927,
+    "visibility": "3 SM",
+    "note": "Cross PEEBO, then fly visual to the airport along 089\u00b0 to MAYMA, then 134\u00b0 to Rwy 13R. Radar required."
+   }
+  ],
+  "towerName": "Kennedy Tower",
+  "towerFreq": "119.1",
+  "amdt": "0A",
+  "name": "RNAV (GPS) Z RWY 13R",
+  "pdfs": [
+   "00610RZ13R.PDF"
+  ],
+  "amdtDate": "09/05/2024",
+  "flyable": true
+ }
+}

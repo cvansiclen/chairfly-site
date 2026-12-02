@@ -1,0 +1,156 @@
+{
+ "ILS OR LOC RWY 18": {
+  "type": "ILS",
+  "runway": "18",
+  "finalCourse": 176.5,
+  "threshold": {
+   "e": -0.066,
+   "n": 0.731,
+   "elev": 900,
+   "tch": 51
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "KENIE+4",
+    "e": -0.592,
+    "n": 9.302,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KENIE",
+    "e": -0.348,
+    "n": 5.309,
+    "alt": 2500,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW18",
+    "e": -0.066,
+    "n": 0.731,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "FAR",
+    "e": -0.754,
+    "n": -10.115,
+    "alt": 2500
+   }
+  ],
+  "missedAlt": 2500,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "FAR",
+     "e": -0.754,
+     "n": -10.115
+    },
+    "alt": 2500,
+    "navaid": {
+     "id": "FAR",
+     "e": -0.754,
+     "n": -10.115
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 180.0,
+    "fix": {
+     "id": "FAR",
+     "e": -0.754,
+     "n": -10.115
+    },
+    "alt": 2500,
+    "navaid": {
+     "id": "FAR",
+     "e": -0.754,
+     "n": -10.115
+    }
+   }
+  ],
+  "missedText": "Climb to 2500 direct FAR VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 18",
+    "kind": "ILS",
+    "altitudeFt": 1100,
+    "heightFt": 200,
+    "visibility": "RVR 2400",
+    "note": "ADF or DME required. Pro starts you in the hold-in-lieu at KENIE."
+   },
+   {
+    "label": "S-LOC 18",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 360,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C RVR 3000, D\u2013E 4000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1380,
+    "heightFt": 479,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.035,
+   "n": -0.917
+  },
+  "towerName": "Fargo Tower",
+  "towerFreq": "133.8",
+  "circleRunways": [
+   "18",
+   "36",
+   "9",
+   "27",
+   "13",
+   "31"
+  ],
+  "transitions": [
+   {
+    "id": "FAR",
+    "fixes": [
+     {
+      "id": "FAR",
+      "e": -0.754,
+      "n": -10.115,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KENIE",
+      "e": -0.348,
+      "n": 5.309,
+      "alt": 2500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0F",
+  "name": "ILS OR LOC RWY 18",
+  "pdfs": [
+   "00144IL18.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

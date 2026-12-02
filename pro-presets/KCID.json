@@ -1,0 +1,172 @@
+{
+ "ILS OR LOC RWY 09": {
+  "type": "ILS",
+  "runway": "09",
+  "finalCourse": 91.9,
+  "threshold": {
+   "e": -0.82,
+   "n": -0.031,
+   "elev": 857,
+   "tch": 49
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "CID-6",
+    "e": -9.351,
+    "n": -0.061,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "FONER",
+    "e": -5.749,
+    "n": -0.128,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "CID",
+    "e": -3.352,
+    "n": 0.054,
+    "alt": 2500,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "OPHAW",
+    "e": -2.514,
+    "n": -0.064,
+    "alt": 1360,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW09",
+    "e": -0.82,
+    "n": -0.031,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LISBO",
+    "e": 15.589,
+    "n": 1.8,
+    "alt": 2700
+   }
+  ],
+  "missedAlt": 2700,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 89.0,
+    "alt": 1400
+   },
+   {
+    "pt": "CF",
+    "course": 82.0,
+    "fix": {
+     "id": "LISBO",
+     "e": 15.589,
+     "n": 1.8
+    },
+    "alt": 2700,
+    "navaid": {
+     "id": "CID",
+     "e": -3.352,
+     "n": 0.054
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 262.0,
+    "fix": {
+     "id": "LISBO",
+     "e": 15.589,
+     "n": 1.8
+    },
+    "alt": 2700,
+    "navaid": {
+     "id": "CID",
+     "e": -3.352,
+     "n": 0.054
+    }
+   }
+  ],
+  "missedText": "Climb to 1400 then climb to 2700 via CID VOR/DME R-082 to LISBO/CID VOR/DME 19.1 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 9",
+    "kind": "ILS",
+    "altitudeFt": 1057,
+    "heightFt": 200,
+    "visibility": "RVR 2400",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 9 OPHAW",
+    "kind": "LOC",
+    "altitudeFt": 1220,
+    "heightFt": 363,
+    "visibility": "RVR 2400",
+    "note": "With OPHAW."
+   },
+   {
+    "label": "S-LOC 9",
+    "kind": "LOC",
+    "altitudeFt": 1360,
+    "heightFt": 503,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013D RVR 5000)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.691,
+   "n": -0.012
+  },
+  "towerName": "Cedar Rapids Tower",
+  "towerFreq": "118.7",
+  "transitions": [
+   {
+    "id": "CID",
+    "fixes": [
+     {
+      "id": "CID",
+      "e": -3.352,
+      "n": 0.054,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "FONER",
+      "e": -5.749,
+      "n": -0.128,
+      "alt": 2500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "18E",
+  "name": "ILS OR LOC RWY 09",
+  "pdfs": [
+   "00250IL9.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

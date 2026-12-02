@@ -1,0 +1,159 @@
+{
+ "RNAV (GPS) RWY 13": {
+  "type": "RNAV",
+  "runway": "13",
+  "finalCourse": 129.0,
+  "threshold": {
+   "e": -0.18,
+   "n": 0.321,
+   "elev": 1723,
+   "tch": 50
+  },
+  "gpaDeg": 3.06,
+  "fixes": [
+   {
+    "id": "CRYST",
+    "e": -7.944,
+    "n": 6.592,
+    "alt": 4000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KOOTH",
+    "e": -4.059,
+    "n": 3.458,
+    "alt": 3400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "D2.0",
+    "e": -1.732,
+    "n": 1.582,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW13",
+    "e": -0.18,
+    "n": 0.321,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GOSPL",
+    "e": 8.131,
+    "n": -6.434,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "GOSPL",
+     "e": 8.131,
+     "n": -6.434
+    },
+    "alt": 4000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 309.0,
+    "fix": {
+     "id": "GOSPL",
+     "e": 8.131,
+     "n": -6.434
+    },
+    "alt": 4000
+   }
+  ],
+  "missedText": "Climb to 4000 direct GOSPL WP and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 2140,
+    "heightFt": 417,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u00bc). Rwy 13 straight-in NA at night."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2200,
+    "heightFt": 477,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling to Rwy 31 NA at night."
+   }
+  ],
+  "circleRunways": [
+   "13",
+   "31",
+   "7",
+   "25"
+  ],
+  "transitions": [
+   {
+    "id": "ITVUH",
+    "fixes": [
+     {
+      "id": "ITVUH",
+      "e": -4.813,
+      "n": 10.489,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "CRYST",
+      "e": -7.944,
+      "n": 6.592,
+      "alt": 4000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "UVGAW",
+    "fixes": [
+     {
+      "id": "UVGAW",
+      "e": -11.07,
+      "n": 2.691,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "CRYST",
+      "e": -7.944,
+      "n": 6.592,
+      "alt": 4000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0C",
+  "name": "RNAV (GPS) RWY 13",
+  "pdfs": [
+   "00731R13.PDF"
+  ],
+  "amdtDate": "07/14/2022",
+  "flyable": true
+ }
+}

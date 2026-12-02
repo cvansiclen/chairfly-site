@@ -1,0 +1,197 @@
+{
+ "ILS OR LOC RWY 35": {
+  "type": "ILS",
+  "runway": "35",
+  "finalCourse": 349.1,
+  "threshold": {
+   "e": 0.095,
+   "n": -0.444,
+   "elev": 1140,
+   "tch": 47
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GPQ+4",
+    "e": 1.623,
+    "n": -7.932,
+    "alt": 2900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GPQ",
+    "e": 0.785,
+    "n": -4.021,
+    "alt": 2400,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW35",
+    "e": 0.095,
+    "n": -0.444,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GPQ",
+    "e": 0.785,
+    "n": -4.021,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 348.0,
+    "alt": 1800
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "GPQ",
+     "e": 0.785,
+     "n": -4.021
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "GPQ",
+     "e": 0.785,
+     "n": -4.021
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 348.0,
+    "fix": {
+     "id": "GPQ",
+     "e": 0.785,
+     "n": -4.021
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "GPQ",
+     "e": 0.785,
+     "n": -4.021
+    }
+   }
+  ],
+  "missedText": "Climb to 1800 then climbing right turn to 3000 direct GPQ NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 35",
+    "kind": "ILS",
+    "altitudeFt": 1340,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 35",
+    "kind": "LOC",
+    "altitudeFt": 1480,
+    "heightFt": 340,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1660,
+    "heightFt": 495,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1700-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.127,
+   "n": 0.61
+  },
+  "circleRunways": [
+   "35",
+   "17"
+  ],
+  "transitions": [
+   {
+    "id": "HEFIN",
+    "fixes": [
+     {
+      "id": "HEFIN",
+      "e": -13.462,
+      "n": -1.053,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GPQ",
+      "e": 0.785,
+      "n": -4.021,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "RMG",
+    "fixes": [
+     {
+      "id": "RMG",
+      "e": 3.859,
+      "n": 31.66,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GPQ",
+      "e": 0.785,
+      "n": -4.021,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "LGC",
+    "fixes": [
+     {
+      "id": "LGC",
+      "e": -5.127,
+      "n": -34.681,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GPQ",
+      "e": 0.785,
+      "n": -4.021,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0B",
+  "name": "ILS OR LOC RWY 35",
+  "pdfs": [
+   "06016IL35.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

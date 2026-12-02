@@ -1,0 +1,128 @@
+{
+ "RNAV (GPS) X RWY 28R": {
+  "type": "RNAV",
+  "runway": "28R",
+  "finalCourse": 254.5,
+  "threshold": {
+   "e": 0.81,
+   "n": -0.156,
+   "elev": 18,
+   "tch": 60
+  },
+  "gpaDeg": 3.1,
+  "fixes": [
+   {
+    "id": "MCANE",
+    "e": 8.608,
+    "n": 2.426,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "YOURS",
+    "e": 4.877,
+    "n": 0.974,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "FLABS",
+    "e": 2.225,
+    "n": -0.061,
+    "alt": 580,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "FREBY",
+    "e": 1.648,
+    "n": -0.286,
+    "alt": 420,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW28R",
+    "e": 0.81,
+    "n": -0.156,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JANTU",
+    "e": -5.598,
+    "n": 0.833,
+    "alt": 3000
+   },
+   {
+    "id": "MORGA",
+    "e": -3.768,
+    "n": 17.111,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "JANTU",
+     "e": -5.598,
+     "n": 0.833
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 6.0,
+    "fix": {
+     "id": "MORGA",
+     "e": -3.768,
+     "n": 17.111
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 163.0,
+    "fix": {
+     "id": "MORGA",
+     "e": -3.768,
+     "n": 17.111
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "Climb to 3000 on the extended visual approach track to Rwy 28R and direct JANTU and on track 006\u00b0 to MORGA and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 580,
+    "heightFt": 562,
+    "visibility": "1\u00be SM",
+    "note": "Cross FLABS, then fly visual to the airport along the depicted track to Rwy 28R. Radar required."
+   }
+  ],
+  "towerName": "Palm Beach Tower",
+  "towerFreq": "119.1",
+  "amdt": "0A",
+  "name": "RNAV (GPS) X RWY 28R",
+  "pdfs": [
+   "00449RX28R.PDF"
+  ],
+  "amdtDate": "07/09/2026",
+  "flyable": true
+ }
+}

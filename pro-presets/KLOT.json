@@ -1,0 +1,165 @@
+{
+ "LOC RWY 02": {
+  "type": "LOC",
+  "runway": "02",
+  "finalCourse": 15.7,
+  "threshold": {
+   "e": -0.221,
+   "n": -0.525,
+   "elev": 679,
+   "tch": 37
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "JIMMO+4",
+    "e": -2.646,
+    "n": -9.166,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "JIMMO",
+    "e": -1.564,
+    "n": -5.315,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "TURRK",
+    "e": -0.682,
+    "n": -2.17,
+    "alt": 1260,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.211,
+    "n": -0.49,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BOJAK",
+    "e": 6.006,
+    "n": 2.811,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 70.0,
+    "alt": 2600
+   },
+   {
+    "pt": "CF",
+    "course": 65.0,
+    "fix": {
+     "id": "BOJAK",
+     "e": 6.006,
+     "n": 2.811
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "JOT",
+     "e": -10.084,
+     "n": -3.351
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 183.0,
+    "fix": {
+     "id": "BOJAK",
+     "e": 6.006,
+     "n": 2.811
+    },
+    "alt": 2600
+   }
+  ],
+  "missedText": "Climbing right turn to 2600 on JOT VOR/DME R-065 to BOJAK INT/OBK 33.8 DME and hold, continue climb-in-hold to 2600.",
+  "minimums": [
+   {
+    "label": "S-2 TURRK",
+    "kind": "LOC",
+    "altitudeFt": 1080,
+    "heightFt": 401,
+    "visibility": "1 SM",
+    "note": "With TURRK. Cat A\u2013B (Cat C\u2013D 1\u215b). Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-2",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 581,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 581,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1440-1)."
+   }
+  ],
+  "localizer": {
+   "id": "I-JQH",
+   "e": 0.161,
+   "n": 0.651
+  },
+  "towerName": "Lewis Tower",
+  "towerFreq": "134.8",
+  "circleRunways": [
+   "2",
+   "20",
+   "9",
+   "27"
+  ],
+  "transitions": [
+   {
+    "id": "JOT",
+    "fixes": [
+     {
+      "id": "JOT",
+      "e": -10.084,
+      "n": -3.351,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "JIMMO",
+      "e": -1.564,
+      "n": -5.315,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2",
+  "name": "LOC RWY 02",
+  "pdfs": [
+   "06063L2.PDF"
+  ],
+  "amdtDate": "10/29/2026",
+  "flyable": true
+ }
+}

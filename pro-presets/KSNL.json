@@ -1,0 +1,157 @@
+{
+ "ILS OR LOC RWY 17": {
+  "type": "ILS",
+  "runway": "17",
+  "finalCourse": 173.9,
+  "threshold": {
+   "e": -0.052,
+   "n": 0.492,
+   "elev": 1073,
+   "tch": 58
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "NESIY+4",
+    "e": -1.018,
+    "n": 9.628,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "NESIY",
+    "e": -0.6,
+    "n": 5.65,
+    "alt": 2800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.052,
+    "n": 0.492,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "NESIY",
+    "e": -0.6,
+    "n": 5.65,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 174.0,
+    "alt": 1600
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 9.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 73.0,
+    "fix": {
+     "id": "NESIY",
+     "e": -0.6,
+     "n": 5.65
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "IRW",
+     "e": -32.439,
+     "n": -3.331
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 174.0,
+    "fix": {
+     "id": "NESIY",
+     "e": -0.6,
+     "n": 5.65
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "Climb to 1600 then climbing right turn to 3000 on heading 009\u00b0 and IRW R-073 to NESIY/I-HNQ 6.2 DME/radar and hold, continue climb-in-hold to 3000.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 1273,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "DME or radar required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 1520,
+    "heightFt": 447,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1600,
+    "heightFt": 527,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.063,
+   "n": -0.594
+  },
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "IRW",
+    "fixes": [
+     {
+      "id": "IRW",
+      "e": -32.439,
+      "n": -3.331,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "NESIY",
+      "e": -0.6,
+      "n": 5.65,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "3A",
+  "name": "ILS OR LOC RWY 17",
+  "pdfs": [
+   "00586IL17.PDF"
+  ],
+  "amdtDate": "11/30/2023",
+  "flyable": true
+ }
+}

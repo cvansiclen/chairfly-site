@@ -1,0 +1,177 @@
+{
+ "ILS OR LOC RWY 36": {
+  "type": "ILS",
+  "runway": "36",
+  "finalCourse": 357.2,
+  "threshold": {
+   "e": 0.021,
+   "n": -0.412,
+   "elev": 86,
+   "tch": 49
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TKH+4",
+    "e": 0.519,
+    "n": -10.365,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TKH",
+    "e": 0.317,
+    "n": -6.37,
+    "alt": 2100,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW36",
+    "e": 0.021,
+    "n": -0.412,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "TKH",
+    "e": 0.317,
+    "n": -6.37,
+    "alt": 2100
+   }
+  ],
+  "missedAlt": 2100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 357.0,
+    "alt": 1200
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "TKH",
+     "e": 0.317,
+     "n": -6.37
+    },
+    "alt": 2100,
+    "navaid": {
+     "id": "TKH",
+     "e": 0.317,
+     "n": -6.37
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 357.0,
+    "fix": {
+     "id": "TKH",
+     "e": 0.317,
+     "n": -6.37
+    },
+    "alt": 2100,
+    "navaid": {
+     "id": "TKH",
+     "e": 0.317,
+     "n": -6.37
+    }
+   }
+  ],
+  "missedText": "Climb to 1200 then climbing left turn to 2100 direct TKH NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 36",
+    "kind": "ILS",
+    "altitudeFt": 286,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you in the hold-in-lieu at TKH."
+   },
+   {
+    "label": "S-LOC 36",
+    "kind": "LOC",
+    "altitudeFt": 540,
+    "heightFt": 454,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 540,
+    "heightFt": 454,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.029,
+   "n": 0.582
+  },
+  "circleRunways": [
+   "36",
+   "18"
+  ],
+  "transitions": [
+   {
+    "id": "HEDUD",
+    "fixes": [
+     {
+      "id": "HEDUD",
+      "e": 16.729,
+      "n": 7.249,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "TKH",
+      "e": 0.317,
+      "n": -6.37,
+      "alt": 2100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "BARNE",
+    "fixes": [
+     {
+      "id": "BARNE",
+      "e": 6.5,
+      "n": -28.093,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "TKH",
+      "e": 0.317,
+      "n": -6.37,
+      "alt": 2100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1",
+  "name": "ILS OR LOC RWY 36",
+  "pdfs": [
+   "09196IL36.PDF"
+  ],
+  "amdtDate": "10/05/2023",
+  "flyable": true
+ }
+}

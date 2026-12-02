@@ -1,0 +1,167 @@
+{
+ "ILS OR LOC RWY 17": {
+  "type": "ILS",
+  "runway": "17",
+  "finalCourse": 175.0,
+  "threshold": {
+   "e": -0.057,
+   "n": 0.658,
+   "elev": 213,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "KOBRA+4",
+    "e": -0.739,
+    "n": 8.472,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KOBRA",
+    "e": -0.39,
+    "n": 4.487,
+    "alt": 1600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.057,
+    "n": 0.658,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "KOBRA",
+    "e": -0.39,
+    "n": 4.487,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 175.0,
+    "alt": 1000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "KOBRA",
+     "e": -0.39,
+     "n": 4.487
+    },
+    "alt": 2000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 175.0,
+    "fix": {
+     "id": "KOBRA",
+     "e": -0.39,
+     "n": 4.487
+    },
+    "alt": 2000
+   }
+  ],
+  "missedText": "Climb to 1000 then climbing right turn to 2000 direct KOBRA LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 413,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 620,
+    "heightFt": 407,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215b)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 700,
+    "heightFt": 486,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA for Cat D west of Rwy 17-35."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.072,
+   "n": -0.827
+  },
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "CEW",
+    "fixes": [
+     {
+      "id": "CEW",
+      "e": -7.877,
+      "n": 3.398,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KOBRA",
+      "e": -0.39,
+      "n": 4.487,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ROMEK",
+    "fixes": [
+     {
+      "id": "ROMEK",
+      "e": -5.997,
+      "n": 24.89,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "KOBRA",
+      "e": -0.39,
+      "n": 4.487,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1",
+  "name": "ILS OR LOC RWY 17",
+  "pdfs": [
+   "05261IL17.PDF"
+  ],
+  "amdtDate": "02/28/2019",
+  "flyable": true
+ }
+}

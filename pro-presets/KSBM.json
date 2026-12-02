@@ -1,0 +1,164 @@
+{
+ "ILS OR LOC RWY 22": {
+  "type": "ILS",
+  "runway": "22",
+  "finalCourse": 217.1,
+  "threshold": {
+   "e": 0.357,
+   "n": 0.507,
+   "elev": 743,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "CUVUN+4",
+    "e": 6.186,
+    "n": 8.224,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CUVUN",
+    "e": 3.779,
+    "n": 5.029,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW22",
+    "e": 0.357,
+    "n": 0.507,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LEWKO",
+    "e": -16.417,
+    "n": 7.859,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 217.0,
+    "alt": 1400
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 338.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 111.0,
+    "fix": {
+     "id": "LEWKO",
+     "e": -16.417,
+     "n": 7.859
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "OSH",
+     "e": -30.031,
+     "n": 14.296
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 291.0,
+    "fix": {
+     "id": "LEWKO",
+     "e": -16.417,
+     "n": 7.859
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "OSH",
+     "e": -30.031,
+     "n": 14.296
+    }
+   }
+  ],
+  "missedText": "Climb to 1400 then climbing right turn to 3000 on heading 338\u00b0 and OSH VORTAC R-111 to LEWKO INT/OSH 15.1 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 22",
+    "kind": "ILS",
+    "altitudeFt": 943,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 22",
+    "kind": "LOC",
+    "altitudeFt": 1200,
+    "heightFt": 457,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1200,
+    "heightFt": 445,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1240-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.419,
+   "n": -0.521
+  },
+  "circleRunways": [
+   "22",
+   "4",
+   "13",
+   "31"
+  ],
+  "transitions": [
+   {
+    "id": "OSH",
+    "fixes": [
+     {
+      "id": "OSH",
+      "e": -30.031,
+      "n": 14.296,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CUVUN",
+      "e": 3.779,
+      "n": 5.029,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "6A",
+  "name": "ILS OR LOC RWY 22",
+  "pdfs": [
+   "05379IL22.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "GPS-A": {
+  "type": "RNAV",
+  "runway": null,
+  "finalCourse": 148.3,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 2605,
+   "tch": 50
+  },
+  "gpaDeg": null,
+  "fixes": [
+   {
+    "id": "PACCE",
+    "e": -5.476,
+    "n": 8.847,
+    "alt": 7900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RELXU",
+    "e": -2.844,
+    "n": 4.6,
+    "alt": 6500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW15",
+    "e": -0.217,
+    "n": 0.35,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "EYESE",
+    "e": 9.189,
+    "n": -14.915,
+    "alt": 9600
+   }
+  ],
+  "missedAlt": 9600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 148.0,
+    "alt": 9600
+   },
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "EYESE",
+     "e": 9.189,
+     "n": -14.915
+    },
+    "alt": 9600
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 328.0,
+    "fix": {
+     "id": "EYESE",
+     "e": 9.189,
+     "n": -14.915
+    },
+    "alt": 9600
+   }
+  ],
+  "missedText": "Climb to 9600 on 148\u00b0 course to EYESE and hold.",
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 5240,
+    "heightFt": 2635,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). Procedure NA at night. Pro starts you in the hold-in-lieu at PACCE."
+   }
+  ],
+  "circleRunways": [
+   "15",
+   "33"
+  ],
+  "transitions": [
+   {
+    "id": "CLASS",
+    "fixes": [
+     {
+      "id": "CLASS",
+      "e": -17.624,
+      "n": -32.108,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "PACCE",
+      "e": -5.476,
+      "n": 8.847,
+      "alt": 10800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0D",
+  "name": "GPS-A",
+  "pdfs": [
+   "06840GA.PDF"
+  ],
+  "amdtDate": "10/12/2017",
+  "flyable": true
+ }
+}

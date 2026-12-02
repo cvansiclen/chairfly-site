@@ -1,0 +1,187 @@
+{
+ "ILS OR LOC RWY 05": {
+  "type": "ILS",
+  "runway": "05",
+  "finalCourse": 52.5,
+  "threshold": {
+   "e": -0.459,
+   "n": -0.313,
+   "elev": 666,
+   "tch": 55
+  },
+  "gpaDeg": 2.75,
+  "fixes": [
+   {
+    "id": "OLSTE+4",
+    "e": -8.039,
+    "n": -6.134,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "OLSTE",
+    "e": -4.866,
+    "n": -3.699,
+    "alt": 2400,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW05",
+    "e": -0.459,
+    "n": -0.313,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SEEKS",
+    "e": 4.919,
+    "n": 12.918,
+    "alt": 2400
+   }
+  ],
+  "missedAlt": 2400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 53.0,
+    "alt": 1100
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 10.0,
+    "alt": 2400
+   },
+   {
+    "pt": "CF",
+    "course": 16.0,
+    "fix": {
+     "id": "SEEKS",
+     "e": 4.919,
+     "n": 12.918
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "MBS",
+     "e": 0.091,
+     "n": -0.089
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 196.0,
+    "fix": {
+     "id": "SEEKS",
+     "e": 4.919,
+     "n": 12.918
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "MBS",
+     "e": 0.091,
+     "n": -0.089
+    }
+   }
+  ],
+  "missedText": "Climb to 1100 then climbing left turn to 2400 on heading 010\u00b0 and MBS VOR/DME R-016 to SEEKS/MBS 13.9 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 5",
+    "kind": "ILS",
+    "altitudeFt": 866,
+    "heightFt": 200,
+    "visibility": "RVR 2400",
+    "note": "DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 5",
+    "kind": "LOC",
+    "altitudeFt": 1100,
+    "heightFt": 434,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013D RVR 4000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1100,
+    "heightFt": 432,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1120-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.719,
+   "n": 0.59
+  },
+  "towerName": "Saginaw Tower",
+  "towerFreq": "120.1",
+  "circleRunways": [
+   "5",
+   "23",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "INDEX",
+    "fixes": [
+     {
+      "id": "INDEX",
+      "e": -18.87,
+      "n": -10.351,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "OLSTE",
+      "e": -4.866,
+      "n": -3.699,
+      "alt": 2400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "MBS",
+    "fixes": [
+     {
+      "id": "MBS",
+      "e": 0.091,
+      "n": -0.089,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "OLSTE",
+      "e": -4.866,
+      "n": -3.699,
+      "alt": 2400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "11B",
+  "name": "ILS OR LOC RWY 05",
+  "pdfs": [
+   "00648IL5.PDF"
+  ],
+  "amdtDate": "10/31/2024",
+  "flyable": true
+ }
+}

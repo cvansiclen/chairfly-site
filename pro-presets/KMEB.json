@@ -1,0 +1,211 @@
+{
+ "ILS OR LOC RWY 05": {
+  "type": "ILS",
+  "runway": "05",
+  "finalCourse": 53.6,
+  "threshold": {
+   "e": -0.312,
+   "n": -0.066,
+   "elev": 216,
+   "tch": 51
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "MAXTN+4",
+    "e": -7.504,
+    "n": -5.356,
+    "alt": 1900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "MAXTN",
+    "e": -4.28,
+    "n": -2.988,
+    "alt": 1900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW05",
+    "e": -0.312,
+    "n": -0.066,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MAXTN",
+    "e": -4.28,
+    "n": -2.988,
+    "alt": 1900
+   }
+  ],
+  "missedAlt": 1900,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 54.0,
+    "alt": 1200
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "MAXTN",
+     "e": -4.28,
+     "n": -2.988
+    },
+    "alt": 1900
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 54.0,
+    "fix": {
+     "id": "MAXTN",
+     "e": -4.28,
+     "n": -2.988
+    },
+    "alt": 1900
+   }
+  ],
+  "missedText": "Climb to 1200 then climbing left turn to 1900 direct MAXTN LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 5",
+    "kind": "ILS",
+    "altitudeFt": 416,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you in the hold-in-lieu at MAXTN."
+   },
+   {
+    "label": "S-LOC 5",
+    "kind": "LOC",
+    "altitudeFt": 680,
+    "heightFt": 464,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 740,
+    "heightFt": 524,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 13 and 31 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.662,
+   "n": 0.65
+  },
+  "circleRunways": [
+   "5",
+   "23",
+   "13",
+   "31"
+  ],
+  "transitions": [
+   {
+    "id": "RAEFO",
+    "fixes": [
+     {
+      "id": "RAEFO",
+      "e": 0.671,
+      "n": 10.235,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "MAXTN",
+      "e": -4.28,
+      "n": -2.988,
+      "alt": 1900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ROWEL",
+    "fixes": [
+     {
+      "id": "ROWEL",
+      "e": 8.289,
+      "n": -7.058,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "MAXTN",
+      "e": -4.28,
+      "n": -2.988,
+      "alt": 1900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "TOWEY",
+    "fixes": [
+     {
+      "id": "TOWEY",
+      "e": -13.989,
+      "n": -6.724,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "MAXTN",
+      "e": -4.28,
+      "n": -2.988,
+      "alt": 1900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "TROCK",
+    "fixes": [
+     {
+      "id": "TROCK",
+      "e": -4.369,
+      "n": -18.272,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "MAXTN",
+      "e": -4.28,
+      "n": -2.988,
+      "alt": 1900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2C",
+  "name": "ILS OR LOC RWY 05",
+  "pdfs": [
+   "05519IL5.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

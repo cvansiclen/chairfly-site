@@ -1,0 +1,190 @@
+{
+ "LOC RWY 27": {
+  "type": "LOC",
+  "runway": "27",
+  "finalCourse": 270.4,
+  "threshold": {
+   "e": 0.442,
+   "n": -0.017,
+   "elev": 686,
+   "tch": 40
+  },
+  "gpaDeg": 3.2,
+  "fixes": [
+   {
+    "id": "JZY+4",
+    "e": 8.195,
+    "n": 0.017,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "JZY",
+    "e": 4.195,
+    "n": -0.046,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW27",
+    "e": 0.442,
+    "n": -0.017,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JZY",
+    "e": 4.195,
+    "n": -0.046,
+    "alt": 2300
+   }
+  ],
+  "missedAlt": 2300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 269.0,
+    "alt": 2300
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "JZY",
+     "e": 4.195,
+     "n": -0.046
+    },
+    "alt": 2300,
+    "navaid": {
+     "id": "JZY",
+     "e": 4.195,
+     "n": -0.046
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 89.0,
+    "fix": {
+     "id": "JZY",
+     "e": 4.195,
+     "n": -0.046
+    },
+    "alt": 2300,
+    "navaid": {
+     "id": "JZY",
+     "e": 4.195,
+     "n": -0.046
+    }
+   }
+  ],
+  "missedText": "Climb to 2300 then right turn direct JZY NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-27",
+    "kind": "LOC",
+    "altitudeFt": 980,
+    "heightFt": 294,
+    "visibility": "1 SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1140,
+    "heightFt": 434,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1200-1). Circling NA to Rwys 18 and 36."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.564,
+   "n": -0.029
+  },
+  "circleRunways": [
+   "27",
+   "9"
+  ],
+  "transitions": [
+   {
+    "id": "BRL",
+    "fixes": [
+     {
+      "id": "BRL",
+      "e": -12.686,
+      "n": 11.983,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "JZY",
+      "e": 4.195,
+      "n": -0.046,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "PIA",
+    "fixes": [
+     {
+      "id": "PIA",
+      "e": 39.035,
+      "n": 10.282,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "JZY",
+      "e": 4.195,
+      "n": -0.046,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "BADER",
+    "fixes": [
+     {
+      "id": "BADER",
+      "e": 12.071,
+      "n": -10.022,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "JZY",
+      "e": 4.195,
+      "n": -0.046,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "4",
+  "name": "LOC RWY 27",
+  "pdfs": [
+   "05629L27.PDF"
+  ],
+  "amdtDate": "08/12/2021",
+  "flyable": true
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "ILS OR LOC RWY 04": {
+  "type": "ILS",
+  "runway": "04",
+  "finalCourse": 37.4,
+  "threshold": {
+   "e": -0.272,
+   "n": -0.361,
+   "elev": 904,
+   "tch": 41
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "BOUTN+4",
+    "e": -5.94,
+    "n": -7.818,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "BOUTN",
+    "e": -3.533,
+    "n": -4.623,
+    "alt": 2700,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW04",
+    "e": -0.272,
+    "n": -0.361,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BU",
+    "e": -3.533,
+    "n": -4.623,
+    "alt": 2700
+   }
+  ],
+  "missedAlt": 2700,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 37.0,
+    "alt": 1400
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "BU",
+     "e": -3.533,
+     "n": -4.623
+    },
+    "alt": 2700,
+    "navaid": {
+     "id": "BU",
+     "e": -3.533,
+     "n": -4.623
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 37.0,
+    "fix": {
+     "id": "BU",
+     "e": -3.533,
+     "n": -4.623
+    },
+    "alt": 2700,
+    "navaid": {
+     "id": "BU",
+     "e": -3.533,
+     "n": -4.623
+    }
+   }
+  ],
+  "missedText": "Climb to 1400 then climbing right turn to 2700 direct BOUTN LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 4",
+    "kind": "ILS",
+    "altitudeFt": 1104,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF and radar required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 4",
+    "kind": "LOC",
+    "altitudeFt": 1360,
+    "heightFt": 456,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C \u215e, D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1360,
+    "heightFt": 456,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1380-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.376,
+   "n": 0.496
+  },
+  "towerName": "Bolton Tower",
+  "towerFreq": "128.1",
+  "circleRunways": [
+   "4",
+   "22"
+  ],
+  "amdt": "5B",
+  "name": "ILS OR LOC RWY 04",
+  "pdfs": [
+   "05958IL4.PDF"
+  ],
+  "amdtDate": "12/05/2019",
+  "flyable": true
+ }
+}

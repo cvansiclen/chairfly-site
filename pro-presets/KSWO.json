@@ -1,0 +1,150 @@
+{
+ "ILS OR LOC RWY 17": {
+  "type": "ILS",
+  "runway": "17",
+  "finalCourse": 174.5,
+  "threshold": {
+   "e": -0.104,
+   "n": 0.649,
+   "elev": 1000,
+   "tch": 42
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GABEH+4",
+    "e": -0.854,
+    "n": 8.444,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GABEH",
+    "e": -0.471,
+    "n": 4.462,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.104,
+    "n": 0.649,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GABEH",
+    "e": -0.471,
+    "n": 4.462,
+    "alt": 3200
+   }
+  ],
+  "missedAlt": 3200,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 175.0,
+    "alt": 1500
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "GABEH",
+     "e": -0.471,
+     "n": 4.462
+    },
+    "alt": 3200
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 175.0,
+    "fix": {
+     "id": "GABEH",
+     "e": -0.471,
+     "n": 4.462
+    },
+    "alt": 3200
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing right turn to 3200 direct GABEH LOM and hold, continue climb-in-hold to 3200.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 1200,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 1460,
+    "heightFt": 460,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1460,
+    "heightFt": 460,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1480-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.029,
+   "n": -0.734
+  },
+  "towerName": "Stillwater Tower",
+  "towerFreq": "125.35",
+  "circleRunways": [
+   "17",
+   "35",
+   "4",
+   "22"
+  ],
+  "transitions": [
+   {
+    "id": "PER",
+    "fixes": [
+     {
+      "id": "PER",
+      "e": -6.644,
+      "n": 34.661,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GABEH",
+      "e": -0.471,
+      "n": 4.462,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "3",
+  "name": "ILS OR LOC RWY 17",
+  "pdfs": [
+   "05151IL17.PDF"
+  ],
+  "amdtDate": "05/19/2022",
+  "flyable": true
+ }
+}

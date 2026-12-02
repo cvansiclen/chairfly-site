@@ -1,0 +1,188 @@
+{
+ "LOC RWY 07": {
+  "type": "LOC",
+  "runway": "07",
+  "finalCourse": 68.1,
+  "threshold": {
+   "e": -0.375,
+   "n": -0.15,
+   "elev": 76,
+   "tch": 46
+  },
+  "gpaDeg": 3.5,
+  "fixes": [
+   {
+    "id": "KLUTZ+4",
+    "e": -8.33,
+    "n": -3.344,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KLUTZ",
+    "e": -4.616,
+    "n": -1.859,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.339,
+    "n": -0.136,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "KLUTZ",
+    "e": -4.616,
+    "n": -1.859,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 180.0,
+    "alt": 2000
+   },
+   {
+    "pt": "CF",
+    "course": 314.0,
+    "fix": {
+     "id": "KLUTZ",
+     "e": -4.616,
+     "n": -1.859
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "SEY",
+     "e": 7.061,
+     "n": -13.209
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 68.0,
+    "fix": {
+     "id": "KLUTZ",
+     "e": -4.616,
+     "n": -1.859
+    },
+    "alt": 2000
+   }
+  ],
+  "missedText": "Climbing right turn to 2000 on heading 180\u00b0 and SEY R-314 to KLUTZ INT/I-RLS 5.3 DME and hold, continue climb-in-hold to 2000.",
+  "minimums": [
+   {
+    "label": "S-7",
+    "kind": "LOC",
+    "altitudeFt": 520,
+    "heightFt": 444,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u215c). Pro starts you in the hold-in-lieu at KLUTZ."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 580,
+    "heightFt": 499,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling to Rwy 14 and 32 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "I-RLS",
+   "e": 0.295,
+   "n": 0.161
+  },
+  "circleRunways": [
+   "7",
+   "25",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "GON",
+    "fixes": [
+     {
+      "id": "GON",
+      "e": -11.113,
+      "n": 1.783,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KLUTZ",
+      "e": -4.616,
+      "n": -1.859,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "SEY",
+    "fixes": [
+     {
+      "id": "SEY",
+      "e": 7.061,
+      "n": -13.209,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KLUTZ",
+      "e": -4.616,
+      "n": -1.859,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ORW",
+    "fixes": [
+     {
+      "id": "ORW",
+      "e": -5.314,
+      "n": 14.268,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KLUTZ",
+      "e": -4.616,
+      "n": -1.859,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "7",
+  "name": "LOC RWY 07",
+  "pdfs": [
+   "05249L7.PDF"
+  ],
+  "amdtDate": "12/02/2021",
+  "flyable": true
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "ILS OR LOC RWY 12": {
+  "type": "ILS",
+  "runway": "12",
+  "finalCourse": 124.9,
+  "threshold": {
+   "e": -0.619,
+   "n": 0.357,
+   "elev": 1183,
+   "tch": 49
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GARNO+4",
+    "e": -7.236,
+    "n": 4.985,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GARNO",
+    "e": -3.959,
+    "n": 2.691,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW12",
+    "e": -0.619,
+    "n": 0.357,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GARNO",
+    "e": -3.959,
+    "n": 2.691,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 125.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "GARNO",
+     "e": -3.959,
+     "n": 2.691
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 125.0,
+    "fix": {
+     "id": "GARNO",
+     "e": -3.959,
+     "n": 2.691
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "Climb to 2000 then climbing left turn to 3000 direct GARNO LOM/MML 4.9 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 12",
+    "kind": "ILS",
+    "altitudeFt": 1383,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF or DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 12",
+    "kind": "LOC",
+    "altitudeFt": 1560,
+    "heightFt": 377,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1640,
+    "heightFt": 457,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.491,
+   "n": -0.42
+  },
+  "circleRunways": [
+   "12",
+   "30",
+   "2",
+   "20"
+  ],
+  "transitions": [
+   {
+    "id": "MML",
+    "fixes": [
+     {
+      "id": "MML",
+      "e": 0.003,
+      "n": -0.199,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GARNO",
+      "e": -3.959,
+      "n": 2.691,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "RWF",
+    "fixes": [
+     {
+      "id": "RWF",
+      "e": 29.623,
+      "n": 3.528,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GARNO",
+      "e": -3.959,
+      "n": 2.691,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2B",
+  "name": "ILS OR LOC RWY 12",
+  "pdfs": [
+   "05640IL12.PDF"
+  ],
+  "amdtDate": "07/15/2021",
+  "flyable": true
+ }
+}

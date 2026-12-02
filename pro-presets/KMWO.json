@@ -1,0 +1,115 @@
+{
+ "LOC RWY 23": {
+  "type": "LOC",
+  "runway": "23",
+  "finalCourse": 233.4,
+  "threshold": {
+   "e": 0.413,
+   "n": 0.223,
+   "elev": 650,
+   "tch": 45
+  },
+  "gpaDeg": 3.14,
+  "fixes": [
+   {
+    "id": "ONIDA+4",
+    "e": 6.754,
+    "n": 4.944,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ONIDA",
+    "e": 3.547,
+    "n": 2.553,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW23",
+    "e": 0.413,
+    "n": 0.223,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ONIDA",
+    "e": 3.547,
+    "n": 2.553,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 233.0,
+    "alt": 2600
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "ONIDA",
+     "e": 3.547,
+     "n": 2.553
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 233.0,
+    "fix": {
+     "id": "ONIDA",
+     "e": 3.547,
+     "n": 2.553
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "Climb to 2600 then climbing left turn to 3000 direct ONIDA LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-LOC 23",
+    "kind": "LOC",
+    "altitudeFt": 1140,
+    "heightFt": 490,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u215c). ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1380,
+    "heightFt": 729,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA to Rwys 8 and 26; Rwy 5 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.488,
+   "n": -0.448
+  },
+  "circleRunways": [
+   "23",
+   "5"
+  ],
+  "amdt": "7L",
+  "name": "LOC RWY 23",
+  "pdfs": [
+   "00724L23.PDF"
+  ],
+  "amdtDate": "10/02/2025",
+  "flyable": true
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "RNAV (GPS) X RWY 31": {
+  "type": "RNAV",
+  "runway": "31",
+  "finalCourse": 49.3,
+  "threshold": {
+   "e": 0.624,
+   "n": -0.45,
+   "elev": 7,
+   "tch": 50
+  },
+  "gpaDeg": 3.2,
+  "fixes": [
+   {
+    "id": "PACHU",
+    "e": -5.966,
+    "n": -5.913,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "SHAYY",
+    "e": -4.14,
+    "n": -4.1,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "GACAR",
+    "e": -2.429,
+    "n": -3.072,
+    "alt": 2200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "DRRYL",
+    "e": 0.671,
+    "n": -3.021,
+    "alt": 1142,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "KEYTH",
+    "e": 1.408,
+    "n": -2.259,
+    "alt": 782,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "DCTRK",
+    "e": 1.393,
+    "n": -1.198,
+    "alt": 422,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW31",
+    "e": 0.624,
+    "n": -0.45,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "RINNG",
+    "e": -2.568,
+    "n": 4.908,
+    "alt": 3000
+   },
+   {
+    "id": "CHNZO",
+    "e": -0.171,
+    "n": 7.471,
+    "alt": 3000
+   },
+   {
+    "id": "JDAWG",
+    "e": 2.867,
+    "n": 9.629,
+    "alt": 3000
+   },
+   {
+    "id": "YOMAN",
+    "e": 7.665,
+    "n": 8.172,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "RINNG",
+     "e": -2.568,
+     "n": 4.908
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 43.0,
+    "fix": {
+     "id": "CHNZO",
+     "e": -0.171,
+     "n": 7.471
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 55.0,
+    "fix": {
+     "id": "JDAWG",
+     "e": 2.867,
+     "n": 9.629
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 107.0,
+    "fix": {
+     "id": "YOMAN",
+     "e": 7.665,
+     "n": 8.172
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 224.0,
+    "fix": {
+     "id": "YOMAN",
+     "e": 7.665,
+     "n": 8.172
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "(Do not exceed 165K until Rwy 31 and 210K until YOMAN.) Climbing right turn to 3000 direct RINNG, track 043\u00b0 to CHNZO, 055\u00b0 to JDAWG and 107\u00b0 to YOMAN and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 1160,
+    "heightFt": 1153,
+    "visibility": "4 SM",
+    "note": "Cross DRRYL, then fly visual to the airport along 044\u00b0 to KEYTH, 359\u00b0 to DCTRK, then 314\u00b0 to Rwy 31. Radar required."
+   }
+  ],
+  "towerName": "LaGuardia Tower",
+  "towerFreq": "118.7",
+  "amdt": "1",
+  "name": "RNAV (GPS) X RWY 31",
+  "pdfs": [
+   "00289RX31.PDF"
+  ],
+  "amdtDate": "03/20/2025",
+  "flyable": true
+ },
+ "RNAV (GPS) Y RWY 13": {
+  "type": "RNAV",
+  "runway": "13",
+  "finalCourse": 192.5,
+  "threshold": {
+   "e": -0.2,
+   "n": 0.353,
+   "elev": 12,
+   "tch": 55
+  },
+  "gpaDeg": 3.1,
+  "fixes": [
+   {
+    "id": "YOMAN",
+    "e": 7.665,
+    "n": 8.172,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GREKO",
+    "e": 4.131,
+    "n": 4.533,
+    "alt": 1900,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "BROHR",
+    "e": 0.615,
+    "n": 4.019,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "SNOZZ",
+    "e": -1.096,
+    "n": 2.769,
+    "alt": 1020,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RIKRS",
+    "e": -1.197,
+    "n": 1.323,
+    "alt": 525,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW13",
+    "e": -0.2,
+    "n": 0.353,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "PROUD",
+    "e": -7.49,
+    "n": -7.453,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 134.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "PROUD",
+     "e": -7.49,
+     "n": -7.453
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 225.0,
+    "fix": {
+     "id": "PROUD",
+     "e": -7.49,
+     "n": -7.453
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "(Do not exceed 185K until Rwy 13, then 210K until PROUD.) Climb to 2000 on the extended visual approach track to Rwy 13, then climbing right turn to 3000 direct PROUD and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 1020,
+    "heightFt": 1008,
+    "visibility": "3 SM",
+    "note": "Cross SNOZZ, then fly visual to the airport along 184\u00b0 to RIKRS, then 134\u00b0 to Rwy 13. Radar required."
+   }
+  ],
+  "towerName": "LaGuardia Tower",
+  "towerFreq": "118.7",
+  "transitions": [
+   {
+    "id": "KESTY",
+    "fixes": [
+     {
+      "id": "KESTY",
+      "e": 9.859,
+      "n": 10.426,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "YOMAN",
+      "e": 7.665,
+      "n": 8.172,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "TOEBE",
+    "fixes": [
+     {
+      "id": "TOEBE",
+      "e": 4.528,
+      "n": 11.671,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "YOMAN",
+      "e": 7.665,
+      "n": 8.172,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0A",
+  "name": "RNAV (GPS) Y RWY 13",
+  "pdfs": [
+   "00289RY13.PDF"
+  ],
+  "amdtDate": "05/16/2024",
+  "flyable": true
+ }
+}

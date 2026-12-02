@@ -1,0 +1,198 @@
+{
+ "ILS OR LOC RWY 22": {
+  "type": "ILS",
+  "runway": "22",
+  "finalCourse": 221.9,
+  "threshold": {
+   "e": 0.365,
+   "n": 0.492,
+   "elev": 78,
+   "tch": 54
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "BAIYU+4",
+    "e": 6.236,
+    "n": 7.032,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "BAIYU",
+    "e": 3.565,
+    "n": 4.055,
+    "alt": 1700,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "UTPEF",
+    "e": 1.3,
+    "n": 1.534,
+    "alt": 560,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW22",
+    "e": 0.365,
+    "n": 0.492,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MLU",
+    "e": -0.014,
+    "n": 0.379,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 222.0,
+    "alt": 1800
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "MLU",
+     "e": -0.014,
+     "n": 0.379
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "MLU",
+     "e": -0.014,
+     "n": 0.379
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 320.0,
+    "fix": {
+     "id": "MLU",
+     "e": -0.014,
+     "n": 0.379
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "MLU",
+     "e": -0.014,
+     "n": 0.379
+    }
+   }
+  ],
+  "missedText": "Climb to 1800 then climbing right turn to 3000 direct MLU VORTAC and hold, continue climb-in-hold to 3000.",
+  "minimums": [
+   {
+    "label": "S-ILS 22",
+    "kind": "ILS",
+    "altitudeFt": 278,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "DME or radar required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 22 UTPEF",
+    "kind": "LOC",
+    "altitudeFt": 500,
+    "heightFt": 422,
+    "visibility": "\u00bd SM",
+    "note": "With UTPEF (DME from MLU)."
+   },
+   {
+    "label": "S-LOC 22",
+    "kind": "LOC",
+    "altitudeFt": 560,
+    "heightFt": 482,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 580,
+    "heightFt": 501,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 14 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.574,
+   "n": -0.554
+  },
+  "towerName": "Monroe Tower",
+  "towerFreq": "118.9",
+  "circleRunways": [
+   "22",
+   "4",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "GALIO",
+    "fixes": [
+     {
+      "id": "GALIO",
+      "e": 9.63,
+      "n": 12.701,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "BAIYU",
+      "e": 3.565,
+      "n": 4.055,
+      "alt": 2100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "MLU",
+    "fixes": [
+     {
+      "id": "MLU",
+      "e": -0.014,
+      "n": 0.379,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "BAIYU",
+      "e": 3.565,
+      "n": 4.055,
+      "alt": 2100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "4C",
+  "name": "ILS OR LOC RWY 22",
+  "pdfs": [
+   "00270IL22.PDF"
+  ],
+  "amdtDate": "08/12/2021",
+  "flyable": true
+ }
+}

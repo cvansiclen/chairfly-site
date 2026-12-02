@@ -1,0 +1,156 @@
+{
+ "ILS OR LOC RWY 33": {
+  "type": "ILS",
+  "runway": "33",
+  "finalCourse": 322.1,
+  "threshold": {
+   "e": 0.275,
+   "n": -0.36,
+   "elev": 952,
+   "tch": 44
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "EQQ+4",
+    "e": 5.087,
+    "n": -6.599,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "EQQ",
+    "e": 2.657,
+    "n": -3.421,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW33",
+    "e": 0.275,
+    "n": -0.36,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "EQQ",
+    "e": 2.657,
+    "n": -3.421,
+    "alt": 2500
+   }
+  ],
+  "missedAlt": 2500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 322.0,
+    "alt": 1800
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "EQQ",
+     "e": 2.657,
+     "n": -3.421
+    },
+    "alt": 2500,
+    "navaid": {
+     "id": "EQQ",
+     "e": 2.657,
+     "n": -3.421
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 322.0,
+    "fix": {
+     "id": "EQQ",
+     "e": 2.657,
+     "n": -3.421
+    },
+    "alt": 2500,
+    "navaid": {
+     "id": "EQQ",
+     "e": 2.657,
+     "n": -3.421
+    }
+   }
+  ],
+  "missedText": "Climb to 1800 then climbing left turn to 2500 direct EQQ NDB and hold, continue climb-in-hold to 2500.",
+  "minimums": [
+   {
+    "label": "S-ILS 33",
+    "kind": "ILS",
+    "altitudeFt": 1202,
+    "heightFt": 250,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 33",
+    "kind": "LOC",
+    "altitudeFt": 1340,
+    "heightFt": 388,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1420,
+    "heightFt": 450,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.379,
+   "n": 0.493
+  },
+  "circleRunways": [
+   "33",
+   "15"
+  ],
+  "transitions": [
+   {
+    "id": "TIROE",
+    "fixes": [
+     {
+      "id": "TIROE",
+      "e": -4.837,
+      "n": -0.054,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EQQ",
+      "e": 2.657,
+      "n": -3.421,
+      "alt": 2500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1",
+  "name": "ILS OR LOC RWY 33",
+  "pdfs": [
+   "05931IL33.PDF"
+  ],
+  "amdtDate": "12/29/2022",
+  "flyable": true
+ }
+}

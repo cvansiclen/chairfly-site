@@ -1,0 +1,177 @@
+{
+ "ILS OR LOC RWY 34": {
+  "type": "ILS",
+  "runway": "34",
+  "finalCourse": 335.6,
+  "threshold": {
+   "e": 0.148,
+   "n": -0.629,
+   "elev": 1160,
+   "tch": 56
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "WOTUP",
+    "e": 6.023,
+    "n": -13.904,
+    "alt": 3800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "VIT",
+    "e": 3.417,
+    "n": -7.837,
+    "alt": 3800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "KNOLL",
+    "e": 1.856,
+    "n": -4.466,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW34",
+    "e": 0.148,
+    "n": -0.629,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "VIT",
+    "e": 3.417,
+    "n": -7.837,
+    "alt": 4500
+   }
+  ],
+  "missedAlt": 4500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 336.0,
+    "alt": 2300
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "VIT",
+     "e": 3.417,
+     "n": -7.837
+    },
+    "alt": 4500,
+    "navaid": {
+     "id": "VIT",
+     "e": 3.417,
+     "n": -7.837
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 156.0,
+    "fix": {
+     "id": "VIT",
+     "e": 3.417,
+     "n": -7.837
+    },
+    "alt": 4500,
+    "navaid": {
+     "id": "VIT",
+     "e": 3.417,
+     "n": -7.837
+    }
+   }
+  ],
+  "missedText": "Climb to 2300 then climbing left turn to 4500 direct VIT NDB and hold. Continue climb-in-hold to 4500.",
+  "minimums": [
+   {
+    "label": "S-ILS 34",
+    "kind": "ILS",
+    "altitudeFt": 1603,
+    "heightFt": 443,
+    "visibility": "\u215e SM",
+    "note": "Missed requires 425 ft/NM to 3700. DME or radar required for entry."
+   },
+   {
+    "label": "S-ILS 34 (std climb)",
+    "kind": "ILS",
+    "altitudeFt": 2040,
+    "heightFt": 880,
+    "visibility": "4 SM"
+   },
+   {
+    "label": "S-LOC 34",
+    "kind": "LOC",
+    "altitudeFt": 2140,
+    "heightFt": 980,
+    "visibility": "\u00be SM",
+    "note": "Cat A (Cat B 1, C\u2013D 2\u00bd)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2140,
+    "heightFt": 965,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 2140-1\u00bd). Circling NA northwest of Rwy 6-24."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.311,
+   "n": 0.4
+  },
+  "towerName": "Roanoke Tower",
+  "towerFreq": "118.3",
+  "circleRunways": [
+   "34",
+   "16",
+   "6",
+   "24"
+  ],
+  "circleDirection": "southeast",
+  "transitions": [
+   {
+    "id": "MONAT",
+    "fixes": [
+     {
+      "id": "MONAT",
+      "e": 14.913,
+      "n": -12.381,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "WOTUP",
+      "e": 6.023,
+      "n": -13.904,
+      "alt": 3800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "15",
+  "name": "ILS OR LOC RWY 34",
+  "pdfs": [
+   "00349IL34.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

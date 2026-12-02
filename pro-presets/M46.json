@@ -1,0 +1,142 @@
+{
+ "GPS RWY 06": {
+  "type": "RNAV",
+  "runway": "06",
+  "finalCourse": 61.4,
+  "threshold": {
+   "e": -0.368,
+   "n": -0.199,
+   "elev": 3426,
+   "tch": 50
+  },
+  "gpaDeg": null,
+  "fixes": [
+   {
+    "id": "JAILR",
+    "e": -11.734,
+    "n": -6.405,
+    "alt": 6000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "LAWTN",
+    "e": -5.618,
+    "n": -3.058,
+    "alt": 5800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "D3.5",
+    "e": -3.444,
+    "n": -1.869,
+    "alt": 4800,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW06",
+    "e": -0.368,
+    "n": -0.199,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CHOCO",
+    "e": -11.275,
+    "n": 18.233,
+    "alt": 6000
+   }
+  ],
+  "missedAlt": 6000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 61.0,
+    "alt": 4500
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "CHOCO",
+     "e": -11.275,
+     "n": 18.233
+    },
+    "alt": 6000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 169.0,
+    "fix": {
+     "id": "CHOCO",
+     "e": -11.275,
+     "n": 18.233
+    },
+    "alt": 6000
+   }
+  ],
+  "missedText": "Climb to 4500 then climbing left turn to 6000 direct CHOCO WP and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 4220,
+    "heightFt": 794,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 2\u00bd)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 4340,
+    "heightFt": 914,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A\u2013B (Cat C 2\u00be)."
+   }
+  ],
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "transitions": [
+   {
+    "id": "SHERY",
+    "fixes": [
+     {
+      "id": "SHERY",
+      "e": -19.583,
+      "n": -10.725,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "JAILR",
+      "e": -11.734,
+      "n": -6.405,
+      "alt": 6000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0E",
+  "name": "GPS RWY 06",
+  "pdfs": [
+   "09401G6.PDF"
+  ],
+  "amdtDate": "09/03/2026",
+  "flyable": true
+ }
+}

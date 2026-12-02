@@ -1,0 +1,181 @@
+{
+ "ILS OR LOC RWY 04": {
+  "type": "ILS",
+  "runway": "04",
+  "finalCourse": 38.6,
+  "threshold": {
+   "e": -0.318,
+   "n": -0.405,
+   "elev": 17,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "KATFI+4",
+    "e": -4.711,
+    "n": -5.909,
+    "alt": 1400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KATFI",
+    "e": -2.215,
+    "n": -2.783,
+    "alt": 1100,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW04",
+    "e": -0.318,
+    "n": -0.405,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "EWN",
+    "e": -0.097,
+    "n": 0.031,
+    "alt": 1800
+   }
+  ],
+  "missedAlt": 1800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 39.0,
+    "alt": 1800
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "EWN",
+     "e": -0.097,
+     "n": 0.031
+    },
+    "alt": 1800,
+    "navaid": {
+     "id": "EWN",
+     "e": -0.097,
+     "n": 0.031
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 38.0,
+    "fix": {
+     "id": "EWN",
+     "e": -0.097,
+     "n": 0.031
+    },
+    "alt": 1800,
+    "navaid": {
+     "id": "EWN",
+     "e": -0.097,
+     "n": 0.031
+    }
+   }
+  ],
+  "missedText": "Climb to 1800 then climbing left turn direct EWN VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 4",
+    "kind": "ILS",
+    "altitudeFt": 217,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you in the hold-in-lieu at KATFI."
+   },
+   {
+    "label": "S-LOC 4",
+    "kind": "LOC",
+    "altitudeFt": 420,
+    "heightFt": 403,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215b)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 480,
+    "heightFt": 462,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 520-1). Circling Rwy 14, 32 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.42,
+   "n": 0.52
+  },
+  "towerName": "New Bern Tower",
+  "towerFreq": "124.25",
+  "circleRunways": [
+   "4",
+   "22",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "EWN",
+    "fixes": [
+     {
+      "id": "EWN",
+      "e": -0.097,
+      "n": 0.031,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KATFI",
+      "e": -2.215,
+      "n": -2.783,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "KROVE",
+    "fixes": [
+     {
+      "id": "KROVE",
+      "e": -10.738,
+      "n": -1.175,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "KATFI",
+      "e": -2.215,
+      "n": -2.783,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2",
+  "name": "ILS OR LOC RWY 04",
+  "pdfs": [
+   "00670IL4.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

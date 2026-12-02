@@ -1,0 +1,156 @@
+{
+ "LOC RWY 31": {
+  "type": "LOC",
+  "runway": "31",
+  "finalCourse": 304.7,
+  "threshold": {
+   "e": 0.418,
+   "n": -0.316,
+   "elev": 1016,
+   "tch": 45
+  },
+  "gpaDeg": 3.27,
+  "fixes": [
+   {
+    "id": "ERTON+4",
+    "e": 8.284,
+    "n": -5.762,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ERTON",
+    "e": 4.995,
+    "n": -3.485,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.42,
+    "n": -0.317,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DARBY",
+    "e": -8.494,
+    "n": 5.058,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 305.0,
+    "alt": 2000
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 260.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 131.0,
+    "fix": {
+     "id": "DARBY",
+     "e": -8.494,
+     "n": 5.058
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "IIU",
+     "e": -36.715,
+     "n": 33.522
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 311.0,
+    "fix": {
+     "id": "DARBY",
+     "e": -8.494,
+     "n": 5.058
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "IIU",
+     "e": -36.715,
+     "n": 33.522
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 then climbing left turn to 3000 on heading 260\u00b0 and IIU VORTAC R-131 to DARBY INT and hold.",
+  "minimums": [
+   {
+    "label": "S-31",
+    "kind": "LOC",
+    "altitudeFt": 1520,
+    "heightFt": 504,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1520,
+    "heightFt": 498,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1700-1)."
+   }
+  ],
+  "localizer": {
+   "id": "I-PQQ",
+   "e": -0.296,
+   "n": 0.228
+  },
+  "circleRunways": [
+   "31",
+   "13",
+   "1",
+   "19"
+  ],
+  "transitions": [
+   {
+    "id": "DVK",
+    "fixes": [
+     {
+      "id": "DVK",
+      "e": 0.255,
+      "n": -0.082,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "ERTON",
+      "e": 4.995,
+      "n": -3.485,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1F",
+  "name": "LOC RWY 31",
+  "pdfs": [
+   "06504L31.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

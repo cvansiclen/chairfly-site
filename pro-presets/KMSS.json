@@ -1,0 +1,179 @@
+{
+ "ILS OR LOC RWY 05": {
+  "type": "ILS",
+  "runway": "05",
+  "finalCourse": 45.8,
+  "threshold": {
+   "e": -0.266,
+   "n": -0.318,
+   "elev": 205,
+   "tch": 54
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "DORIE",
+    "e": -8.605,
+    "n": -8.644,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "MISSE",
+    "e": -4.104,
+    "n": -4.055,
+    "alt": 2100,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW05",
+    "e": -0.266,
+    "n": -0.318,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MS",
+    "e": -4.104,
+    "n": -4.055,
+    "alt": 2300
+   }
+  ],
+  "missedAlt": 2300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 45.0,
+    "alt": 1200
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "MS",
+     "e": -4.104,
+     "n": -4.055
+    },
+    "alt": 2300,
+    "navaid": {
+     "id": "MS",
+     "e": -4.104,
+     "n": -4.055
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 225.0,
+    "fix": {
+     "id": "MS",
+     "e": -4.104,
+     "n": -4.055
+    },
+    "alt": 2300,
+    "navaid": {
+     "id": "MS",
+     "e": -4.104,
+     "n": -4.055
+    }
+   }
+  ],
+  "missedText": "Climb to 1200 then climbing left turn to 2300 direct MISSE LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 5",
+    "kind": "ILS",
+    "altitudeFt": 455,
+    "heightFt": 250,
+    "visibility": "\u00be SM",
+    "note": "ADF and radar required for entry."
+   },
+   {
+    "label": "S-LOC 5",
+    "kind": "LOC",
+    "altitudeFt": 800,
+    "heightFt": 595,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 800,
+    "heightFt": 579,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 9, 23, 27 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.508,
+   "n": 0.451
+  },
+  "circleRunways": [
+   "5",
+   "23",
+   "9",
+   "27"
+  ],
+  "transitions": [
+   {
+    "id": "OG",
+    "fixes": [
+     {
+      "id": "OG",
+      "e": -24.336,
+      "n": -8.448,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DORIE",
+      "e": -8.605,
+      "n": -8.644,
+      "alt": 2800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "PTD",
+    "fixes": [
+     {
+      "id": "PTD",
+      "e": -4.638,
+      "n": -12.006,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DORIE",
+      "e": -8.605,
+      "n": -8.644,
+      "alt": 2800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "3D",
+  "name": "ILS OR LOC RWY 05",
+  "pdfs": [
+   "00905IL5.PDF"
+  ],
+  "amdtDate": "10/02/2025",
+  "flyable": true
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "ILS OR LOC RWY 18": {
+  "type": "ILS",
+  "runway": "18",
+  "finalCourse": 176.2,
+  "threshold": {
+   "e": -0.028,
+   "n": 0.424,
+   "elev": 720,
+   "tch": 51
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "JOSAF+4",
+    "e": -0.636,
+    "n": 9.527,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "JOSAF",
+    "e": -0.371,
+    "n": 5.536,
+    "alt": 2400,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "HILNI",
+    "e": -0.229,
+    "n": 3.422,
+    "alt": 1480,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW18",
+    "e": -0.028,
+    "n": 0.424,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "OKM",
+    "e": 3.911,
+    "n": 1.775,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 176.0,
+    "alt": 2100
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "OKM",
+     "e": 3.911,
+     "n": 1.775
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "OKM",
+     "e": 3.911,
+     "n": 1.775
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 60.0,
+    "fix": {
+     "id": "OKM",
+     "e": 3.911,
+     "n": 1.775
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "OKM",
+     "e": 3.911,
+     "n": 1.775
+    }
+   }
+  ],
+  "missedText": "Climb to 2100 then climbing left turn to 2600 direct OKM VOR/DME and hold, continue climb-in-hold to 2600.",
+  "minimums": [
+   {
+    "label": "S-ILS 18",
+    "kind": "ILS",
+    "altitudeFt": 920,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "Pro starts you in the hold-in-lieu at JOSAF."
+   },
+   {
+    "label": "S-LOC 18",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 540,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1320,
+    "heightFt": 600,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1340-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.039,
+   "n": -0.593
+  },
+  "circleRunways": [
+   "18",
+   "36"
+  ],
+  "transitions": [
+   {
+    "id": "OKM",
+    "fixes": [
+     {
+      "id": "OKM",
+      "e": 3.911,
+      "n": 1.775,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "JOSAF",
+      "e": -0.371,
+      "n": 5.536,
+      "alt": 2400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2",
+  "name": "ILS OR LOC RWY 18",
+  "pdfs": [
+   "00727IL18.PDF"
+  ],
+  "amdtDate": "03/24/2022",
+  "flyable": true
+ }
+}

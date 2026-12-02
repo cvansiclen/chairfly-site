@@ -1,0 +1,126 @@
+{
+ "ILS OR LOC RWY 27": {
+  "type": "ILS",
+  "runway": "27",
+  "finalCourse": 273.9,
+  "threshold": {
+   "e": 0.348,
+   "n": 0.068,
+   "elev": 778,
+   "tch": 46
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "AYUYI",
+    "e": 10.116,
+    "n": -0.601,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RECKV",
+    "e": 4.529,
+    "n": -0.22,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW27",
+    "e": 0.348,
+    "n": 0.068,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JJANN",
+    "e": 1.921,
+    "n": 15.223,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 274.0,
+    "alt": 1500
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "JJANN",
+     "e": 1.921,
+     "n": 15.223
+    },
+    "alt": 4000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 153.0,
+    "fix": {
+     "id": "JJANN",
+     "e": 1.921,
+     "n": 15.223
+    },
+    "alt": 4000
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing right turn to 4000 direct JJANN and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 27",
+    "kind": "ILS",
+    "altitudeFt": 1066,
+    "heightFt": 288,
+    "visibility": "RVR 4000"
+   },
+   {
+    "label": "S-LOC 27",
+    "kind": "LOC",
+    "altitudeFt": 1240,
+    "heightFt": 462,
+    "visibility": "RVR 4000",
+    "note": "Cat A\u2013B (Cat C\u2013D RVR 5000). RNP approach GPS and radar required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1240,
+    "heightFt": 462,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1300-1). Circling NA to Rwys 8 and 26; Rwy 18 and 36 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.886,
+   "n": 0.152
+  },
+  "towerName": "Elkhart Tower",
+  "towerFreq": "119.5",
+  "circleRunways": [
+   "27",
+   "9",
+   "18",
+   "36"
+  ],
+  "amdt": "3",
+  "name": "ILS OR LOC RWY 27",
+  "pdfs": [
+   "05287IL27.PDF"
+  ],
+  "amdtDate": "06/12/2025",
+  "flyable": true
+ }
+}

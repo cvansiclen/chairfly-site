@@ -1,0 +1,158 @@
+{
+ "ILS OR LOC RWY 27": {
+  "type": "ILS",
+  "runway": "27",
+  "finalCourse": 272.7,
+  "threshold": {
+   "e": 0.569,
+   "n": -0.116,
+   "elev": 770,
+   "tch": 51
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "SEDLY+4",
+    "e": 9.823,
+    "n": -0.515,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "SEDLY",
+    "e": 5.826,
+    "n": -0.368,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW27",
+    "e": 0.569,
+    "n": -0.116,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "VP",
+    "e": 5.826,
+    "n": -0.368,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 272.0,
+    "alt": 1400
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "VP",
+     "e": 5.826,
+     "n": -0.368
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "VP",
+     "e": 5.826,
+     "n": -0.368
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 272.0,
+    "fix": {
+     "id": "VP",
+     "e": 5.826,
+     "n": -0.368
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "VP",
+     "e": 5.826,
+     "n": -0.368
+    }
+   }
+  ],
+  "missedText": "Climb to 1400, then climbing right turn to 2600 direct SEDLY LOM and hold, continue climb-in-hold to 2600.",
+  "minimums": [
+   {
+    "label": "S-ILS 27",
+    "kind": "ILS",
+    "altitudeFt": 970,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 27",
+    "kind": "LOC",
+    "altitudeFt": 1120,
+    "heightFt": 350,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 490,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1300-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.667,
+   "n": -0.068
+  },
+  "circleRunways": [
+   "27",
+   "9",
+   "18",
+   "36"
+  ],
+  "transitions": [
+   {
+    "id": "CGT",
+    "fixes": [
+     {
+      "id": "CGT",
+      "e": -25.251,
+      "n": 4.246,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SEDLY",
+      "e": 5.826,
+      "n": -0.368,
+      "alt": 2600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "3C",
+  "name": "ILS OR LOC RWY 27",
+  "pdfs": [
+   "05460IL27.PDF"
+  ],
+  "amdtDate": "06/15/2023",
+  "flyable": true
+ }
+}

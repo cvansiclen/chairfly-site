@@ -1,0 +1,171 @@
+{
+ "ILS OR LOC RWY 36": {
+  "type": "ILS",
+  "runway": "36",
+  "finalCourse": 4.6,
+  "threshold": {
+   "e": -0.043,
+   "n": -0.533,
+   "elev": 47,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HINKL",
+    "e": -0.925,
+    "n": -11.56,
+    "alt": 3400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "DIGGS",
+    "e": -0.397,
+    "n": -4.937,
+    "alt": 1500,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ZETAN",
+    "e": -0.202,
+    "n": -2.501,
+    "alt": 720,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW36",
+    "e": -0.043,
+    "n": -0.533,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "EVANN",
+    "e": 0.396,
+    "n": 4.865,
+    "alt": 2700
+   }
+  ],
+  "missedAlt": 2700,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "course": 360.0,
+    "fix": {
+     "id": "EVANN",
+     "e": 0.396,
+     "n": 4.865
+    },
+    "alt": 2700
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 182.0,
+    "fix": {
+     "id": "EVANN",
+     "e": 0.396,
+     "n": 4.865
+    },
+    "alt": 2700
+   }
+  ],
+  "missedText": "Climb to 2700 on I-PAU north course (360\u00b0) to EVANN/SPY 5.2 DME and hold, continue climb-in-hold to 2700.",
+  "minimums": [
+   {
+    "label": "S-ILS 36",
+    "kind": "ILS",
+    "altitudeFt": 247,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "ADF and DME required."
+   },
+   {
+    "label": "S-LOC 36",
+    "kind": "LOC",
+    "altitudeFt": 380,
+    "heightFt": 333,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 800,
+    "heightFt": 734,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA west of Rwy 18-36."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.057,
+   "n": 0.7
+  },
+  "circleRunways": [
+   "36",
+   "18"
+  ],
+  "circleDirection": "east",
+  "transitions": [
+   {
+    "id": "KEREC",
+    "fixes": [
+     {
+      "id": "KEREC",
+      "e": 6.999,
+      "n": 7.597,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HINKL",
+      "e": -0.925,
+      "n": -11.56,
+      "alt": 3400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "FATMU",
+    "fixes": [
+     {
+      "id": "FATMU",
+      "e": -6.233,
+      "n": -9.812,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HINKL",
+      "e": -0.925,
+      "n": -11.56,
+      "alt": 3400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "4A",
+  "name": "ILS OR LOC RWY 36",
+  "pdfs": [
+   "02119IL36.PDF"
+  ],
+  "amdtDate": "01/30/2020",
+  "flyable": true
+ }
+}

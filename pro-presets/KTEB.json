@@ -1,0 +1,162 @@
+{
+ "RNAV (GPS) RWY 01": {
+  "type": "RNAV",
+  "runway": "01",
+  "finalCourse": 52.9,
+  "threshold": {
+   "e": -0.089,
+   "n": -0.552,
+   "elev": 8,
+   "tch": 56
+  },
+  "gpaDeg": 3.1,
+  "fixes": [
+   {
+    "id": "VINGS",
+    "e": -11.042,
+    "n": -6.233,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "LEESY",
+    "e": -8.316,
+    "n": -4.651,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "DANDY",
+    "e": -5.64,
+    "n": -3.099,
+    "alt": 1300,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MULNN",
+    "e": -2.706,
+    "n": -2.528,
+    "alt": 1300,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "URRBN",
+    "e": -1.71,
+    "n": -2.263,
+    "alt": 960,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "SAQON",
+    "e": -1.126,
+    "n": -2.107,
+    "alt": 760,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "HOLSY",
+    "e": -0.463,
+    "n": -1.931,
+    "alt": 534,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW01",
+    "e": -0.089,
+    "n": -0.552,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "TEBLE",
+    "e": -3.091,
+    "n": 6.097,
+    "alt": 2000
+   },
+   {
+    "id": "UBUCK",
+    "e": -15.487,
+    "n": 6.489,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 15.0,
+    "alt": 1300
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "TEBLE",
+     "e": -3.091,
+     "n": 6.097
+    },
+    "alt": 2000
+   },
+   {
+    "pt": "CF",
+    "turn": "L",
+    "course": 272.0,
+    "fix": {
+     "id": "UBUCK",
+     "e": -15.487,
+     "n": 6.489
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 92.0,
+    "fix": {
+     "id": "UBUCK",
+     "e": -15.487,
+     "n": 6.489
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "Climb to 1300 on the FMS lateral path to Rwy 1, then climbing left turn to at or below 2000 direct TEBLE, then climbing left turn to 3000 on track 272\u00b0 to UBUCK and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 760,
+    "heightFt": 752,
+    "visibility": "2\u00bd SM",
+    "note": "Cross SAQON, then fly visual to the airport along the depicted track to Rwy 1. Radar required."
+   }
+  ],
+  "towerName": "Teterboro Tower",
+  "towerFreq": "119.5",
+  "amdt": "0A",
+  "name": "RNAV (GPS) RWY 01",
+  "pdfs": [
+   "00890R1.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

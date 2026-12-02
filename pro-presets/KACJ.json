@@ -1,0 +1,178 @@
+{
+ "ILS OR LOC RWY 23": {
+  "type": "ILS",
+  "runway": "23",
+  "finalCourse": 230.7,
+  "threshold": {
+   "e": 0.39,
+   "n": 0.278,
+   "elev": 464,
+   "tch": 62
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "LIDBE",
+    "e": 10.414,
+    "n": 8.753,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "OVZES",
+    "e": 4.358,
+    "n": 3.525,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW23",
+    "e": 0.39,
+    "n": 0.278,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LKG",
+    "e": 4.358,
+    "n": 3.525,
+    "alt": 2500
+   }
+  ],
+  "missedAlt": 2500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 230.0,
+    "alt": 1100
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "LKG",
+     "e": 4.358,
+     "n": 3.525
+    },
+    "alt": 2500,
+    "navaid": {
+     "id": "LKG",
+     "e": 4.358,
+     "n": 3.525
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 230.0,
+    "fix": {
+     "id": "LKG",
+     "e": 4.358,
+     "n": 3.525
+    },
+    "alt": 2500,
+    "navaid": {
+     "id": "LKG",
+     "e": 4.358,
+     "n": 3.525
+    }
+   }
+  ],
+  "missedText": "Climb to 1100 then climbing left turn to 2500 direct LKG NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 23",
+    "kind": "ILS",
+    "altitudeFt": 775,
+    "heightFt": 311,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "S-LOC 23",
+    "kind": "LOC",
+    "altitudeFt": 940,
+    "heightFt": 476,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215b)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 940,
+    "heightFt": 472,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 10, 28 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.496,
+   "n": -0.469
+  },
+  "circleRunways": [
+   "23",
+   "5",
+   "10",
+   "28"
+  ],
+  "transitions": [
+   {
+    "id": "VNA",
+    "fixes": [
+     {
+      "id": "VNA",
+      "e": 35.492,
+      "n": 3.691,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "LKG",
+      "e": 4.358,
+      "n": 3.525,
+      "alt": 2500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "PZD",
+    "fixes": [
+     {
+      "id": "PZD",
+      "e": -7.192,
+      "n": -26.9,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "LKG",
+      "e": 4.358,
+      "n": 3.525,
+      "alt": 2500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1E",
+  "name": "ILS OR LOC RWY 23",
+  "pdfs": [
+   "05951IL23.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

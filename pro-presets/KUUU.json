@@ -1,0 +1,205 @@
+{
+ "LOC RWY 22": {
+  "type": "LOC",
+  "runway": "22",
+  "finalCourse": 218.8,
+  "threshold": {
+   "e": 0.168,
+   "n": 0.121,
+   "elev": 172,
+   "tch": 50
+  },
+  "gpaDeg": null,
+  "fixes": [
+   {
+    "id": "SMARI+4",
+    "e": 6.381,
+    "n": 7.853,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "SMARI",
+    "e": 3.875,
+    "n": 4.736,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "DAAME",
+    "e": 1.369,
+    "n": 1.617,
+    "alt": 720,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.18,
+    "n": 0.136,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "NICOD",
+    "e": 1.706,
+    "n": -8.056,
+    "alt": 2100
+   }
+  ],
+  "missedAlt": 2100,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 165.0,
+    "alt": 2100
+   },
+   {
+    "pt": "CF",
+    "course": 165.0,
+    "fix": {
+     "id": "NICOD",
+     "e": 1.706,
+     "n": -8.056
+    },
+    "alt": 2100,
+    "navaid": {
+     "id": "PVD",
+     "e": -3.445,
+     "n": 12.844
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 345.0,
+    "fix": {
+     "id": "NICOD",
+     "e": 1.706,
+     "n": -8.056
+    },
+    "alt": 2100
+   }
+  ],
+  "missedText": "Climbing left turn to 2100 via PVD VOR/DME R-165 to NICOD INT/21.5 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-22 DAAME",
+    "kind": "LOC",
+    "altitudeFt": 640,
+    "heightFt": 468,
+    "visibility": "1 SM",
+    "note": "With DAAME (dual VOR or DME). Straight-in Rwy 22 NA at night. Pro starts you in the hold-in-lieu at SMARI."
+   },
+   {
+    "label": "S-22",
+    "kind": "LOC",
+    "altitudeFt": 720,
+    "heightFt": 548,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 760,
+    "heightFt": 588,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwys 4, 22, 34 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "I-OTI",
+   "e": -0.224,
+   "n": -0.308
+  },
+  "circleRunways": [
+   "22",
+   "4",
+   "16",
+   "34"
+  ],
+  "transitions": [
+   {
+    "id": "PVD",
+    "fixes": [
+     {
+      "id": "PVD",
+      "e": -3.445,
+      "n": 12.844,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SMARI",
+      "e": 3.875,
+      "n": 4.736,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "SEY",
+    "fixes": [
+     {
+      "id": "SEY",
+      "e": -18.447,
+      "n": -17.73,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SMARI",
+      "e": 3.875,
+      "n": 4.736,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "MVY",
+    "fixes": [
+     {
+      "id": "MVY",
+      "e": 26.901,
+      "n": -15.67,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SMARI",
+      "e": 3.875,
+      "n": 4.736,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "7G",
+  "name": "LOC RWY 22",
+  "pdfs": [
+   "05594L22.PDF"
+  ],
+  "amdtDate": "10/29/2026",
+  "flyable": true
+ }
+}

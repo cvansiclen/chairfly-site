@@ -1,0 +1,208 @@
+{
+ "ILS OR LOC RWY 10": {
+  "type": "ILS",
+  "runway": "10",
+  "finalCourse": 100.1,
+  "threshold": {
+   "e": -0.639,
+   "n": 0.111,
+   "elev": 601,
+   "tch": 53
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "EARLE+4",
+    "e": -9.178,
+    "n": 1.638,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "EARLE",
+    "e": -5.241,
+    "n": 0.93,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW10",
+    "e": -0.639,
+    "n": 0.111,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BVT",
+    "e": -5.901,
+    "n": 8.736,
+    "alt": 2400
+   }
+  ],
+  "missedAlt": 2400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 100.0,
+    "alt": 1600
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 360.0,
+    "alt": 2400
+   },
+   {
+    "pt": "CF",
+    "course": 300.0,
+    "fix": {
+     "id": "BVT",
+     "e": -5.901,
+     "n": 8.736
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "BVT",
+     "e": -5.901,
+     "n": 8.736
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 323.0,
+    "fix": {
+     "id": "BVT",
+     "e": -5.901,
+     "n": 8.736
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "BVT",
+     "e": -5.901,
+     "n": 8.736
+    }
+   }
+  ],
+  "missedText": "Climb to 1600 then climbing left turn to 2400 on heading 360\u00b0 and BVT VORTAC R-120 to BVT VORTAC and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 10",
+    "kind": "ILS",
+    "altitudeFt": 801,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 10",
+    "kind": "LOC",
+    "altitudeFt": 1060,
+    "heightFt": 459,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C \u215e, D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1160,
+    "heightFt": 554,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 23 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.594,
+   "n": -0.11
+  },
+  "towerName": "Lafayette Tower",
+  "towerFreq": "119.6",
+  "circleRunways": [
+   "10",
+   "28",
+   "5",
+   "23"
+  ],
+  "transitions": [
+   {
+    "id": "BVT",
+    "fixes": [
+     {
+      "id": "BVT",
+      "e": -5.901,
+      "n": 8.736,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "EARLE",
+      "e": -5.241,
+      "n": 0.93,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "VAGES",
+    "fixes": [
+     {
+      "id": "VAGES",
+      "e": -13.508,
+      "n": 3.582,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EARLE",
+      "e": -5.241,
+      "n": 0.93,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "POTES",
+    "fixes": [
+     {
+      "id": "POTES",
+      "e": -7.955,
+      "n": -5.2,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EARLE",
+      "e": -5.241,
+      "n": 0.93,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "11E",
+  "name": "ILS OR LOC RWY 10",
+  "pdfs": [
+   "00220IL10.PDF"
+  ],
+  "amdtDate": "09/03/2026",
+  "flyable": true
+ }
+}

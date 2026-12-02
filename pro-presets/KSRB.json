@@ -1,0 +1,173 @@
+{
+ "ILS OR LOC RWY 04": {
+  "type": "ILS",
+  "runway": "04",
+  "finalCourse": 37.7,
+  "threshold": {
+   "e": -0.338,
+   "n": -0.436,
+   "elev": 1022,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HUCHN+4",
+    "e": -5.474,
+    "n": -7.073,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HUCHN",
+    "e": -3.022,
+    "n": -3.912,
+    "alt": 2500,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "UTUCE",
+    "e": -1.524,
+    "n": -1.969,
+    "alt": 1420,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW04",
+    "e": -0.338,
+    "n": -0.436,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HEM",
+    "e": -2.938,
+    "n": -3.976,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 38.0,
+    "alt": 2500
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "HEM",
+     "e": -2.938,
+     "n": -3.976
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "HEM",
+     "e": -2.938,
+     "n": -3.976
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 218.0,
+    "fix": {
+     "id": "HEM",
+     "e": -2.938,
+     "n": -3.976
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "HEM",
+     "e": -2.938,
+     "n": -3.976
+    }
+   }
+  ],
+  "missedText": "Climb to 2500 then climbing left turn to 3000 direct HEM NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 4",
+    "kind": "ILS",
+    "altitudeFt": 1245,
+    "heightFt": 223,
+    "visibility": "\u00be SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 4 UTUCE",
+    "kind": "LOC",
+    "altitudeFt": 1380,
+    "heightFt": 358,
+    "visibility": "1 SM",
+    "note": "With UTUCE."
+   },
+   {
+    "label": "S-LOC 4",
+    "kind": "LOC",
+    "altitudeFt": 1420,
+    "heightFt": 398,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215b)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1480,
+    "heightFt": 455,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.372,
+   "n": 0.481
+  },
+  "circleRunways": [
+   "4",
+   "22"
+  ],
+  "transitions": [
+   {
+    "id": "GRILL",
+    "fixes": [
+     {
+      "id": "GRILL",
+      "e": -6.319,
+      "n": 8.08,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HUCHN",
+      "e": -3.022,
+      "n": -3.912,
+      "alt": 3600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1E",
+  "name": "ILS OR LOC RWY 04",
+  "pdfs": [
+   "06354IL4.PDF"
+  ],
+  "amdtDate": "06/15/2023",
+  "flyable": true
+ }
+}

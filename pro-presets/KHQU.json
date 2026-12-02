@@ -1,0 +1,159 @@
+{
+ "LOC RWY 10": {
+  "type": "LOC",
+  "runway": "10",
+  "finalCourse": 96.6,
+  "threshold": {
+   "e": -0.401,
+   "n": 0.047,
+   "elev": 467,
+   "tch": 49
+  },
+  "gpaDeg": 3.15,
+  "fixes": [
+   {
+    "id": "CEDAR+4",
+    "e": -8.817,
+    "n": 1.031,
+    "alt": 2200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CEDAR",
+    "e": -4.844,
+    "n": 0.564,
+    "alt": 2200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW10",
+    "e": -0.401,
+    "n": 0.047,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CEDAR",
+    "e": -4.844,
+    "n": 0.564,
+    "alt": 2400
+   }
+  ],
+  "missedAlt": 2400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 97.0,
+    "alt": 1200
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "CEDAR",
+     "e": -4.844,
+     "n": 0.564
+    },
+    "alt": 2400
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 97.0,
+    "fix": {
+     "id": "CEDAR",
+     "e": -4.844,
+     "n": 0.564
+    },
+    "alt": 2400
+   }
+  ],
+  "missedText": "Climb to 1200 then climbing left turn to 2400 direct CEDAR NDB and hold, continue climb-in-hold to 2400.",
+  "minimums": [
+   {
+    "label": "S-10",
+    "kind": "LOC",
+    "altitudeFt": 960,
+    "heightFt": 493,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215c). ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1060,
+    "heightFt": 559,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1080-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.587,
+   "n": -0.069
+  },
+  "circleRunways": [
+   "10",
+   "28"
+  ],
+  "transitions": [
+   {
+    "id": "IRQ",
+    "fixes": [
+     {
+      "id": "IRQ",
+      "e": 18.45,
+      "n": 9.393,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CEDAR",
+      "e": -4.844,
+      "n": 0.564,
+      "alt": 2200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ANNAN",
+    "fixes": [
+     {
+      "id": "ANNAN",
+      "e": -11.566,
+      "n": -3.481,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "CEDAR",
+      "e": -4.844,
+      "n": 0.564,
+      "alt": 2200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2",
+  "name": "LOC RWY 10",
+  "pdfs": [
+   "06201L10.PDF"
+  ],
+  "amdtDate": "10/29/2026",
+  "flyable": true
+ }
+}

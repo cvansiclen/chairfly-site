@@ -1,0 +1,159 @@
+{
+ "ILS OR LOC RWY 10": {
+  "type": "ILS",
+  "runway": "10",
+  "finalCourse": 95.9,
+  "threshold": {
+   "e": -0.815,
+   "n": 0.099,
+   "elev": 74,
+   "tch": 59
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "PESTE+4",
+    "e": -8.71,
+    "n": 0.986,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "PESTE",
+    "e": -4.739,
+    "n": 0.505,
+    "alt": 1500,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW10",
+    "e": -0.815,
+    "n": 0.099,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "COY",
+    "e": 6.083,
+    "n": 0.626,
+    "alt": 2400
+   }
+  ],
+  "missedAlt": 2400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 97.0,
+    "alt": 700
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "COY",
+     "e": 6.083,
+     "n": 0.626
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "COY",
+     "e": 6.083,
+     "n": 0.626
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 257.0,
+    "fix": {
+     "id": "COY",
+     "e": 6.083,
+     "n": 0.626
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "COY",
+     "e": 6.083,
+     "n": 0.626
+    }
+   }
+  ],
+  "missedText": "Climb to 700 then climbing left turn to 2400 direct COY VOR/DME and hold, continue climb-in-hold to 2400.",
+  "minimums": [
+   {
+    "label": "S-ILS 10",
+    "kind": "ILS",
+    "altitudeFt": 375,
+    "heightFt": 301,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 10",
+    "kind": "LOC",
+    "altitudeFt": 480,
+    "heightFt": 406,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 520,
+    "heightFt": 446,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 600-1). Circling NA north of Rwy 10-28."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.821,
+   "n": -0.096
+  },
+  "towerName": "St. Croix Tower",
+  "towerFreq": "118.6",
+  "circleRunways": [
+   "10",
+   "28"
+  ],
+  "circleDirection": "south",
+  "transitions": [
+   {
+    "id": "COY",
+    "fixes": [
+     {
+      "id": "COY",
+      "e": 6.083,
+      "n": 0.626,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "PESTE",
+      "e": -4.739,
+      "n": 0.505,
+      "alt": 2400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "7C",
+  "name": "ILS OR LOC RWY 10",
+  "pdfs": [
+   "05008IL10.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

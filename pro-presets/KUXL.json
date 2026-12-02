@@ -1,0 +1,186 @@
+{
+ "LOC RWY 15": {
+  "type": "LOC",
+  "runway": "15",
+  "finalCourse": 146.1,
+  "threshold": {
+   "e": -0.228,
+   "n": 0.343,
+   "elev": 10,
+   "tch": 40
+  },
+  "gpaDeg": 3.25,
+  "fixes": [
+   {
+    "id": "AUR+4",
+    "e": -4.791,
+    "n": 7.19,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "AUR",
+    "e": -2.583,
+    "n": 3.854,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "WEDIT",
+    "e": -0.919,
+    "n": 1.386,
+    "alt": 480,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW15",
+    "e": -0.228,
+    "n": 0.343,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "AUR",
+    "e": -2.583,
+    "n": 3.854,
+    "alt": 2400
+   }
+  ],
+  "missedAlt": 2400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 146.0,
+    "alt": 500
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "AUR",
+     "e": -2.583,
+     "n": 3.854
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "AUR",
+     "e": -2.583,
+     "n": 3.854
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 146.0,
+    "fix": {
+     "id": "AUR",
+     "e": -2.583,
+     "n": 3.854
+    },
+    "alt": 2400,
+    "navaid": {
+     "id": "AUR",
+     "e": -2.583,
+     "n": 3.854
+    }
+   }
+  ],
+  "missedText": "Climb to 500 then climbing right turn to 2400 direct AUR NDB and hold, continue climb-in-hold to 2400.",
+  "minimums": [
+   {
+    "label": "S-15 WEDIT",
+    "kind": "LOC",
+    "altitudeFt": 380,
+    "heightFt": 370,
+    "visibility": "\u00be SM",
+    "note": "With WEDIT. ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-15",
+    "kind": "LOC",
+    "altitudeFt": 480,
+    "heightFt": 470,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C 1\u00bc, D 1\u00bd)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 480,
+    "heightFt": 470,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 520-1). With WEDIT: 420-1."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.322,
+   "n": -0.485
+  },
+  "circleRunways": [
+   "15",
+   "33"
+  ],
+  "transitions": [
+   {
+    "id": "LCH",
+    "fixes": [
+     {
+      "id": "LCH",
+      "e": 13.966,
+      "n": 1.582,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "AUR",
+      "e": -2.583,
+      "n": 3.854,
+      "alt": 1800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "STRUT",
+    "fixes": [
+     {
+      "id": "STRUT",
+      "e": -6.372,
+      "n": 1.001,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "AUR",
+      "e": -2.583,
+      "n": 3.854,
+      "alt": 1800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2B",
+  "name": "LOC RWY 15",
+  "pdfs": [
+   "06934L15.PDF"
+  ],
+  "amdtDate": "10/29/2026",
+  "flyable": true
+ }
+}

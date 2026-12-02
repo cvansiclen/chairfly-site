@@ -1,0 +1,134 @@
+{
+ "ILS OR LOC RWY 14": {
+  "type": "ILS",
+  "runway": "14",
+  "finalCourse": 136.4,
+  "threshold": {
+   "e": -0.437,
+   "n": 0.415,
+   "elev": 266,
+   "tch": 54
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "ZUTKI+4",
+    "e": -6.619,
+    "n": 6.921,
+    "alt": 1900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ZUTKI",
+    "e": -3.866,
+    "n": 4.02,
+    "alt": 1900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW14",
+    "e": -0.437,
+    "n": 0.415,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HAH",
+    "e": 0.216,
+    "n": 4.598,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 136.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "HAH",
+     "e": 0.216,
+     "n": 4.598
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "HAH",
+     "e": 0.216,
+     "n": 4.598
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 182.0,
+    "fix": {
+     "id": "HAH",
+     "e": 0.216,
+     "n": 4.598
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "HAH",
+     "e": 0.216,
+     "n": 4.598
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 then left turn direct HAH NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 14",
+    "kind": "ILS",
+    "altitudeFt": 575,
+    "heightFt": 309,
+    "visibility": "1 SM",
+    "note": "RNP approach GPS required for entry. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 14",
+    "kind": "LOC",
+    "altitudeFt": 740,
+    "heightFt": 474,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 740,
+    "heightFt": 468,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 820-1). Circling Rwy 36 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.416,
+   "n": -0.483
+  },
+  "circleRunways": [
+   "14",
+   "32",
+   "18",
+   "36"
+  ],
+  "amdt": "3",
+  "name": "ILS OR LOC RWY 14",
+  "pdfs": [
+   "00967IL14.PDF"
+  ],
+  "amdtDate": "10/05/2023",
+  "flyable": true
+ }
+}

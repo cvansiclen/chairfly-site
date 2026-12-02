@@ -1,0 +1,127 @@
+{
+ "LOC RWY 10": {
+  "type": "LOC",
+  "runway": "10",
+  "finalCourse": 104.1,
+  "threshold": {
+   "e": -0.381,
+   "n": -0.003,
+   "elev": 308,
+   "tch": 42
+  },
+  "gpaDeg": 3.08,
+  "fixes": [
+   {
+    "id": "OKBAE",
+    "e": -10.226,
+    "n": 2.358,
+    "alt": 2200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "OHY",
+    "e": -4.391,
+    "n": 1.005,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW10",
+    "e": -0.381,
+    "n": -0.003,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "OHY",
+    "e": -4.391,
+    "n": 1.005,
+    "alt": 2200
+   }
+  ],
+  "missedAlt": 2200,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 104.0,
+    "alt": 800
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "OHY",
+     "e": -4.391,
+     "n": 1.005
+    },
+    "alt": 2200,
+    "navaid": {
+     "id": "OHY",
+     "e": -4.391,
+     "n": 1.005
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 104.0,
+    "fix": {
+     "id": "OHY",
+     "e": -4.391,
+     "n": 1.005
+    },
+    "alt": 2200,
+    "navaid": {
+     "id": "OHY",
+     "e": -4.391,
+     "n": 1.005
+    }
+   }
+  ],
+  "missedText": "Climb to 800 then climbing right turn to 2200 direct OHY NDB and hold, continue climb-in-hold to 2200.",
+  "minimums": [
+   {
+    "label": "S-10",
+    "kind": "LOC",
+    "altitudeFt": 660,
+    "heightFt": 352,
+    "visibility": "1 SM",
+    "note": "ADF and RNP approach GPS or radar required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 820,
+    "heightFt": 510,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 28 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.582,
+   "n": -0.236
+  },
+  "circleRunways": [
+   "10",
+   "28",
+   "6",
+   "24"
+  ],
+  "amdt": "1A",
+  "name": "LOC RWY 10",
+  "pdfs": [
+   "05355L10.PDF"
+  ],
+  "amdtDate": "09/08/2022",
+  "flyable": true
+ }
+}

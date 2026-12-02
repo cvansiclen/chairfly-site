@@ -1,0 +1,119 @@
+{
+ "ILS OR LOC RWY 31": {
+  "type": "ILS",
+  "runway": "31",
+  "finalCourse": 316.1,
+  "threshold": {
+   "e": 0.284,
+   "n": -0.466,
+   "elev": 842,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "AGENS+4",
+    "e": 7.206,
+    "n": -7.664,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "AGENS",
+    "e": 4.432,
+    "n": -4.782,
+    "alt": 2800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW31",
+    "e": 0.284,
+    "n": -0.466,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JODUN",
+    "e": -8.715,
+    "n": 8.857,
+    "alt": 2800
+   }
+  ],
+  "missedAlt": 2800,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "JODUN",
+     "e": -8.715,
+     "n": 8.857
+    },
+    "alt": 2800
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 136.0,
+    "fix": {
+     "id": "JODUN",
+     "e": -8.715,
+     "n": 8.857
+    },
+    "alt": 2800
+   }
+  ],
+  "missedText": "Climb to 2800 direct JODUN and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 31",
+    "kind": "ILS",
+    "altitudeFt": 1042,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "RNP approach GPS and DME required. Pro starts you in the hold-in-lieu at AGENS."
+   },
+   {
+    "label": "S-LOC 31",
+    "kind": "LOC",
+    "altitudeFt": 1300,
+    "heightFt": 458,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1300,
+    "heightFt": 454,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.518,
+   "n": 0.366
+  },
+  "circleRunways": [
+   "31",
+   "13",
+   "4",
+   "22"
+  ],
+  "amdt": "7",
+  "name": "ILS OR LOC RWY 31",
+  "pdfs": [
+   "00915IL31.PDF"
+  ],
+  "amdtDate": "09/05/2024",
+  "flyable": true
+ }
+}

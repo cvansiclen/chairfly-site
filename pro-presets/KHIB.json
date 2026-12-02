@@ -1,0 +1,302 @@
+{
+ "ILS OR LOC RWY 13": {
+  "type": "ILS",
+  "runway": "13",
+  "finalCourse": 130.2,
+  "threshold": {
+   "e": -0.367,
+   "n": 0.293,
+   "elev": 1354,
+   "tch": 48
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "PUPCI+4",
+    "e": -7.886,
+    "n": 6.662,
+    "alt": 3500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "PUPCI",
+    "e": -4.835,
+    "n": 4.075,
+    "alt": 3300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW13",
+    "e": -0.367,
+    "n": 0.293,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HIB",
+    "e": 5.656,
+    "n": -4.908,
+    "alt": 3600
+   }
+  ],
+  "missedAlt": 3600,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 310.0,
+    "fix": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    }
+   }
+  ],
+  "missedText": "Climb to 3600 direct HIB VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 13",
+    "kind": "ILS",
+    "altitudeFt": 1554,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "DME required. Pro starts you in the hold-in-lieu at PUPCI."
+   },
+   {
+    "label": "S-LOC 13",
+    "kind": "LOC",
+    "altitudeFt": 2060,
+    "heightFt": 706,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2060,
+    "heightFt": 706,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.609,
+   "n": -0.535
+  },
+  "circleRunways": [
+   "13",
+   "31",
+   "4",
+   "22"
+  ],
+  "transitions": [
+   {
+    "id": "HIB",
+    "fixes": [
+     {
+      "id": "HIB",
+      "e": 5.656,
+      "n": -4.908,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "PUPCI",
+      "e": -4.835,
+      "n": 4.075,
+      "alt": 3500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1B",
+  "name": "ILS OR LOC RWY 13",
+  "pdfs": [
+   "05159IL13.PDF"
+  ],
+  "amdtDate": "03/21/2024",
+  "flyable": true
+ },
+ "ILS OR LOC RWY 31": {
+  "type": "ILS",
+  "runway": "31",
+  "finalCourse": 310.9,
+  "threshold": {
+   "e": 0.479,
+   "n": -0.425,
+   "elev": 1345,
+   "tch": 60
+  },
+  "gpaDeg": 2.9,
+  "fixes": [
+   {
+    "id": "HIB+4",
+    "e": 8.707,
+    "n": -7.495,
+    "alt": 3600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HIB",
+    "e": 5.656,
+    "n": -4.908,
+    "alt": 3600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "BOYAC",
+    "e": 1.898,
+    "n": -1.63,
+    "alt": 1740,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW31",
+    "e": 0.479,
+    "n": -0.425,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HIB",
+    "e": 5.656,
+    "n": -4.908,
+    "alt": 3600
+   }
+  ],
+  "missedAlt": 3600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 310.0,
+    "alt": 2500
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 310.0,
+    "fix": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "HIB",
+     "e": 5.656,
+     "n": -4.908
+    }
+   }
+  ],
+  "missedText": "Climb to 2500 then climbing right turn to 3600 direct HIB VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 31",
+    "kind": "ILS",
+    "altitudeFt": 1545,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "Pro starts you in the hold-in-lieu at HIB."
+   },
+   {
+    "label": "S-LOC 31 BOYAC",
+    "kind": "LOC",
+    "altitudeFt": 1680,
+    "heightFt": 335,
+    "visibility": "\u00bd SM",
+    "note": "With BOYAC (DME from HIB VOR/DME)."
+   },
+   {
+    "label": "S-LOC 31",
+    "kind": "LOC",
+    "altitudeFt": 1740,
+    "heightFt": 395,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1900,
+    "heightFt": 546,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.495,
+   "n": 0.404
+  },
+  "circleRunways": [
+   "31",
+   "13",
+   "4",
+   "22"
+  ],
+  "amdt": "13B",
+  "name": "ILS OR LOC RWY 31",
+  "pdfs": [
+   "05159IL31.PDF"
+  ],
+  "amdtDate": "03/21/2024",
+  "flyable": true
+ }
+}

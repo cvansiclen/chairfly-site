@@ -1,0 +1,191 @@
+{
+ "ILS OR LOC RWY 18": {
+  "type": "ILS",
+  "runway": "18",
+  "finalCourse": 179.5,
+  "threshold": {
+   "e": -0.043,
+   "n": 0.414,
+   "elev": 44,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "BARUN",
+    "e": -0.166,
+    "n": 15.102,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ANGER",
+    "e": -0.082,
+    "n": 5.079,
+    "alt": 1800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW18",
+    "e": -0.043,
+    "n": 0.414,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ANGER",
+    "e": -0.082,
+    "n": 5.079,
+    "alt": 1800
+   }
+  ],
+  "missedAlt": 1800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 180.0,
+    "alt": 1800
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "ANGER",
+     "e": -0.082,
+     "n": 5.079
+    },
+    "alt": 1800
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 180.0,
+    "fix": {
+     "id": "ANGER",
+     "e": -0.082,
+     "n": 5.079
+    },
+    "alt": 1800
+   }
+  ],
+  "missedText": "Climb to 1800 then left turn on 345\u00b0 bearing to ANGER LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 18",
+    "kind": "ILS",
+    "altitudeFt": 250,
+    "heightFt": 206,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 18",
+    "kind": "LOC",
+    "altitudeFt": 540,
+    "heightFt": 496,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 540,
+    "heightFt": 494,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.036,
+   "n": -0.58
+  },
+  "towerName": "Hammond Tower",
+  "towerFreq": "120.575",
+  "circleRunways": [
+   "18",
+   "36",
+   "13",
+   "31"
+  ],
+  "transitions": [
+   {
+    "id": "MCB",
+    "fixes": [
+     {
+      "id": "MCB",
+      "e": 8.279,
+      "n": 46.966,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "BARUN",
+      "e": -0.166,
+      "n": 15.102,
+      "alt": 1900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "RYTHM",
+    "fixes": [
+     {
+      "id": "RYTHM",
+      "e": 11.179,
+      "n": 1.112,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "ANGER",
+      "e": -0.082,
+      "n": 5.079,
+      "alt": 1800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "RQR",
+    "fixes": [
+     {
+      "id": "RQR",
+      "e": -8.799,
+      "n": -26.051,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "ANGER",
+      "e": -0.082,
+      "n": 5.079,
+      "alt": 1800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "5A",
+  "name": "ILS OR LOC RWY 18",
+  "pdfs": [
+   "06035IL18.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

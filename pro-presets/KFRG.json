@@ -1,0 +1,160 @@
+{
+ "ILS OR LOC RWY 14": {
+  "type": "ILS",
+  "runway": "14",
+  "finalCourse": 146.3,
+  "threshold": {
+   "e": -0.228,
+   "n": 0.311,
+   "elev": 77,
+   "tch": 60
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "FRIKK+4",
+    "e": -4.573,
+    "n": 6.841,
+    "alt": 1600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "FRIKK",
+    "e": -2.359,
+    "n": 3.509,
+    "alt": 1400,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW14",
+    "e": -0.228,
+    "n": 0.311,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DPK",
+    "e": 5.749,
+    "n": 2.431,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 146.0,
+    "alt": 800
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "DPK",
+     "e": 5.749,
+     "n": 2.431
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "DPK",
+     "e": 5.749,
+     "n": 2.431
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 200.0,
+    "fix": {
+     "id": "DPK",
+     "e": 5.749,
+     "n": 2.431
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "DPK",
+     "e": 5.749,
+     "n": 2.431
+    }
+   }
+  ],
+  "missedText": "Climb to 800 then climbing left turn to 3000 direct DPK VOR/DME and hold, continue climb-in-hold to 3000.",
+  "minimums": [
+   {
+    "label": "S-ILS 14",
+    "kind": "ILS",
+    "altitudeFt": 338,
+    "heightFt": 260,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you in the hold-in-lieu at FRIKK."
+   },
+   {
+    "label": "S-LOC 14",
+    "kind": "LOC",
+    "altitudeFt": 560,
+    "heightFt": 483,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215b)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 640,
+    "heightFt": 559,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 720-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.427,
+   "n": -0.673
+  },
+  "towerName": "Republic Tower",
+  "towerFreq": "118.8",
+  "circleRunways": [
+   "14",
+   "32",
+   "1",
+   "19"
+  ],
+  "transitions": [
+   {
+    "id": "DPK",
+    "fixes": [
+     {
+      "id": "DPK",
+      "e": 5.749,
+      "n": 2.431,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "FRIKK",
+      "e": -2.359,
+      "n": 3.509,
+      "alt": 1900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "8H",
+  "name": "ILS OR LOC RWY 14",
+  "pdfs": [
+   "00704IL14.PDF"
+  ],
+  "amdtDate": "07/11/2024",
+  "flyable": true
+ }
+}

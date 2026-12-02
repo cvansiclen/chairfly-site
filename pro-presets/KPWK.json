@@ -1,0 +1,154 @@
+{
+ "ILS OR LOC RWY 16": {
+  "type": "ILS",
+  "runway": "16",
+  "finalCourse": 160.7,
+  "threshold": {
+   "e": -0.211,
+   "n": 0.514,
+   "elev": 643,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "OBK+4",
+    "e": -3.309,
+    "n": 10.238,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "OBK",
+    "e": -1.987,
+    "n": 6.463,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "",
+    "navaid": true
+   },
+   {
+    "id": "PAMME",
+    "e": -1.881,
+    "n": 5.271,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "FUGIO",
+    "e": -0.873,
+    "n": 2.403,
+    "alt": 1320,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW16",
+    "e": -0.211,
+    "n": 0.514,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "OBK",
+    "e": -1.987,
+    "n": 6.463,
+    "alt": 2700
+   }
+  ],
+  "missedAlt": 2700,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 161.0,
+    "alt": 1400
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "OBK",
+     "e": -1.987,
+     "n": 6.463
+    },
+    "alt": 2700,
+    "navaid": {
+     "id": "OBK",
+     "e": -1.987,
+     "n": 6.463
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 163.0,
+    "fix": {
+     "id": "OBK",
+     "e": -1.987,
+     "n": 6.463
+    },
+    "alt": 2700,
+    "navaid": {
+     "id": "OBK",
+     "e": -1.987,
+     "n": 6.463
+    }
+   }
+  ],
+  "missedText": "Climb to 1400 then climbing left turn to 2700 direct OBK VOR/DME and hold, continue climb-in-hold to 2700.",
+  "minimums": [
+   {
+    "label": "S-ILS 16",
+    "kind": "ILS",
+    "altitudeFt": 927,
+    "heightFt": 284,
+    "visibility": "\u215e SM",
+    "note": "DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 16",
+    "kind": "LOC",
+    "altitudeFt": 1020,
+    "heightFt": 377,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1140,
+    "heightFt": 493,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1160-1). Circling Rwy 6, 12, 24, 30 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.117,
+   "n": -0.422
+  },
+  "towerName": "Executive Tower",
+  "towerFreq": "119.9",
+  "circleRunways": [
+   "16",
+   "34",
+   "12",
+   "30"
+  ],
+  "amdt": "3A",
+  "name": "ILS OR LOC RWY 16",
+  "pdfs": [
+   "05028IL16.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

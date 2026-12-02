@@ -1,0 +1,292 @@
+{
+ "RNAV (GPS) T RWY 29": {
+  "type": "RNAV",
+  "runway": "29",
+  "finalCourse": 347.3,
+  "threshold": {
+   "e": 0.621,
+   "n": 0.397,
+   "elev": 10,
+   "tch": 60
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "COWWE",
+    "e": -3.485,
+    "n": -4.605,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TIRYN",
+    "e": 1.463,
+    "n": -3.339,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "DDUUK",
+    "e": 3.094,
+    "n": -1.868,
+    "alt": 1300,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "LEVDE",
+    "e": 2.765,
+    "n": -0.301,
+    "alt": 790,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW29",
+    "e": 0.621,
+    "n": 0.397,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DWIZZ",
+    "e": -11.837,
+    "n": -3.168,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "DWIZZ",
+     "e": -11.837,
+     "n": -3.168
+    },
+    "alt": 2000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 248.0,
+    "fix": {
+     "id": "DWIZZ",
+     "e": -11.837,
+     "n": -3.168
+    },
+    "alt": 2000
+   }
+  ],
+  "missedText": "(Do not exceed 165K until Rwy 29.) Climb to 2000 on the extended visual approach track to Rwy 29, then left turn direct DWIZZ and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 1300,
+    "heightFt": 1290,
+    "visibility": "4 SM",
+    "note": "Cross DDUUK, then fly visual to the airport along the depicted track to Rwy 29. Radar required. Straight-in Rwy 29 NA at night."
+   }
+  ],
+  "towerName": "Newark Tower",
+  "towerFreq": "118.3",
+  "transitions": [
+   {
+    "id": "GRITY",
+    "fixes": [
+     {
+      "id": "GRITY",
+      "e": -7.186,
+      "n": -9.234,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "COWWE",
+      "e": -3.485,
+      "n": -4.605,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0",
+  "name": "RNAV (GPS) T RWY 29",
+  "pdfs": [
+   "00285RT29.PDF"
+  ],
+  "amdtDate": "03/20/2025",
+  "flyable": true
+ },
+ "RNAV (GPS) W RWY 29": {
+  "type": "RNAV",
+  "runway": "29",
+  "finalCourse": 248.2,
+  "threshold": {
+   "e": 0.621,
+   "n": 0.397,
+   "elev": 10,
+   "tch": 60
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "IZEKO",
+    "e": 6.196,
+    "n": 7.452,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "PRYRR",
+    "e": 5.646,
+    "n": 4.715,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "JIMLO",
+    "e": 5.27,
+    "n": 2.851,
+    "alt": 1900,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "AFISK",
+    "e": 4.521,
+    "n": 1.959,
+    "alt": 1600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "AXELL",
+    "e": 3.073,
+    "n": 0.23,
+    "alt": 880,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "NOWAY",
+    "e": 1.902,
+    "n": -0.02,
+    "alt": 500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW29",
+    "e": 0.621,
+    "n": 0.397,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MUFIE",
+    "e": -9.878,
+    "n": 3.802,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 288.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "MUFIE",
+     "e": -9.878,
+     "n": 3.802
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 288.0,
+    "fix": {
+     "id": "MUFIE",
+     "e": -9.878,
+     "n": 3.802
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "(Do not exceed 165K until Rwy 29.) Climb to 2000 on the extended visual approach track to Rwy 29, then climb to 3000 direct MUFIE and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 880,
+    "heightFt": 870,
+    "visibility": "3 SM",
+    "note": "Cross AXELL, then fly visual to the airport along the depicted track to Rwy 29. Radar required. Straight-in Rwy 29 NA at night."
+   }
+  ],
+  "towerName": "Newark Tower",
+  "towerFreq": "118.3",
+  "transitions": [
+   {
+    "id": "PATRN",
+    "fixes": [
+     {
+      "id": "PATRN",
+      "e": 4.145,
+      "n": 14.36,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "IZEKO",
+      "e": 6.196,
+      "n": 7.452,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0B",
+  "name": "RNAV (GPS) W RWY 29",
+  "pdfs": [
+   "00285RW29.PDF"
+  ],
+  "amdtDate": "01/22/2026",
+  "flyable": true
+ }
+}

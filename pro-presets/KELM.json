@@ -1,0 +1,138 @@
+{
+ "ILS OR LOC RWY 24": {
+  "type": "ILS",
+  "runway": "24",
+  "finalCourse": 242.6,
+  "threshold": {
+   "e": 0.552,
+   "n": 0.337,
+   "elev": 955,
+   "tch": 53
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "IREKE",
+    "e": 12.947,
+    "n": 6.813,
+    "alt": 4000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ALP",
+    "e": 6.542,
+    "n": 3.446,
+    "alt": 3200,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ERINN",
+    "e": 3.47,
+    "n": 1.867,
+    "alt": 2060,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW24",
+    "e": 0.552,
+    "n": 0.337,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "UNOLY",
+    "e": -12.783,
+    "n": -6.7,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "fix": {
+     "id": "UNOLY",
+     "e": -12.783,
+     "n": -6.7
+    },
+    "alt": 4000
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 62.0,
+    "fix": {
+     "id": "UNOLY",
+     "e": -12.783,
+     "n": -6.7
+    },
+    "alt": 4000
+   }
+  ],
+  "missedText": "Climb to 4000 direct UNOLY/radar and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 24",
+    "kind": "ILS",
+    "altitudeFt": 1155,
+    "heightFt": 200,
+    "visibility": "RVR 2400",
+    "note": "Radar required. Missed needs 260 ft/NM to 2400."
+   },
+   {
+    "label": "S-LOC 24 ERINN",
+    "kind": "LOC",
+    "altitudeFt": 1600,
+    "heightFt": 645,
+    "visibility": "RVR 2400",
+    "note": "With ERINN."
+   },
+   {
+    "label": "S-LOC 24",
+    "kind": "LOC",
+    "altitudeFt": 2060,
+    "heightFt": 1105,
+    "visibility": "RVR 4000",
+    "note": "Cat A (Cat B RVR 5500, C\u2013D 3)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2060,
+    "heightFt": 1105,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 2080-1\u00bd). With ERINN: 2020-1\u00bc. Circling NA to Rwys 5 and 23; Rwy 10 NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.646,
+   "n": -0.291
+  },
+  "towerName": "Elmira Tower",
+  "towerFreq": "121.1",
+  "circleRunways": [
+   "24",
+   "6",
+   "10",
+   "28"
+  ],
+  "amdt": "20",
+  "name": "ILS OR LOC RWY 24",
+  "pdfs": [
+   "00131IL24.PDF"
+  ],
+  "amdtDate": "12/31/2020",
+  "flyable": true
+ }
+}

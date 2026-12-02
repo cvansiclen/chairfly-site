@@ -1,0 +1,127 @@
+{
+ "ILS Y OR LOC RWY 35": {
+  "type": "ILS",
+  "runway": "35",
+  "finalCourse": 349.3,
+  "threshold": {
+   "e": 0.001,
+   "n": -0.422,
+   "elev": 31,
+   "tch": 37
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "IRULE",
+    "e": 2.246,
+    "n": -12.375,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "AIRLI",
+    "e": 0.872,
+    "n": -5.047,
+    "alt": 1700,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW35",
+    "e": 0.001,
+    "n": -0.422,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "AIRLI",
+    "e": 0.872,
+    "n": -5.047,
+    "alt": 1800
+   }
+  ],
+  "missedAlt": 1800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 349.0,
+    "alt": 600
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "AIRLI",
+     "e": 0.872,
+     "n": -5.047
+    },
+    "alt": 1800
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 349.0,
+    "fix": {
+     "id": "AIRLI",
+     "e": 0.872,
+     "n": -5.047
+    },
+    "alt": 1800
+   }
+  ],
+  "missedText": "Climb to 600 then climbing left turn to 1800 direct AIRLI LOM and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 35",
+    "kind": "ILS",
+    "altitudeFt": 242,
+    "heightFt": 211,
+    "visibility": "RVR 2400",
+    "note": "ADF and radar required."
+   },
+   {
+    "label": "S-LOC 35",
+    "kind": "LOC",
+    "altitudeFt": 500,
+    "heightFt": 469,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013D RVR 5000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 560,
+    "heightFt": 528,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.245,
+   "n": 0.879
+  },
+  "towerName": "Wilmington Tower",
+  "towerFreq": "119.9",
+  "circleRunways": [
+   "35",
+   "17",
+   "6",
+   "24"
+  ],
+  "amdt": "22D",
+  "name": "ILS Y OR LOC RWY 35",
+  "pdfs": [
+   "00459IYL35.PDF"
+  ],
+  "amdtDate": "06/20/2019",
+  "flyable": true
+ }
+}

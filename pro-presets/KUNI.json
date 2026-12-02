@@ -1,0 +1,133 @@
+{
+ "ILS OR LOC RWY 25": {
+  "type": "ILS",
+  "runway": "25",
+  "finalCourse": 246.4,
+  "threshold": {
+   "e": 0.422,
+   "n": 0.183,
+   "elev": 765,
+   "tch": 49
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "FARLN",
+    "e": 18.64,
+    "n": 8.006,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "UGS",
+    "e": 5.06,
+    "n": 2.205,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW25",
+    "e": 0.422,
+    "n": 0.183,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "UGS",
+    "e": 5.06,
+    "n": 2.205,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 247.0,
+    "alt": 2600
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "UGS",
+     "e": 5.06,
+     "n": 2.205
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "UGS",
+     "e": 5.06,
+     "n": 2.205
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 247.0,
+    "fix": {
+     "id": "UGS",
+     "e": 5.06,
+     "n": 2.205
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "UGS",
+     "e": 5.06,
+     "n": 2.205
+    }
+   }
+  ],
+  "missedText": "Climb to 2600 then climbing left turn to 3000 direct UGS NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 25",
+    "kind": "ILS",
+    "altitudeFt": 974,
+    "heightFt": 209,
+    "visibility": "\u00be SM",
+    "note": "ADF required; radar for entry at FARLN."
+   },
+   {
+    "label": "S-LOC 25",
+    "kind": "LOC",
+    "altitudeFt": 1420,
+    "heightFt": 655,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1420,
+    "heightFt": 654,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.442,
+   "n": -0.192
+  },
+  "circleRunways": [
+   "25",
+   "7"
+  ],
+  "amdt": "3",
+  "name": "ILS OR LOC RWY 25",
+  "pdfs": [
+   "05861IL25.PDF"
+  ],
+  "amdtDate": "10/02/2025",
+  "flyable": true
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "ILS OR LOC RWY 09": {
+  "type": "ILS",
+  "runway": "09",
+  "finalCourse": 91.7,
+  "threshold": {
+   "e": -0.465,
+   "n": 0.271,
+   "elev": 19,
+   "tch": 51
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GIBLE+4",
+    "e": -13.765,
+    "n": 0.808,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GIBLE",
+    "e": -9.776,
+    "n": 0.515,
+    "alt": 1600,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "JOBOP",
+    "e": -5.254,
+    "n": 0.409,
+    "alt": 1600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "YOCUB",
+    "e": -1.96,
+    "n": 0.329,
+    "alt": 520,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW09",
+    "e": -0.465,
+    "n": 0.271,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BASSO",
+    "e": -16.36,
+    "n": -7.733,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 91.0,
+    "alt": 1000
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 272.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 219.0,
+    "fix": {
+     "id": "BASSO",
+     "e": -16.36,
+     "n": -7.733
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "CHS",
+     "e": -0.728,
+     "n": 11.705
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 39.0,
+    "fix": {
+     "id": "BASSO",
+     "e": -16.36,
+     "n": -7.733
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "CHS",
+     "e": -0.728,
+     "n": 11.705
+    }
+   }
+  ],
+  "missedText": "Climb to 1000 then climbing right turn to 3000 on heading 272\u00b0 and on CHS VORTAC R-219 to BASSO/CHS 24.9 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 9",
+    "kind": "ILS",
+    "altitudeFt": 275,
+    "heightFt": 256,
+    "visibility": "\u00be SM",
+    "note": "DME required. Localizer is offset 2.79\u00b0. Pro starts you in the hold-in-lieu at GIBLE."
+   },
+   {
+    "label": "S-LOC 9 YOCUB",
+    "kind": "LOC",
+    "altitudeFt": 380,
+    "heightFt": 361,
+    "visibility": "1 SM",
+    "note": "With YOCUB."
+   },
+   {
+    "label": "S-LOC 9",
+    "kind": "LOC",
+    "altitudeFt": 520,
+    "heightFt": 501,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215c)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 520,
+    "heightFt": 501,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. With YOCUB: 460-1."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.523,
+   "n": 0.206
+  },
+  "circleRunways": [
+   "9",
+   "27",
+   "4",
+   "22"
+  ],
+  "transitions": [
+   {
+    "id": "CHS",
+    "fixes": [
+     {
+      "id": "CHS",
+      "e": -0.728,
+      "n": 11.705,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GIBLE",
+      "e": -9.776,
+      "n": 0.515,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2E",
+  "name": "ILS OR LOC RWY 09",
+  "pdfs": [
+   "05354IL9.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

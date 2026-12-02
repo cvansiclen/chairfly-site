@@ -1,0 +1,169 @@
+{
+ "LOC RWY 06": {
+  "type": "LOC",
+  "runway": "06",
+  "finalCourse": 58.9,
+  "threshold": {
+   "e": -0.392,
+   "n": -0.225,
+   "elev": 526,
+   "tch": 53
+  },
+  "gpaDeg": 3.36,
+  "fixes": [
+   {
+    "id": "HXO+4",
+    "e": -8.263,
+    "n": -4.875,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HXO",
+    "e": -4.795,
+    "n": -2.881,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW06",
+    "e": -0.392,
+    "n": -0.225,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HXO",
+    "e": -4.795,
+    "n": -2.881,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 60.0,
+    "alt": 1200
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "HXO",
+     "e": -4.795,
+     "n": -2.881
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "HXO",
+     "e": -4.795,
+     "n": -2.881
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 60.0,
+    "fix": {
+     "id": "HXO",
+     "e": -4.795,
+     "n": -2.881
+    },
+    "alt": 2600,
+    "navaid": {
+     "id": "HXO",
+     "e": -4.795,
+     "n": -2.881
+    }
+   }
+  ],
+  "missedText": "Climb to 1200 then climbing right turn to 2600 direct HXO NDB/radar and hold.",
+  "minimums": [
+   {
+    "label": "S-6",
+    "kind": "LOC",
+    "altitudeFt": 980,
+    "heightFt": 454,
+    "visibility": "1 SM",
+    "note": "ADF or radar required. Pro starts you in the hold-in-lieu at HXO."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 980,
+    "heightFt": 454,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.538,
+   "n": 0.313
+  },
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "transitions": [
+   {
+    "id": "SBV",
+    "fixes": [
+     {
+      "id": "SBV",
+      "e": -20.184,
+      "n": 22.265,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "HXO",
+      "e": -4.795,
+      "n": -2.881,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "RDU",
+    "fixes": [
+     {
+      "id": "RDU",
+      "e": -16.685,
+      "n": -27.04,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "HXO",
+      "e": -4.795,
+      "n": -2.881,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "2A",
+  "name": "LOC RWY 06",
+  "pdfs": [
+   "06550L6.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "LOC RWY 18": {
+  "type": "LOC",
+  "runway": "18",
+  "finalCourse": 179.1,
+  "threshold": {
+   "e": 0.081,
+   "n": 0.486,
+   "elev": 275,
+   "tch": 45
+  },
+  "gpaDeg": 2.98,
+  "fixes": [
+   {
+    "id": "TNZ+4",
+    "e": -0.06,
+    "n": 8.936,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TNZ",
+    "e": 0.01,
+    "n": 4.937,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW18",
+    "e": 0.081,
+    "n": 0.486,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "TNZ",
+    "e": 0.01,
+    "n": 4.937,
+    "alt": 1700
+   }
+  ],
+  "missedAlt": 1700,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 179.0,
+    "alt": 900
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "TNZ",
+     "e": 0.01,
+     "n": 4.937
+    },
+    "alt": 1700,
+    "navaid": {
+     "id": "TNZ",
+     "e": 0.01,
+     "n": 4.937
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 179.0,
+    "fix": {
+     "id": "TNZ",
+     "e": 0.01,
+     "n": 4.937
+    },
+    "alt": 1700,
+    "navaid": {
+     "id": "TNZ",
+     "e": 0.01,
+     "n": 4.937
+    }
+   }
+  ],
+  "missedText": "Climb to 900 then climbing left turn to 1700 direct TNZ NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-18",
+    "kind": "LOC",
+    "altitudeFt": 620,
+    "heightFt": 345,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 760,
+    "heightFt": 481,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.098,
+   "n": -0.509
+  },
+  "circleRunways": [
+   "18",
+   "36",
+   "4",
+   "22",
+   "13",
+   "31"
+  ],
+  "transitions": [
+   {
+    "id": "ARG",
+    "fixes": [
+     {
+      "id": "ARG",
+      "e": -1.37,
+      "n": -0.903,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "TNZ",
+      "e": 0.01,
+      "n": 4.937,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "3D",
+  "name": "LOC RWY 18",
+  "pdfs": [
+   "00441L18.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

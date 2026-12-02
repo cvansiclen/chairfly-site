@@ -1,0 +1,154 @@
+{
+ "LOC/DME RWY 10": {
+  "type": "LOC",
+  "runway": "10",
+  "finalCourse": 100.6,
+  "threshold": {
+   "e": -0.372,
+   "n": 0.034,
+   "elev": 928,
+   "tch": 31
+  },
+  "gpaDeg": null,
+  "fixes": [
+   {
+    "id": "CERTO+4",
+    "e": -9.852,
+    "n": 1.817,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CERTO",
+    "e": -5.922,
+    "n": 1.074,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.349,
+    "n": 0.03,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "IMMES",
+    "e": -0.331,
+    "n": 4.148,
+    "alt": 3600
+   }
+  ],
+  "missedAlt": 3600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 101.0,
+    "alt": 1700
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 10.0,
+    "alt": 3600
+   },
+   {
+    "pt": "CF",
+    "course": 282.0,
+    "fix": {
+     "id": "IMMES",
+     "e": -0.331,
+     "n": 4.148
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "MSN",
+     "e": 8.459,
+     "n": 1.678
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 102.0,
+    "fix": {
+     "id": "IMMES",
+     "e": -0.331,
+     "n": 4.148
+    },
+    "alt": 3600,
+    "navaid": {
+     "id": "MSN",
+     "e": 8.459,
+     "n": 1.678
+    }
+   }
+  ],
+  "missedText": "Climb to 1700 then climbing left turn to 3600 via heading 010\u00b0 and MSN VORTAC R-282 to IMMES INT/MSN 9.2 DME and hold, continue climb-in-hold to 3600.",
+  "minimums": [
+   {
+    "label": "S-10",
+    "kind": "LOC",
+    "altitudeFt": 1580,
+    "heightFt": 652,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u00be). Pro starts you in the hold-in-lieu at CERTO."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1580,
+    "heightFt": 652,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1640-1). Circling NA to Rwys 1 and 19."
+   }
+  ],
+  "localizer": {
+   "id": "I-CFQ",
+   "e": 0.444,
+   "n": -0.078
+  },
+  "circleRunways": [
+   "10",
+   "28"
+  ],
+  "transitions": [
+   {
+    "id": "MSN",
+    "fixes": [
+     {
+      "id": "MSN",
+      "e": 8.459,
+      "n": 1.678,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CERTO",
+      "e": -5.922,
+      "n": 1.074,
+      "alt": 2900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1B",
+  "name": "LOC/DME RWY 10",
+  "pdfs": [
+   "06171LD10.PDF"
+  ],
+  "amdtDate": "08/12/2021",
+  "flyable": true
+ }
+}

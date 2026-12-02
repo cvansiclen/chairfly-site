@@ -1,0 +1,197 @@
+{
+ "ILS OR LOC RWY 16": {
+  "type": "ILS",
+  "runway": "16",
+  "finalCourse": 156.7,
+  "threshold": {
+   "e": -0.163,
+   "n": 0.378,
+   "elev": 413,
+   "tch": 43
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TUMMI",
+    "e": -4.559,
+    "n": 10.586,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "FERNI",
+    "e": -1.965,
+    "n": 4.569,
+    "alt": 2000,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW16",
+    "e": -0.163,
+    "n": 0.378,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MCB",
+    "e": 11.098,
+    "n": 7.368,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 157.0,
+    "alt": 1000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "MCB",
+     "e": 11.098,
+     "n": 7.368
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "MCB",
+     "e": 11.098,
+     "n": 7.368
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 232.0,
+    "fix": {
+     "id": "MCB",
+     "e": 11.098,
+     "n": 7.368
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "MCB",
+     "e": 11.098,
+     "n": 7.368
+    }
+   }
+  ],
+  "missedText": "Climb to 1000 then climbing left turn to 2000 direct MCB VORTAC and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 16",
+    "kind": "ILS",
+    "altitudeFt": 632,
+    "heightFt": 219,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "S-LOC 16",
+    "kind": "LOC",
+    "altitudeFt": 820,
+    "heightFt": 407,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u00bc)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 880,
+    "heightFt": 467,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.23,
+   "n": -0.535
+  },
+  "circleRunways": [
+   "16",
+   "34"
+  ],
+  "transitions": [
+   {
+    "id": "GOBTY",
+    "fixes": [
+     {
+      "id": "GOBTY",
+      "e": -5.935,
+      "n": 13.771,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "TUMMI",
+      "e": -4.559,
+      "n": 10.586,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "CEVDA",
+    "fixes": [
+     {
+      "id": "CEVDA",
+      "e": 12.397,
+      "n": 23.35,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "TUMMI",
+      "e": -4.559,
+      "n": 10.586,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "MCB",
+    "fixes": [
+     {
+      "id": "MCB",
+      "e": 11.098,
+      "n": 7.368,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "FERNI",
+      "e": -1.965,
+      "n": 4.569,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1A",
+  "name": "ILS OR LOC RWY 16",
+  "pdfs": [
+   "05753IL16.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

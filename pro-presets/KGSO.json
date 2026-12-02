@@ -1,0 +1,370 @@
+{
+ "ILS OR LOC RWY 23L": {
+  "type": "ILS",
+  "runway": "23L",
+  "finalCourse": 233.9,
+  "threshold": {
+   "e": 1.073,
+   "n": 0.383,
+   "elev": 889,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "BRANT+4",
+    "e": 8.767,
+    "n": 5.992,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "BRANT",
+    "e": 5.535,
+    "n": 3.635,
+    "alt": 2900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW23L",
+    "e": 1.073,
+    "n": 0.383,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GSO",
+    "e": -2.157,
+    "n": -3.068,
+    "alt": 3100
+   }
+  ],
+  "missedAlt": 3100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 234.0,
+    "alt": 1300
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "GSO",
+     "e": -2.157,
+     "n": -3.068
+    },
+    "alt": 3100,
+    "navaid": {
+     "id": "GSO",
+     "e": -2.157,
+     "n": -3.068
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 288.0,
+    "fix": {
+     "id": "GSO",
+     "e": -2.157,
+     "n": -3.068
+    },
+    "alt": 3100,
+    "navaid": {
+     "id": "GSO",
+     "e": -2.157,
+     "n": -3.068
+    }
+   }
+  ],
+  "missedText": "Climb to 1300 then climbing left turn to 3100 direct GSO VORTAC and hold, continue climb-in-hold to 3100.",
+  "minimums": [
+   {
+    "label": "S-ILS 23L",
+    "kind": "ILS",
+    "altitudeFt": 1089,
+    "heightFt": 200,
+    "visibility": "RVR 1800",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 23L",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 371,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C RVR 2400, D RVR 4000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1440,
+    "heightFt": 514,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.393,
+   "n": -0.686
+  },
+  "towerName": "Greensboro Tower",
+  "towerFreq": "119.1",
+  "circleRunways": [
+   "23L",
+   "5R",
+   "23R",
+   "5L",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "GSO",
+    "fixes": [
+     {
+      "id": "GSO",
+      "e": -2.157,
+      "n": -3.068,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "BRANT",
+      "e": 5.535,
+      "n": 3.635,
+      "alt": 3100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "LIB",
+    "fixes": [
+     {
+      "id": "LIB",
+      "e": 13.353,
+      "n": -19.43,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "BRANT",
+      "e": 5.535,
+      "n": 3.635,
+      "alt": 3100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "9D",
+  "name": "ILS OR LOC RWY 23L",
+  "pdfs": [
+   "00178IL23L.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "ILS OR LOC RWY 23R": {
+  "type": "ILS",
+  "runway": "23R",
+  "finalCourse": 233.9,
+  "threshold": {
+   "e": 0.317,
+   "n": 0.871,
+   "elev": 864,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HEVED+4",
+    "e": 8.265,
+    "n": 6.665,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HEVED",
+    "e": 5.033,
+    "n": 4.308,
+    "alt": 2800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW23R",
+    "e": 0.317,
+    "n": 0.871,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MAYOS",
+    "e": -0.776,
+    "n": 13.756,
+    "alt": 3100
+   }
+  ],
+  "missedAlt": 3100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 234.0,
+    "alt": 1500
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 15.0,
+    "alt": 3100
+   },
+   {
+    "pt": "CF",
+    "course": 360.0,
+    "fix": {
+     "id": "MAYOS",
+     "e": -0.776,
+     "n": 13.756
+    },
+    "alt": 3100,
+    "navaid": {
+     "id": "GSO",
+     "e": -2.157,
+     "n": -3.068
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 180.0,
+    "fix": {
+     "id": "MAYOS",
+     "e": -0.776,
+     "n": 13.756
+    },
+    "alt": 3100,
+    "navaid": {
+     "id": "GSO",
+     "e": -2.157,
+     "n": -3.068
+    }
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing right turn to 3100 on heading 015\u00b0 and GSO VORTAC R-360 to MAYOS INT/GSO 16.9 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 23R",
+    "kind": "ILS",
+    "altitudeFt": 1064,
+    "heightFt": 200,
+    "visibility": "RVR 1800",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 23R",
+    "kind": "LOC",
+    "altitudeFt": 1280,
+    "heightFt": 416,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013D RVR 4000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1440,
+    "heightFt": 514,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -1.015,
+   "n": -0.102
+  },
+  "towerName": "Greensboro Tower",
+  "towerFreq": "119.1",
+  "circleRunways": [
+   "23R",
+   "5L",
+   "23L",
+   "5R",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "GSO",
+    "fixes": [
+     {
+      "id": "GSO",
+      "e": -2.157,
+      "n": -3.068,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "HEVED",
+      "e": 5.033,
+      "n": 4.308,
+      "alt": 3100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "LIB",
+    "fixes": [
+     {
+      "id": "LIB",
+      "e": 13.353,
+      "n": -19.43,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "HEVED",
+      "e": 5.033,
+      "n": 4.308,
+      "alt": 3100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0E",
+  "name": "ILS OR LOC RWY 23R",
+  "pdfs": [
+   "00178IL23R.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

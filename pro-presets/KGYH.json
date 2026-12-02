@@ -1,0 +1,143 @@
+{
+ "ILS OR LOC RWY 05": {
+  "type": "ILS",
+  "runway": "05",
+  "finalCourse": 46.8,
+  "threshold": {
+   "e": -0.48,
+   "n": -0.45,
+   "elev": 956,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "NINYI",
+    "e": -9.367,
+    "n": -8.804,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GASRR",
+    "e": -4.124,
+    "n": -3.87,
+    "alt": 2600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW05",
+    "e": -0.48,
+    "n": -0.45,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "NINYI",
+    "e": -9.367,
+    "n": -8.804,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "NINYI",
+     "e": -9.367,
+     "n": -8.804
+    },
+    "alt": 3000
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 47.0,
+    "fix": {
+     "id": "NINYI",
+     "e": -9.367,
+     "n": -8.804
+    },
+    "alt": 3000
+   }
+  ],
+  "missedText": "Climbing left turn to 3000 direct NINYI and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 5",
+    "kind": "ILS",
+    "altitudeFt": 1156,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "RNP approach GPS; DME or radar required."
+   },
+   {
+    "label": "S-LOC 5",
+    "kind": "LOC",
+    "altitudeFt": 1340,
+    "heightFt": 384,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013E \u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1420,
+    "heightFt": 464,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1480-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.604,
+   "n": 0.566
+  },
+  "towerName": "Donaldson Tower",
+  "towerFreq": "133.325",
+  "circleRunways": [
+   "5",
+   "23"
+  ],
+  "transitions": [
+   {
+    "id": "DEANS",
+    "fixes": [
+     {
+      "id": "DEANS",
+      "e": -5.356,
+      "n": -26.751,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "NINYI",
+      "e": -9.367,
+      "n": -8.804,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "6",
+  "name": "ILS OR LOC RWY 05",
+  "pdfs": [
+   "00179IL5.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "LOC RWY 18": {
+  "type": "LOC",
+  "runway": "18",
+  "finalCourse": 182.0,
+  "threshold": {
+   "e": 0.02,
+   "n": 0.413,
+   "elev": 119,
+   "tch": 45
+  },
+  "gpaDeg": 3.44,
+  "fixes": [
+   {
+    "id": "GVB+4",
+    "e": 0.335,
+    "n": 8.072,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GVB",
+    "e": 0.147,
+    "n": 4.076,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW18",
+    "e": 0.02,
+    "n": 0.413,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "PCU",
+    "e": 6.93,
+    "n": -15.151,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "fix": {
+     "id": "PCU",
+     "e": 6.93,
+     "n": -15.151
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "PCU",
+     "e": 6.93,
+     "n": -15.151
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 176.0,
+    "fix": {
+     "id": "PCU",
+     "e": 6.93,
+     "n": -15.151
+    },
+    "alt": 2000,
+    "navaid": {
+     "id": "PCU",
+     "e": 6.93,
+     "n": -15.151
+    }
+   }
+  ],
+  "missedText": "Climbing left turn to 2000 direct PCU VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-18",
+    "kind": "LOC",
+    "altitudeFt": 520,
+    "heightFt": 401,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 620,
+    "heightFt": 501,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 720-1)."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.025,
+   "n": -0.581
+  },
+  "circleRunways": [
+   "18",
+   "36"
+  ],
+  "transitions": [
+   {
+    "id": "MCB",
+    "fixes": [
+     {
+      "id": "MCB",
+      "e": -20.264,
+      "n": 29.446,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GVB",
+      "e": 0.147,
+      "n": 4.076,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "PCU",
+    "fixes": [
+     {
+      "id": "PCU",
+      "e": 6.93,
+      "n": -15.151,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GVB",
+      "e": 0.147,
+      "n": 4.076,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "3C",
+  "name": "LOC RWY 18",
+  "pdfs": [
+   "06397L18.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

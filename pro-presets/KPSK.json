@@ -1,0 +1,431 @@
+{
+ "ILS OR LOC Y RWY 06": {
+  "type": "ILS",
+  "runway": "06",
+  "finalCourse": 58.0,
+  "threshold": {
+   "e": -0.432,
+   "n": -0.27,
+   "elev": 2105,
+   "tch": 58
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GUNTO",
+    "e": -11.027,
+    "n": -6.912,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GIPDY",
+    "e": -7.792,
+    "n": -4.879,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "JESTA",
+    "e": -4.776,
+    "n": -2.987,
+    "alt": 3900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW06",
+    "e": -0.432,
+    "n": -0.27,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "PSK",
+    "e": -1.948,
+    "n": -2.791,
+    "alt": 5000
+   }
+  ],
+  "missedAlt": 5000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 58.0,
+    "alt": 3000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    },
+    "alt": 5000,
+    "navaid": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 18.0,
+    "fix": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    },
+    "alt": 5000,
+    "navaid": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    }
+   }
+  ],
+  "missedText": "Climb to 3000 then climbing right turn to 5000 direct PSK VORTAC and hold, continue climb-in-hold to 5000.",
+  "minimums": [
+   {
+    "label": "S-ILS 6",
+    "kind": "ILS",
+    "altitudeFt": 2305,
+    "heightFt": 200,
+    "visibility": "1 SM",
+    "note": "DME required."
+   },
+   {
+    "label": "S-LOC 6",
+    "kind": "LOC",
+    "altitudeFt": 2560,
+    "heightFt": 455,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2620,
+    "heightFt": 515,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 2680-1). Circling NA for Cat D northwest of Rwy 6-24."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.576,
+   "n": 0.36
+  },
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "transitions": [
+   {
+    "id": "ERATH",
+    "fixes": [
+     {
+      "id": "ERATH",
+      "e": -10.043,
+      "n": 3.047,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "WAKIS",
+    "fixes": [
+     {
+      "id": "WAKIS",
+      "e": -5.226,
+      "n": 6.664,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ROCIR",
+    "fixes": [
+     {
+      "id": "ROCIR",
+      "e": -11.834,
+      "n": -4.036,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "NANKY",
+    "fixes": [
+     {
+      "id": "NANKY",
+      "e": 2.545,
+      "n": -11.718,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0B",
+  "name": "ILS OR LOC Y RWY 06",
+  "pdfs": [
+   "05084ILY6.PDF"
+  ],
+  "amdtDate": "02/25/2021",
+  "flyable": true
+ },
+ "ILS OR LOC Z RWY 06": {
+  "type": "ILS",
+  "runway": "06",
+  "finalCourse": 58.0,
+  "threshold": {
+   "e": -0.432,
+   "n": -0.27,
+   "elev": 2105,
+   "tch": 58
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GUNTO",
+    "e": -11.027,
+    "n": -6.912,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GIPDY",
+    "e": -7.792,
+    "n": -4.879,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "JESTA",
+    "e": -4.776,
+    "n": -2.987,
+    "alt": 3900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW06",
+    "e": -0.432,
+    "n": -0.27,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "PSK",
+    "e": -1.948,
+    "n": -2.791,
+    "alt": 5000
+   }
+  ],
+  "missedAlt": 5000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 58.0,
+    "alt": 3000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    },
+    "alt": 5000,
+    "navaid": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 18.0,
+    "fix": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    },
+    "alt": 5000,
+    "navaid": {
+     "id": "PSK",
+     "e": -1.948,
+     "n": -2.791
+    }
+   }
+  ],
+  "missedText": "Climb to 3000 then climbing right turn to 5000 direct PSK VORTAC and hold, continue climb-in-hold to 5000.",
+  "minimums": [
+   {
+    "label": "S-ILS 6",
+    "kind": "ILS",
+    "altitudeFt": 2305,
+    "heightFt": 200,
+    "visibility": "1 SM",
+    "note": "DME not required. Pro starts you in the hold-in-lieu at GUNTO."
+   },
+   {
+    "label": "S-LOC 6",
+    "kind": "LOC",
+    "altitudeFt": 2560,
+    "heightFt": 455,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2620,
+    "heightFt": 515,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 2680-1). Circling NA for Cat D northwest of Rwy 6-24."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.576,
+   "n": 0.36
+  },
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "transitions": [
+   {
+    "id": "KLAND",
+    "fixes": [
+     {
+      "id": "KLAND",
+      "e": -17.196,
+      "n": -4.722,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "MAXME",
+    "fixes": [
+     {
+      "id": "MAXME",
+      "e": -15.736,
+      "n": -8.791,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "PSK",
+    "fixes": [
+     {
+      "id": "PSK",
+      "e": -1.948,
+      "n": -2.791,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GUNTO",
+      "e": -11.027,
+      "n": -6.912,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "5B",
+  "name": "ILS OR LOC Z RWY 06",
+  "pdfs": [
+   "05084ILZ6.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

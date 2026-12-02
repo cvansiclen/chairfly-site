@@ -1,0 +1,169 @@
+{
+ "LOC RWY 15L": {
+  "type": "LOC",
+  "runway": "15L",
+  "finalCourse": 147.6,
+  "threshold": {
+   "e": -0.173,
+   "n": 0.333,
+   "elev": 745,
+   "tch": 41
+  },
+  "gpaDeg": 3.01,
+  "fixes": [
+   {
+    "id": "KINIC+4",
+    "e": -5.023,
+    "n": 7.979,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KINIC",
+    "e": -2.88,
+    "n": 4.602,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RUDIE",
+    "e": -1.028,
+    "n": 1.683,
+    "alt": 1280,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW15L",
+    "e": -0.173,
+    "n": 0.333,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BAE",
+    "e": -10.927,
+    "n": 0.77,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 148.0,
+    "alt": 3000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "BAE",
+     "e": -10.927,
+     "n": 0.77
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "BAE",
+     "e": -10.927,
+     "n": 0.77
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 270.0,
+    "fix": {
+     "id": "BAE",
+     "e": -10.927,
+     "n": 0.77
+    },
+    "alt": 3000,
+    "navaid": {
+     "id": "BAE",
+     "e": -10.927,
+     "n": 0.77
+    }
+   }
+  ],
+  "missedText": "Climb to 3000 then right turn direct BAE VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-LOC 15L RUDIE",
+    "kind": "LOC",
+    "altitudeFt": 1180,
+    "heightFt": 435,
+    "visibility": "1 SM",
+    "note": "With RUDIE (dual VOR or DME). Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 15L",
+    "kind": "LOC",
+    "altitudeFt": 1280,
+    "heightFt": 535,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1\u00bd)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1280,
+    "heightFt": 535,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1340-1). Circling NA to Rwys 4R, 15R, 22L, 33L; Rwy 4L, 33R NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": 0.28,
+   "n": -0.382
+  },
+  "towerName": "Timmerman Tower",
+  "towerFreq": "120.5",
+  "circleRunways": [
+   "15L",
+   "33R",
+   "4L",
+   "22R"
+  ],
+  "transitions": [
+   {
+    "id": "BAE",
+    "fixes": [
+     {
+      "id": "BAE",
+      "e": -10.927,
+      "n": 0.77,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KINIC",
+      "e": -2.88,
+      "n": 4.602,
+      "alt": 2800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "6G",
+  "name": "LOC RWY 15L",
+  "pdfs": [
+   "05077L15L.PDF"
+  ],
+  "amdtDate": "05/14/2026",
+  "flyable": true
+ }
+}

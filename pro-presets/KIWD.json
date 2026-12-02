@@ -1,0 +1,133 @@
+{
+ "ILS OR LOC RWY 27": {
+  "type": "ILS",
+  "runway": "27",
+  "finalCourse": 270.1,
+  "threshold": {
+   "e": 0.533,
+   "n": -0.002,
+   "elev": 1230,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "KLAAY+4",
+    "e": 7.711,
+    "n": -0.021,
+    "alt": 3300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KLAAY",
+    "e": 3.711,
+    "n": -0.007,
+    "alt": 2800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW27",
+    "e": 0.533,
+    "n": -0.002,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "IWD",
+    "e": 0.229,
+    "n": 0.287,
+    "alt": 3300
+   }
+  ],
+  "missedAlt": 3300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 270.0,
+    "alt": 3300
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "fix": {
+     "id": "IWD",
+     "e": 0.229,
+     "n": 0.287
+    },
+    "alt": 3300,
+    "navaid": {
+     "id": "IWD",
+     "e": 0.229,
+     "n": 0.287
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 79.0,
+    "fix": {
+     "id": "IWD",
+     "e": 0.229,
+     "n": 0.287
+    },
+    "alt": 3300,
+    "navaid": {
+     "id": "IWD",
+     "e": 0.229,
+     "n": 0.287
+    }
+   }
+  ],
+  "missedText": "Climb to 3300 then right turn direct IWD VOR/DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 27",
+    "kind": "ILS",
+    "altitudeFt": 1430,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 27",
+    "kind": "LOC",
+    "altitudeFt": 1720,
+    "heightFt": 490,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2100,
+    "heightFt": 870,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "LOC",
+   "e": -0.703,
+   "n": 0.002
+  },
+  "circleRunways": [
+   "27",
+   "9"
+  ],
+  "amdt": "3D",
+  "name": "ILS OR LOC RWY 27",
+  "pdfs": [
+   "05213IL27.PDF"
+  ],
+  "amdtDate": "12/26/2024",
+  "flyable": true
+ }
+}
