@@ -1,20 +1,25 @@
-name: ChairFly VOR work bundle
+name: ChairFly Pro data
 
-# 12/1/26: the FAA's coded data leaves out most older VOR approaches, so ChairFly Pro hides them.
-# They get hand-built in the app as presets. This job gathers the raw material for that: each
-# missing VOR approach's plate PDF plus the runways, VORs, NDBs and named fixes around its airport,
-# and pushes it all to a separate branch called "vorwork" (the live site and /pro/ are not touched).
-# Run it from the Actions tab ("Run workflow"). Takes about 5-10 minutes.
+# Rebuilds /pro/ (approach list + fixes for the iPad app) when a new FAA 28-day cycle comes out.
+# Runs every day but only does real work on the first run of a new cycle. Netlify redeploys the
+# site automatically when this pushes. "Run workflow" on the Actions tab forces a rebuild.
 on:
+  schedule:
+    - cron: "17 10 * * *"   # 10:17 UTC daily (~2:17am Pacific)
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild even if already on the current cycle"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
 
 jobs:
-  bundle:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -22,17 +27,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build the VOR work bundle
+      - name: Build Pro data
         run: |
-          python3 tools/build_pro_data.py --out /tmp/prodata --force --vor-work /tmp/vorwork
-          ls /tmp/vorwork/plates | wc -l
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force }}" = "true" ]; then
+            python3 tools/build_pro_data.py --out . --force
+          else
+            python3 tools/build_pro_data.py --out .
+          fi
 
-      - name: Push it to the vorwork branch
+      - name: Commit and push if changed
         run: |
-          cd /tmp/vorwork
-          git init -q -b vorwork
           git config user.name "chairfly-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A
-          git commit -q -m "VOR work bundle: $(python3 -c "import json;d=json.load(open('index.json'));print(d['cycle'], d['count'], 'approaches')")"
-          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" vorwork
+          git add pro
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            CYCLE=$(python3 -c "import json;print(json.load(open('pro/meta.json'))['cycle'])")
+            git commit -m "Pro data: FAA cycle $CYCLE"
+            git push
+          fi
