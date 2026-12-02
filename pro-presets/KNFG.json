@@ -1,0 +1,175 @@
+{
+ "RNAV (GPS) RWY 21": {
+  "type": "RNAV",
+  "finalCourse": 211.0,
+  "threshold": {
+   "e": 0.255,
+   "n": 0.423,
+   "elev": 78,
+   "tch": 53
+  },
+  "gpaDeg": 3.6,
+  "fixes": [
+   {
+    "id": "AECIA",
+    "e": 7.581,
+    "n": 14.089,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "JEMIS",
+    "e": 4.888,
+    "n": 8.706,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "JEMOD",
+    "e": 3.451,
+    "n": 5.734,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "CARVI",
+    "e": 1.806,
+    "n": 3.002,
+    "alt": 1280,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW21",
+    "e": 0.255,
+    "n": 0.423,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "OCN",
+    "fixes": [
+     {
+      "id": "OCN",
+      "e": -2.238,
+      "n": -4.25,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "AECIA",
+      "e": 7.581,
+      "n": 14.089,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "ROBNN",
+    "fixes": [
+     {
+      "id": "ROBNN",
+      "e": 13.617,
+      "n": -2.877,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "AECIA",
+      "e": 7.581,
+      "n": 14.089,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "AMFIB",
+    "e": -5.261,
+    "n": -8.776,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "alt": 2000,
+    "fix": {
+     "id": "AMFIB",
+     "e": -5.261,
+     "n": -8.776
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 32.0,
+    "alt": 2000,
+    "fix": {
+     "id": "AMFIB",
+     "e": -5.261,
+     "n": -8.776
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 direct AMFIB and hold.",
+  "minimums": [
+   {
+    "label": "LPV",
+    "kind": "LPV",
+    "altitudeFt": 329,
+    "heightFt": 251,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 860,
+    "heightFt": 782,
+    "visibility": "\u00be SM",
+    "note": "Cat A (Cat B 1 SM)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1020,
+    "heightFt": 942,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1260-1\u00bd). Circling Rwy 3 NA at night. Plate is marked Not For Civil Use."
+   }
+  ],
+  "towerName": "Pendleton Tower",
+  "towerFreq": "128.775",
+  "circleRunways": [
+   "21",
+   "3"
+  ],
+  "amdt": "",
+  "name": "RNAV (GPS) RWY 21",
+  "runway": "21",
+  "pdfs": [
+   "05985R21.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

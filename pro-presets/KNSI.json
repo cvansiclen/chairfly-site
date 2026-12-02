@@ -1,0 +1,140 @@
+{
+ "RNAV (GPS) RWY 30": {
+  "type": "RNAV",
+  "finalCourse": 300.8,
+  "threshold": {
+   "e": 0.707,
+   "n": -0.42,
+   "elev": 506,
+   "tch": 56
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TAMAY",
+    "e": 10.451,
+    "n": -6.233,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HILER",
+    "e": 4.875,
+    "n": -2.903,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "DEYAF",
+    "e": 1.433,
+    "n": -0.852,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "CAROM",
+    "fixes": [
+     {
+      "id": "CAROM",
+      "e": 19.864,
+      "n": 6.513,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "TAMAY",
+      "e": 10.451,
+      "n": -6.233,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "TAMAY",
+    "e": 10.451,
+    "n": -6.233,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 301.0,
+    "alt": 1100
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 3000,
+    "fix": {
+     "id": "TAMAY",
+     "e": 10.451,
+     "n": -6.233
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 301.0,
+    "alt": 3000,
+    "fix": {
+     "id": "TAMAY",
+     "e": 10.451,
+     "n": -6.233
+    }
+   }
+  ],
+  "missedText": "Climb to 1100, then climbing right turn to 3000 direct TAMAY and hold.",
+  "minimums": [
+   {
+    "label": "LPV",
+    "kind": "LPV",
+    "altitudeFt": 706,
+    "heightFt": 200,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 880,
+    "heightFt": 374,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 880,
+    "heightFt": 374,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 960-1). Circling NA southwest of Rwy 12-30."
+   }
+  ],
+  "circleRunways": [
+   "30",
+   "12"
+  ],
+  "circleDirection": "northeast",
+  "amdt": "",
+  "name": "RNAV (GPS) RWY 30",
+  "runway": "30",
+  "pdfs": [
+   "05162R30.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

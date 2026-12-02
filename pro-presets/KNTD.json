@@ -1,0 +1,619 @@
+{
+ "ILS OR LOC RWY 03": {
+  "type": "ILS",
+  "finalCourse": 31.7,
+  "threshold": {
+   "e": -0.59,
+   "n": -0.789,
+   "elev": 10,
+   "tch": 46
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HALTU",
+    "e": -7.878,
+    "n": -12.64,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "REALL",
+    "e": -3.296,
+    "n": -5.182,
+    "alt": 1700,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "CEBIG",
+    "e": -1.639,
+    "n": -2.491,
+    "alt": 680,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW03",
+    "e": -0.59,
+    "n": -0.789,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "localizer": {
+   "id": "I-NTD",
+   "e": 0.459,
+   "n": 0.91
+  },
+  "missed": [
+   {
+    "id": "HALTU",
+    "e": -7.878,
+    "n": -12.64,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 32.0,
+    "alt": 500
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 181.0,
+    "alt": 2600
+   },
+   {
+    "pt": "CF",
+    "course": 211.0,
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    },
+    "navaid": {
+     "id": "NTD",
+     "e": -0.166,
+     "n": 0.211
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 31.0,
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    },
+    "navaid": {
+     "id": "NTD",
+     "e": -0.166,
+     "n": 0.211
+    }
+   }
+  ],
+  "missedText": "Climb to 500, then climbing left turn to 2600 on heading 181\u00b0 and NTD TACAN R-211 to HALTU and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 3",
+    "kind": "ILS",
+    "altitudeFt": 210,
+    "heightFt": 200,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "S-LOC 3",
+    "kind": "LOC",
+    "altitudeFt": 380,
+    "heightFt": 370,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 420,
+    "heightFt": 407,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 520-1). Circling NA southeast of Rwy 3-21."
+   }
+  ],
+  "towerName": "Mugu Tower",
+  "towerFreq": "124.85",
+  "circleRunways": [
+   "3",
+   "21",
+   "9",
+   "27"
+  ],
+  "circleDirection": "northwest",
+  "amdt": "",
+  "name": "ILS OR LOC RWY 03",
+  "runway": "03",
+  "pdfs": [
+   "00925IL3.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "ILS OR LOC RWY 21": {
+  "type": "ILS",
+  "finalCourse": 211.7,
+  "threshold": {
+   "e": 0.37,
+   "n": 0.765,
+   "elev": 13,
+   "tch": 46
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TROYE",
+    "e": 7.346,
+    "n": 12.024,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "FELMI",
+    "e": 5.515,
+    "n": 9.075,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "CIELO",
+    "e": 4.238,
+    "n": 7.016,
+    "alt": 2400,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "WINIE",
+    "e": 1.759,
+    "n": 3.011,
+    "alt": 900,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW21",
+    "e": 0.37,
+    "n": 0.765,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "localizer": {
+   "id": "I-RRG",
+   "e": -0.679,
+   "n": -0.934
+  },
+  "transitions": [
+   {
+    "id": "FIM",
+    "fixes": [
+     {
+      "id": "FIM",
+      "e": 8.617,
+      "n": 16.395,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "TROYE",
+      "e": 7.346,
+      "n": 12.024,
+      "alt": 4300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "HALTU",
+    "e": -7.878,
+    "n": -12.64,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "course": 211.0,
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    },
+    "navaid": {
+     "id": "NTD",
+     "e": -0.166,
+     "n": 0.211
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 31.0,
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    },
+    "navaid": {
+     "id": "NTD",
+     "e": -0.166,
+     "n": 0.211
+    }
+   }
+  ],
+  "missedText": "Climb to 2600 on NTD TACAN R-211 to HALTU and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 21",
+    "kind": "ILS",
+    "altitudeFt": 213,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 21",
+    "kind": "LOC",
+    "altitudeFt": 420,
+    "heightFt": 407,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013E \u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 420,
+    "heightFt": 407,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 520-1). Circling NA southeast of Rwy 3-21."
+   }
+  ],
+  "towerName": "Mugu Tower",
+  "towerFreq": "124.85",
+  "circleRunways": [
+   "3",
+   "21",
+   "9",
+   "27"
+  ],
+  "circleDirection": "northwest",
+  "amdt": "",
+  "name": "ILS OR LOC RWY 21",
+  "runway": "21",
+  "pdfs": [
+   "00925IL21.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "RNAV (GPS) RWY 03": {
+  "type": "RNAV",
+  "finalCourse": 31.7,
+  "threshold": {
+   "e": -0.59,
+   "n": -0.789,
+   "elev": 10,
+   "tch": 46
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HALTU",
+    "e": -7.878,
+    "n": -12.64,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "REALL",
+    "e": -3.296,
+    "n": -5.182,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "CEBIG",
+    "e": -1.639,
+    "n": -2.491,
+    "alt": 680,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW03",
+    "e": -0.59,
+    "n": -0.789,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HALTU",
+    "e": -7.878,
+    "n": -12.64,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 32.0,
+    "alt": 600
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 31.0,
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    }
+   }
+  ],
+  "missedText": "Climb to 600 then climbing left turn to 2600 direct HALTU and hold.",
+  "minimums": [
+   {
+    "label": "LPV",
+    "kind": "LPV",
+    "altitudeFt": 210,
+    "heightFt": 200,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "LNAV/VNAV",
+    "kind": "LNAV/VNAV",
+    "altitudeFt": 371,
+    "heightFt": 361,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 380,
+    "heightFt": 370,
+    "visibility": "\u00be SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 420,
+    "heightFt": 407,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 520-1). Circling NA southeast of Rwy 3-21."
+   }
+  ],
+  "towerName": "Mugu Tower",
+  "towerFreq": "124.85",
+  "circleRunways": [
+   "3",
+   "21",
+   "9",
+   "27"
+  ],
+  "circleDirection": "northwest",
+  "amdt": "",
+  "name": "RNAV (GPS) RWY 03",
+  "runway": "03",
+  "pdfs": [
+   "00925R3.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "RNAV (GPS) RWY 21": {
+  "type": "RNAV",
+  "finalCourse": 211.7,
+  "threshold": {
+   "e": 0.37,
+   "n": 0.765,
+   "elev": 13,
+   "tch": 46
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TROYE",
+    "e": 7.346,
+    "n": 12.024,
+    "alt": 4300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "FELMI",
+    "e": 5.515,
+    "n": 9.075,
+    "alt": 2900,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "CIELO",
+    "e": 4.238,
+    "n": 7.016,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "KOCKA",
+    "e": 1.736,
+    "n": 2.976,
+    "alt": 1020,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW21",
+    "e": 0.37,
+    "n": 0.765,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "FIM",
+    "fixes": [
+     {
+      "id": "FIM",
+      "e": 8.617,
+      "n": 16.395,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "TROYE",
+      "e": 7.346,
+      "n": 12.024,
+      "alt": 4300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "HALTU",
+    "e": -7.878,
+    "n": -12.64,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 31.0,
+    "alt": 2600,
+    "fix": {
+     "id": "HALTU",
+     "e": -7.878,
+     "n": -12.64
+    }
+   }
+  ],
+  "missedText": "Climb to 2600 direct HALTU and hold.",
+  "minimums": [
+   {
+    "label": "LPV",
+    "kind": "LPV",
+    "altitudeFt": 213,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "LNAV/VNAV",
+    "kind": "LNAV/VNAV",
+    "altitudeFt": 391,
+    "heightFt": 378,
+    "visibility": "\u215d SM"
+   },
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 420,
+    "heightFt": 407,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 420,
+    "heightFt": 407,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 520-1). Circling NA southeast of Rwy 3-21."
+   }
+  ],
+  "towerName": "Mugu Tower",
+  "towerFreq": "124.85",
+  "circleRunways": [
+   "3",
+   "21",
+   "9",
+   "27"
+  ],
+  "circleDirection": "northwest",
+  "amdt": "",
+  "name": "RNAV (GPS) RWY 21",
+  "runway": "21",
+  "pdfs": [
+   "00925R21.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

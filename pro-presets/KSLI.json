@@ -1,0 +1,147 @@
+{
+ "RNAV (GPS) RWY 22L": {
+  "type": "RNAV",
+  "finalCourse": 222.9,
+  "threshold": {
+   "e": 0.543,
+   "n": 0.506,
+   "elev": 36,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "FEBUG",
+    "e": 7.677,
+    "n": 8.17,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "JIRPU",
+    "e": 3.554,
+    "n": 3.744,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "SUDME",
+    "e": 1.903,
+    "n": 1.969,
+    "alt": 720,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW22L",
+    "e": 0.543,
+    "n": 0.506,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "POM",
+    "fixes": [
+     {
+      "id": "POM",
+      "e": 9.296,
+      "n": 19.664,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "FEBUG",
+      "e": 7.677,
+      "n": 8.17,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "ALBAS",
+    "e": 1.087,
+    "n": -11.448,
+    "alt": 2100
+   }
+  ],
+  "missedAlt": 2100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 223.0,
+    "alt": 600
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 2100,
+    "fix": {
+     "id": "ALBAS",
+     "e": 1.087,
+     "n": -11.448
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 351.0,
+    "alt": 2100,
+    "fix": {
+     "id": "ALBAS",
+     "e": 1.087,
+     "n": -11.448
+    }
+   }
+  ],
+  "missedText": "Climb to 600 then climbing left turn to 2100 direct ALBAS and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 420,
+    "heightFt": 388,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215e). With John Wayne altimeter: 460-\u00be."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 500,
+    "heightFt": 464,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 600-1\u00bd). Circling NA north of Rwy 4L-22R; Rwy 4R NA at night."
+   }
+  ],
+  "towerName": "Los Alamitos Tower",
+  "towerFreq": "123.85",
+  "circleRunways": [
+   "22L",
+   "4R",
+   "22R",
+   "4L"
+  ],
+  "circleDirection": "south",
+  "amdt": "",
+  "name": "RNAV (GPS) RWY 22L",
+  "runway": "22L",
+  "pdfs": [
+   "00953R22L.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

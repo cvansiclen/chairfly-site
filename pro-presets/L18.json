@@ -1,0 +1,124 @@
+{
+ "GPS RWY 18": {
+  "type": "RNAV",
+  "finalCourse": 180.9,
+  "threshold": {
+   "e": 0.004,
+   "n": 0.177,
+   "elev": 708,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "UDHAY",
+    "e": 0.181,
+    "n": 10.418,
+    "alt": 4000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ADUNE",
+    "e": 0.137,
+    "n": 8.154,
+    "alt": 3500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "IFLEV",
+    "e": 0.079,
+    "n": 5.149,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "D3.1",
+    "e": 0.053,
+    "n": 3.277,
+    "alt": 1840,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW18",
+    "e": 0.004,
+    "n": 0.177,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ROBNN",
+    "e": 9.209,
+    "n": -7.184,
+    "alt": 5000
+   }
+  ],
+  "missedAlt": 5000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 5000,
+    "fix": {
+     "id": "ROBNN",
+     "e": 9.209,
+     "n": -7.184
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 290.0,
+    "alt": 5000,
+    "fix": {
+     "id": "ROBNN",
+     "e": 9.209,
+     "n": -7.184
+    }
+   }
+  ],
+  "missedText": "Climbing left turn to 5000 direct ROBNN WP and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 1260,
+    "heightFt": 552,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. With Miramar altimeter: add 120 ft."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 552,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1380-1). Circling NA west of Rwy 18-36."
+   }
+  ],
+  "circleRunways": [
+   "18",
+   "36"
+  ],
+  "circleDirection": "east",
+  "amdt": "0A",
+  "name": "GPS RWY 18",
+  "runway": "18",
+  "pdfs": [
+   "06879G18.PDF"
+  ],
+  "amdtDate": "11/03/2022",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

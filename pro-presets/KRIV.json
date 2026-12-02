@@ -1,0 +1,479 @@
+{
+ "ILS OR LOC X RWY 32": {
+  "type": "ILS",
+  "finalCourse": 315.4,
+  "threshold": {
+   "e": 0.765,
+   "n": -0.857,
+   "elev": 1497,
+   "tch": 59
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "DEHAM",
+    "e": 9.455,
+    "n": -9.71,
+    "alt": 5400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "DEGNE",
+    "e": 5.285,
+    "n": -5.458,
+    "alt": 3600,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "KIMDE",
+    "e": 1.101,
+    "n": -1.2,
+    "alt": null,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW32",
+    "e": 0.765,
+    "n": -0.857,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "localizer": {
+   "id": "I-RIV",
+   "e": -0.891,
+   "n": 0.824
+  },
+  "transitions": [
+   {
+    "id": "CEMBO",
+    "fixes": [
+     {
+      "id": "CEMBO",
+      "e": 12.099,
+      "n": -12.411,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DEHAM",
+      "e": 9.455,
+      "n": -9.71,
+      "alt": 5400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "RIV",
+    "e": -1.13,
+    "n": 1.235,
+    "alt": 5300
+   },
+   {
+    "id": "BOGLE",
+    "e": 6.213,
+    "n": -6.965,
+    "alt": 5300
+   }
+  ],
+  "missedAlt": 5300,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "alt": 5300,
+    "fix": {
+     "id": "RIV",
+     "e": -1.13,
+     "n": 1.235
+    },
+    "navaid": {
+     "id": "RIV",
+     "e": -1.13,
+     "n": 1.235
+    }
+   },
+   {
+    "pt": "CF",
+    "turn": "L",
+    "course": 138.0,
+    "alt": 5300,
+    "fix": {
+     "id": "BOGLE",
+     "e": 6.213,
+     "n": -6.965
+    },
+    "navaid": {
+     "id": "RIV",
+     "e": -1.13,
+     "n": 1.235
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 318.0,
+    "alt": 5300,
+    "fix": {
+     "id": "BOGLE",
+     "e": 6.213,
+     "n": -6.965
+    },
+    "navaid": {
+     "id": "RIV",
+     "e": -1.13,
+     "n": 1.235
+    }
+   }
+  ],
+  "missedText": "Climb to 5300 direct RIV TACAN, then turn left to intercept RIV R-138 direct BOGLE, continue climb in hold to 5300.",
+  "minimums": [
+   {
+    "label": "S-ILS 32",
+    "kind": "ILS",
+    "altitudeFt": 1697,
+    "heightFt": 200,
+    "visibility": "RVR 2400"
+   },
+   {
+    "label": "S-LOC 32",
+    "kind": "LOC",
+    "altitudeFt": 1900,
+    "heightFt": 403,
+    "visibility": "RVR 2400"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2180,
+    "heightFt": 644,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 2260-1). Circling NA northeast of Rwy 14-32."
+   }
+  ],
+  "towerName": "March Tower",
+  "towerFreq": "127.65",
+  "circleRunways": [
+   "14",
+   "32",
+   "12",
+   "30"
+  ],
+  "circleDirection": "southwest",
+  "amdt": "",
+  "name": "ILS OR LOC X RWY 32",
+  "runway": "32",
+  "pdfs": [
+   "00348ILX32.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "RNAV (GPS) RWY 14": {
+  "type": "RNAV",
+  "finalCourse": 135.4,
+  "threshold": {
+   "e": -0.772,
+   "n": 0.703,
+   "elev": 1536,
+   "tch": 36
+  },
+  "gpaDeg": 2.7,
+  "fixes": [
+   {
+    "id": "WUNKA",
+    "e": -7.802,
+    "n": 7.827,
+    "alt": 4000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HIRVO",
+    "e": -4.707,
+    "n": 4.694,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW14",
+    "e": -0.772,
+    "n": 0.703,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "TENRE",
+    "fixes": [
+     {
+      "id": "TENRE",
+      "e": -5.909,
+      "n": 14.824,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "WUNKA",
+      "e": -7.802,
+      "n": 7.827,
+      "alt": 4000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "ZALUR",
+    "e": 11.542,
+    "n": -12.935,
+    "alt": 7700
+   }
+  ],
+  "missedAlt": 7700,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 135.0,
+    "alt": 2300
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 7700,
+    "fix": {
+     "id": "ZALUR",
+     "e": 11.542,
+     "n": -12.935
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 318.0,
+    "alt": 7700,
+    "fix": {
+     "id": "ZALUR",
+     "e": 11.542,
+     "n": -12.935
+    }
+   }
+  ],
+  "missedText": "Climb to 2300 then climbing right turn direct ZALUR and hold, continue climb in hold to 7700.",
+  "minimums": [
+   {
+    "label": "LPV",
+    "kind": "LPV",
+    "altitudeFt": 1756,
+    "heightFt": 220,
+    "visibility": "RVR 4000"
+   },
+   {
+    "label": "LNAV/VNAV",
+    "kind": "LNAV/VNAV",
+    "altitudeFt": 2080,
+    "heightFt": 544,
+    "visibility": "1\u215d SM"
+   },
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 2380,
+    "heightFt": 844,
+    "visibility": "RVR 5500",
+    "note": "Cat A (Cat B 1\u00bc SM)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2380,
+    "heightFt": 844,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A\u2013B. Circling NA northeast of Rwy 14-32. Rapid rising terrain."
+   }
+  ],
+  "towerName": "March Tower",
+  "towerFreq": "127.65",
+  "circleRunways": [
+   "14",
+   "32",
+   "12",
+   "30"
+  ],
+  "circleDirection": "southwest",
+  "amdt": "",
+  "name": "RNAV (GPS) RWY 14",
+  "runway": "14",
+  "pdfs": [
+   "00348R14.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "VOR Y RWY 32": {
+  "type": "VOR",
+  "finalCourse": 315.0,
+  "threshold": {
+   "e": 0.765,
+   "n": -0.857,
+   "elev": 1497,
+   "tch": 59
+  },
+  "gpaDeg": 3.29,
+  "fixes": [
+   {
+    "id": "HDF06",
+    "e": 9.338,
+    "n": -9.504,
+    "alt": 5300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HDF",
+    "e": 5.095,
+    "n": -5.261,
+    "alt": 3700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": 1.418,
+    "n": -1.584,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "navaid": {
+   "id": "HDF",
+   "e": 5.095,
+   "n": -5.261
+  },
+  "missed": [
+   {
+    "id": "TALPE",
+    "e": -0.979,
+    "n": 0.835,
+    "alt": 5300
+   },
+   {
+    "id": "HDF",
+    "e": 5.095,
+    "n": -5.261,
+    "alt": 5300
+   }
+  ],
+  "missedAlt": 5300,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "course": 315.0,
+    "alt": 5300,
+    "fix": {
+     "id": "TALPE",
+     "e": -0.979,
+     "n": 0.835
+    },
+    "navaid": {
+     "id": "HDF",
+     "e": 5.095,
+     "n": -5.261
+    }
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 5300,
+    "fix": {
+     "id": "HDF",
+     "e": 5.095,
+     "n": -5.261
+    },
+    "navaid": {
+     "id": "HDF",
+     "e": 5.095,
+     "n": -5.261
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 315.0,
+    "alt": 5300,
+    "fix": {
+     "id": "HDF",
+     "e": 5.095,
+     "n": -5.261
+    },
+    "navaid": {
+     "id": "HDF",
+     "e": 5.095,
+     "n": -5.261
+    }
+   }
+  ],
+  "missedText": "Climb to 5300 on HDF VOR R-315 to TALPE, then turn left direct HDF, continue climb-in-hold to 5300.",
+  "minimums": [
+   {
+    "label": "S-32",
+    "kind": "STRAIGHT",
+    "altitudeFt": 2040,
+    "heightFt": 543,
+    "visibility": "RVR 4000",
+    "note": "Cat A\u2013B (Cat C\u2013E RVR 6000). Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2180,
+    "heightFt": 644,
+    "visibility": "1\u215b SM",
+    "note": "Cat A (Cat B 2260-1\u215b). Circling NA northeast of Rwy 14-32."
+   }
+  ],
+  "towerName": "March Tower",
+  "towerFreq": "127.65",
+  "circleRunways": [
+   "14",
+   "32",
+   "12",
+   "30"
+  ],
+  "circleDirection": "southwest",
+  "navaidDeclinationOffset": 0.0,
+  "amdt": "",
+  "name": "VOR Y RWY 32",
+  "runway": "32",
+  "pdfs": [
+   "00348VY32.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

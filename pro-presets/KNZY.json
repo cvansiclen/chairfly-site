@@ -1,0 +1,527 @@
+{
+ "VOR/DME RWY 29": {
+  "type": "VOR",
+  "finalCourse": 282.0,
+  "threshold": {
+   "e": 0.698,
+   "n": -0.279,
+   "elev": 26,
+   "tch": 46
+  },
+  "gpaDeg": 3.72,
+  "fixes": [
+   {
+    "id": "PGY",
+    "e": 12.605,
+    "n": -2.92,
+    "alt": 4900,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "ZEKIR",
+    "e": 9.68,
+    "n": -2.293,
+    "alt": 3600,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "ZAPUD",
+    "e": 5.779,
+    "n": -1.459,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "ZOPEX",
+    "e": 0.704,
+    "n": -0.38,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "HANIS",
+    "e": -6.432,
+    "n": -8.792,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 177.0,
+    "alt": 2000
+   },
+   {
+    "pt": "CF",
+    "course": 250.0,
+    "alt": 2000,
+    "fix": {
+     "id": "HANIS",
+     "e": -6.432,
+     "n": -8.792
+    },
+    "navaid": {
+     "id": "PGY",
+     "e": 12.605,
+     "n": -2.92
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 250.0,
+    "alt": 2000,
+    "fix": {
+     "id": "HANIS",
+     "e": -6.432,
+     "n": -8.792
+    },
+    "navaid": {
+     "id": "PGY",
+     "e": 12.605,
+     "n": -2.92
+    }
+   }
+  ],
+  "missedText": "Climbing left turn to 2000 via heading 177\u00b0, intercept PGY VORTAC R-250 to HANIS and hold.",
+  "navaid": {
+   "id": "PGY",
+   "e": 12.605,
+   "n": -2.92
+  },
+  "minimums": [
+   {
+    "label": "S-29",
+    "kind": "STRAIGHT",
+    "altitudeFt": 660,
+    "heightFt": 634,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215c)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 660,
+    "heightFt": 634,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B only. Circling authorized west of Rwy 18-36 only; to Rwy 18 only."
+   }
+  ],
+  "towerName": "North Island Tower",
+  "towerFreq": "135.1",
+  "circleRunways": [
+   "18"
+  ],
+  "circleDirection": "west",
+  "navaidDeclinationOffset": 3.0,
+  "amdt": "",
+  "name": "VOR/DME RWY 29",
+  "runway": "29",
+  "pdfs": [
+   "00374VD29.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "RNAV (GPS) Y RWY 36": {
+  "type": "RNAV",
+  "finalCourse": 357.4,
+  "threshold": {
+   "e": -0.166,
+   "n": -0.604,
+   "elev": 19,
+   "tch": 47
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "SKATE",
+    "e": -6.731,
+    "n": -12.151,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GASME",
+    "e": -0.703,
+    "n": -10.553,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "CATCC",
+    "e": 0.023,
+    "n": -5.459,
+    "alt": 1600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ZOBAN",
+    "e": -0.184,
+    "n": -0.851,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SKATE",
+    "e": -6.731,
+    "n": -12.151,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 2000,
+    "fix": {
+     "id": "SKATE",
+     "e": -6.731,
+     "n": -12.151
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 28.0,
+    "alt": 2000,
+    "fix": {
+     "id": "SKATE",
+     "e": -6.731,
+     "n": -12.151
+    }
+   }
+  ],
+  "missedText": "Climbing right turn to 2000 direct SKATE and hold.",
+  "minimums": [
+   {
+    "label": "LNAV",
+    "kind": "LNAV",
+    "altitudeFt": 560,
+    "heightFt": 541,
+    "visibility": "\u00be SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1\u215c). Circling not authorized."
+   }
+  ],
+  "towerName": "North Island Tower",
+  "towerFreq": "135.1",
+  "amdt": "",
+  "name": "RNAV (GPS) Y RWY 36",
+  "runway": "36",
+  "pdfs": [
+   "00374RY36.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "LOC/DME-A": {
+  "type": "LOC",
+  "finalCourse": 275.1,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 26,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "VYDDA",
+    "e": 14.049,
+    "n": 1.112,
+    "alt": 4000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "OKAIN",
+    "e": 12.093,
+    "n": 1.297,
+    "alt": 3600,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "CIJHI",
+    "e": 8.607,
+    "n": 1.608,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "REEBO",
+    "e": 6.416,
+    "n": 1.803,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ZOLPA",
+    "e": 1.231,
+    "n": 2.266,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "localizer": {
+   "id": "I-UBR",
+   "e": -0.063,
+   "n": 2.329
+  },
+  "transitions": [
+   {
+    "id": "RYAHH",
+    "fixes": [
+     {
+      "id": "RYAHH",
+      "e": 16.535,
+      "n": 8.037,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DOUGA",
+      "e": 15.607,
+      "n": 5.456,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "VYDDA",
+      "e": 14.049,
+      "n": 1.112,
+      "alt": 4000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "HANIS",
+    "e": -6.432,
+    "n": -8.792,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 177.0,
+    "alt": 2000
+   },
+   {
+    "pt": "CF",
+    "course": 250.0,
+    "alt": 2000,
+    "fix": {
+     "id": "HANIS",
+     "e": -6.432,
+     "n": -8.792
+    },
+    "navaid": {
+     "id": "PGY",
+     "e": 12.605,
+     "n": -2.92
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 250.0,
+    "alt": 2000,
+    "fix": {
+     "id": "HANIS",
+     "e": -6.432,
+     "n": -8.792
+    },
+    "navaid": {
+     "id": "PGY",
+     "e": 12.605,
+     "n": -2.92
+    }
+   }
+  ],
+  "missedText": "Climb and maintain 2000 via heading 177\u00b0, intercept PGY VORTAC R-250 to HANIS and hold.",
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 860,
+    "heightFt": 834,
+    "visibility": "2\u00bd SM",
+    "note": "Cat A\u2013B (Cat C 880-2\u00bd). Flies San Diego Intl's Rwy 27 localizer, then visual 220\u00b0 for 2 NM. Circling NA west of Rwy 18-36 centerline except to Rwy 18 or a left downwind to 29."
+   }
+  ],
+  "towerName": "North Island Tower",
+  "towerFreq": "135.1",
+  "circleRunways": [
+   "18",
+   "29"
+  ],
+  "circleDirection": "east",
+  "amdt": "",
+  "name": "LOC/DME-A",
+  "runway": null,
+  "pdfs": [
+   "00374LDA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ },
+ "LOC/DME-B": {
+  "type": "LOC",
+  "finalCourse": 95.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 26,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "SARGS",
+    "e": -9.701,
+    "n": 3.219,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GATTO",
+    "e": -5.722,
+    "n": 2.876,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ZURSA",
+    "e": 0.103,
+    "n": 2.366,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "localizer": {
+   "id": "I-SAN",
+   "e": 1.549,
+   "n": 2.225
+  },
+  "missed": [
+   {
+    "id": "HANIS",
+    "e": -6.432,
+    "n": -8.792,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 177.0,
+    "alt": 2000
+   },
+   {
+    "pt": "CF",
+    "course": 250.0,
+    "alt": 2000,
+    "fix": {
+     "id": "HANIS",
+     "e": -6.432,
+     "n": -8.792
+    },
+    "navaid": {
+     "id": "PGY",
+     "e": 12.605,
+     "n": -2.92
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 250.0,
+    "alt": 2000,
+    "fix": {
+     "id": "HANIS",
+     "e": -6.432,
+     "n": -8.792
+    },
+    "navaid": {
+     "id": "PGY",
+     "e": 12.605,
+     "n": -2.92
+    }
+   }
+  ],
+  "missedText": "Climb and maintain 2000 via heading 177\u00b0, intercept PGY VORTAC R-250 to HANIS and hold.",
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 860,
+    "heightFt": 834,
+    "visibility": "2 SM",
+    "note": "Cat A\u2013B (Cat C 880-2\u00bd). Flies San Diego Intl's Rwy 9 localizer, then visual 186\u00b0 for 1.7 NM. Radar required at SARGS."
+   }
+  ],
+  "towerName": "North Island Tower",
+  "towerFreq": "135.1",
+  "circleRunways": [
+   "18",
+   "29"
+  ],
+  "circleDirection": "east",
+  "amdt": "",
+  "name": "LOC/DME-B",
+  "runway": null,
+  "pdfs": [
+   "00374LDB.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}
