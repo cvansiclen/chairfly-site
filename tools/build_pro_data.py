@@ -291,6 +291,9 @@ def parse_cifp(text, wanted):
                 continue
             if line[5] == " ":
                 T["vhf"].setdefault(ident, (lat, lon))
+                # 12/1/26 (VOR work bundle): frequency and station declination, for hand-built presets
+                T.setdefault("vhfInfo", {}).setdefault(ident, {"freq": line[22:27].strip(),
+                                                              "decl": parse_magvar(line[74:79])})
             elif line[5] == "B":
                 T["ndb"].setdefault(ident, (lat, lon))
     return T
@@ -585,7 +588,79 @@ def build_procedure(T, icao, ref, proc, pid=None):
 
 
 # --------------------------------------------------------------------------------------------
-def build(out_dir, cycle, dtpp_bytes, cifp_text):
+# --------------------------------------------------------------------------------------------
+# 12/1/26: VOR work bundle. The FAA's coded data (CIFP) leaves out most older VOR approaches, so they
+# get hand-built in the app as presets. This writes, for each one, the plate PDF plus everything
+# around the airport from the coded data (runways, VORs with frequency and declination, NDBs, named
+# fixes) in the same magnetic east/north frame the app uses — the raw material for a preset.
+VOR_WORK_REASONS = {"no coded procedure of this type", "no coded procedure for this runway", "naming mismatch"}
+
+
+def write_vor_work(work_dir, cycle, airports, T, unmatched):
+    os.makedirs(os.path.join(work_dir, "plates"), exist_ok=True)
+    jobs = []
+    for u in unmatched:
+        if u["type"] != "VOR" or u["reason"] not in VOR_WORK_REASONS or not u["hasAirport"]:
+            continue
+        icao = u["apt"]
+        ref = T["apt"].get(icao)
+        if not ref or ref["lat"] is None:
+            continue
+        proc = next((p for p in airports[icao]["procs"] if p["name"] == u["name"]), None)
+        if not proc:
+            continue
+
+        def near(table, radius, extra=None):
+            out = []
+            for ident, pos in table.items():
+                lat, lon = pos if isinstance(pos, tuple) else (None, None)
+                if lat is None:
+                    continue
+                e, n = to_local(lat, lon, ref)
+                if math.hypot(e, n) <= radius:
+                    row = {"id": ident, "e": round(e, 3), "n": round(n, 3)}
+                    if extra:
+                        row.update(extra(ident))
+                    out.append(row)
+            return sorted(out, key=lambda r: math.hypot(r["e"], r["n"]))
+
+        rwys = []
+        for (a, rid), r in T["rwy"].items():
+            if a == icao and r["lat"] is not None:
+                e, n = to_local(r["lat"], r["lon"], ref)
+                rwys.append({"id": rid, "e": round(e, 3), "n": round(n, 3), "elev": r["elev"],
+                             "tch": r["tch"], "brgTrue": r["brg"]})
+        term = [{"id": f, "e": round(to_local(p[0], p[1], ref)[0], 3), "n": round(to_local(p[0], p[1], ref)[1], 3)}
+                for (a, f), p in T["term"].items() if a == icao and p[0] is not None]
+        info = T.get("vhfInfo", {})
+        files = []
+        for pdf in proc["pdfs"]:
+            dest = os.path.join(work_dir, "plates", f"{icao}_{pdf}")
+            try:
+                with urllib.request.urlopen(f"https://aeronav.faa.gov/d-tpp/{cycle}/{pdf}", timeout=60) as r:
+                    open(dest, "wb").write(r.read())
+                files.append(f"plates/{icao}_{pdf}")
+            except Exception as ex:  # keep going; the job lists what's missing
+                print(f"plate download failed {icao} {pdf}: {ex}", flush=True)
+        jobs.append({
+            "apt": icao, "faa": airports[icao]["faa"], "name": airports[icao]["name"],
+            "city": airports[icao]["city"], "state": airports[icao]["state"],
+            "procedure": proc["name"], "runway": proc["runway"], "variant": proc.get("variant"),
+            "amdt": proc.get("amdt"), "amdtDate": proc.get("amdtDate"), "pdfs": proc["pdfs"],
+            "plates": files, "reason": u["reason"], "cifpIds": u["cifpIds"],
+            "airport": {"lat": ref["lat"], "lon": ref["lon"], "magVar": ref["var"], "elevFt": ref["elev"]},
+            "runways": rwys,
+            "vors": near(T["vhf"], 60, lambda i: info.get(i, {})),
+            "ndbs": near(T["ndb"], 40),
+            "terminalFixes": term,
+            "enrouteFixes": near(T["enr"], 40),
+        })
+    with open(os.path.join(work_dir, "index.json"), "w") as fh:
+        json.dump({"cycle": cycle, "count": len(jobs), "approaches": jobs}, fh, indent=1)
+    print(f"VOR work bundle: {len(jobs)} approaches", flush=True)
+
+
+def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None):
     dtpp_cycle, airports = parse_dtpp(dtpp_bytes)
     cycle = cycle or dtpp_cycle
     print(f"d-TPP: {len(airports)} airports with supported approaches", flush=True)
@@ -604,6 +679,21 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
     os.makedirs(apt_dir, exist_ok=True)
     for f in os.listdir(apt_dir):  # last cycle's files
         os.remove(os.path.join(apt_dir, f))
+
+    # 12/1/26: hand-built presets for approaches the FAA's coded data leaves out (mostly old VOR approaches).
+    # One file per airport in /pro-presets/<ICAO>.json: {"<plate name exactly as the FAA titles it>": {
+    # ...the same procedure fields the app reads..., "amdt": "<the plate amendment it was built from>"}}.
+    # A preset fills in only an approach that isn't flyable from the coded data, and only while the FAA's
+    # plate is still the amendment it was built from. Once the FAA amends the plate, the preset is left
+    # out (the approach is hidden in the app again) and listed in pro/presets-stale.json to rebuild.
+    preset_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pro-presets")
+    presets = {}
+    if os.path.isdir(preset_dir):
+        for f in os.listdir(preset_dir):
+            if f.endswith(".json"):
+                with open(os.path.join(preset_dir, f)) as fh:
+                    presets[f[:-5].upper()] = json.load(fh)
+    preset_used, preset_stale = 0, []
 
     index, flyable, total, fallback_matched, fallback_flyable = [], 0, 0, 0, 0
     misses = {}  # (icao, plate name) -> reason, for the debug list
@@ -636,6 +726,17 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
             if used_fallback:
                 bp["matchedBy"] = "fallback"
                 fallback_flyable += bp["flyable"]
+            pre = presets.get(icao, {}).get(p["name"])
+            if pre and not bp["flyable"]:
+                if (pre.get("amdt") or "") == (p.get("amdt") or ""):
+                    bp = dict(pre, name=p["name"], type=p["type"], runway=pre.get("runway", p["runway"]),
+                              pdfs=p["pdfs"], amdt=p["amdt"], amdtDate=p["amdtDate"],
+                              flyable=True, handBuilt=True)
+                    misses.pop((icao, p["name"]), None)
+                    preset_used += 1
+                else:
+                    preset_stale.append({"apt": icao, "name": p["name"], "builtFrom": pre.get("amdt"),
+                                         "plateNow": p.get("amdt"), "amdtDate": p.get("amdtDate")})
             flyable += bp["flyable"]
             procs.append(bp)
         doc = {"icao": icao, "faa": a["faa"], "name": a["name"], "city": a["city"], "state": a["state"],
@@ -660,6 +761,10 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
                                   "var": p["variant"], "reason": why, "cifpIds": ids, "hasAirport": icao in T["apt"]})
     with open(os.path.join(pro, "unmatched.json"), "w") as fh:
         json.dump({"count": len(unmatched), "reasons": reasons, "items": unmatched}, fh, separators=(",", ":"))
+    if vor_work:
+        write_vor_work(vor_work, cycle, airports, T, unmatched)
+    with open(os.path.join(pro, "presets-stale.json"), "w") as fh:
+        json.dump({"count": len(preset_stale), "items": preset_stale}, fh, indent=1)
 
     with open(os.path.join(pro, "airports.json"), "w") as fh:
         json.dump({"cycle": cycle, "airports": index}, fh, separators=(",", ":"))
@@ -668,7 +773,8 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text):
             "plateBaseURL": f"https://aeronav.faa.gov/d-tpp/{cycle}/",
             "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "airportCount": len(index), "approachCount": total, "flyableCount": flyable,
-            "fallbackMatchedCount": fallback_matched, "fallbackFlyableCount": fallback_flyable}
+            "fallbackMatchedCount": fallback_matched, "fallbackFlyableCount": fallback_flyable,
+            "handBuiltCount": preset_used, "handBuiltStaleCount": len(preset_stale)}
     with open(os.path.join(pro, "meta.json"), "w") as fh:
         json.dump(meta, fh, indent=1)
     print(json.dumps(meta, indent=1))
@@ -684,20 +790,21 @@ def main():
     ap.add_argument("--dtpp", help="local d-TPP metafile (testing)")
     ap.add_argument("--cifp", help="local FAACIFP18 file (testing)")
     ap.add_argument("--force", action="store_true", help="rebuild even if pro/meta.json is current")
+    ap.add_argument("--vor-work", help="also write the VOR hand-build bundle (plates + nearby fixes) to this folder")
     args = ap.parse_args()
 
     eff, cycle = airac_for(dt.date.today())
     cycle = args.cycle or cycle
     eff = airac_effective(cycle)
     meta_path = os.path.join(args.out, "pro", "meta.json")
-    if not args.force and not args.dtpp and os.path.exists(meta_path):
+    if not args.force and not args.dtpp and not args.vor_work and os.path.exists(meta_path):
         with open(meta_path) as fh:
             if json.load(fh).get("cycle") == cycle:
                 print(f"pro data already on cycle {cycle}; nothing to do")
                 return 0
     dtpp = open(args.dtpp, "rb").read() if args.dtpp else download_dtpp(cycle)
     cifp = open(args.cifp, encoding="latin-1").read() if args.cifp else download_cifp(eff)
-    build(args.out, cycle, dtpp, cifp)
+    build(args.out, cycle, dtpp, cifp, vor_work=args.vor_work)
     return 0
 
 
