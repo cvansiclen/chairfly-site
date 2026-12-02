@@ -610,6 +610,10 @@ def write_vor_work(work_dir, cycle, airports, T, unmatched, mode="vor"):
         if mode == "military":
             if not u["reason"].startswith(MIL_WORK_REASON):
                 continue
+        elif mode == "civil":
+            # 12/1/26: civil ILS / LOC / RNAV approaches the coded data leaves out at airports that do have some
+            if u["type"] == "VOR" or u["reason"] not in VOR_WORK_REASONS:
+                continue
         elif u["type"] != "VOR" or u["reason"] not in VOR_WORK_REASONS:
             continue
         icao = u["apt"]
@@ -670,7 +674,7 @@ def write_vor_work(work_dir, cycle, airports, T, unmatched, mode="vor"):
     print(f"{mode} work bundle: {len(jobs)} approaches", flush=True)
 
 
-def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None, mil_work=None):
+def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None, mil_work=None, civil_work=None):
     dtpp_cycle, airports = parse_dtpp(dtpp_bytes)
     cycle = cycle or dtpp_cycle
     print(f"d-TPP: {len(airports)} airports with supported approaches", flush=True)
@@ -775,6 +779,8 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None, mil_work=None):
         write_vor_work(vor_work, cycle, airports, T, unmatched)
     if mil_work:
         write_vor_work(mil_work, cycle, airports, T, unmatched, mode="military")
+    if civil_work:
+        write_vor_work(civil_work, cycle, airports, T, unmatched, mode="civil")
     with open(os.path.join(pro, "presets-stale.json"), "w") as fh:
         json.dump({"count": len(preset_stale), "items": preset_stale}, fh, indent=1)
 
@@ -802,6 +808,7 @@ def main():
     ap.add_argument("--dtpp", help="local d-TPP metafile (testing)")
     ap.add_argument("--cifp", help="local FAACIFP18 file (testing)")
     ap.add_argument("--force", action="store_true", help="rebuild even if pro/meta.json is current")
+    ap.add_argument("--civil-work", help="also write the civil ILS/LOC/RNAV hand-build bundle to this folder")
     ap.add_argument("--mil-work", help="also write the military-field hand-build bundle (every approach at airports with no coded approaches) to this folder")
     ap.add_argument("--vor-work", help="also write the VOR hand-build bundle (plates + nearby fixes) to this folder")
     args = ap.parse_args()
@@ -810,14 +817,14 @@ def main():
     cycle = args.cycle or cycle
     eff = airac_effective(cycle)
     meta_path = os.path.join(args.out, "pro", "meta.json")
-    if not args.force and not args.dtpp and not args.vor_work and not args.mil_work and os.path.exists(meta_path):
+    if not args.force and not args.dtpp and not args.vor_work and not args.mil_work and not args.civil_work and os.path.exists(meta_path):
         with open(meta_path) as fh:
             if json.load(fh).get("cycle") == cycle:
                 print(f"pro data already on cycle {cycle}; nothing to do")
                 return 0
     dtpp = open(args.dtpp, "rb").read() if args.dtpp else download_dtpp(cycle)
     cifp = open(args.cifp, encoding="latin-1").read() if args.cifp else download_cifp(eff)
-    build(args.out, cycle, dtpp, cifp, vor_work=args.vor_work, mil_work=args.mil_work)
+    build(args.out, cycle, dtpp, cifp, vor_work=args.vor_work, mil_work=args.mil_work, civil_work=args.civil_work)
     return 0
 
 
