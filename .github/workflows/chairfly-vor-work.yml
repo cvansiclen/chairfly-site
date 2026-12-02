@@ -1,0 +1,38 @@
+name: ChairFly VOR work bundle
+
+# 12/1/26: the FAA's coded data leaves out most older VOR approaches, so ChairFly Pro hides them.
+# They get hand-built in the app as presets. This job gathers the raw material for that: each
+# missing VOR approach's plate PDF plus the runways, VORs, NDBs and named fixes around its airport,
+# and pushes it all to a separate branch called "vorwork" (the live site and /pro/ are not touched).
+# Run it from the Actions tab ("Run workflow"). Takes about 5-10 minutes.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the VOR work bundle
+        run: |
+          python3 tools/build_pro_data.py --out /tmp/prodata --force --vor-work /tmp/vorwork
+          ls /tmp/vorwork/plates | wc -l
+
+      - name: Push it to the vorwork branch
+        run: |
+          cd /tmp/vorwork
+          git init -q -b vorwork
+          git config user.name "chairfly-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "VOR work bundle: $(python3 -c "import json;d=json.load(open('index.json'));print(d['cycle'], d['count'], 'approaches')")"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" vorwork
