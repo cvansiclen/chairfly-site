@@ -1,0 +1,127 @@
+{
+ "ILS OR LOC RWY 18L": {
+  "type": "ILS",
+  "finalCourse": 178.8,
+  "threshold": {
+   "e": 0.035,
+   "n": 0.736,
+   "elev": 741,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "RIBBY+4",
+    "e": -0.178,
+    "n": 10.748,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RIBBY",
+    "e": -0.094,
+    "n": 6.749,
+    "alt": 2800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW18L",
+    "e": 0.035,
+    "n": 0.736,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DNI",
+    "e": -0.094,
+    "n": 6.749,
+    "alt": 2800
+   }
+  ],
+  "missedAlt": 2800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 179.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 2800,
+    "fix": {
+     "id": "DNI",
+     "e": -0.094,
+     "n": 6.749
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 179.0,
+    "alt": 2800,
+    "fix": {
+     "id": "DNI",
+     "e": -0.094,
+     "n": 6.749
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 then climbing left turn to 2800 direct DNI NDB and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 18L",
+    "kind": "ILS",
+    "altitudeFt": 941,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 18L",
+    "kind": "LOC",
+    "altitudeFt": 1220,
+    "heightFt": 479,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D 1 SM)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1300,
+    "heightFt": 551,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling Rwy 18R, 36L NA at night."
+   }
+  ],
+  "localizer": {
+   "id": "I-GYI",
+   "e": 0.071,
+   "n": -0.917
+  },
+  "towerName": "North Texas Tower",
+  "towerFreq": "120.575",
+  "circleRunways": [
+   "18L",
+   "36R",
+   "18R",
+   "36L"
+  ],
+  "amdt": "3",
+  "name": "ILS OR LOC RWY 18L",
+  "runway": "18L",
+  "pdfs": [
+   "00389IL18L.PDF"
+  ],
+  "amdtDate": "05/16/2024",
+  "flyable": true
+ }
+}

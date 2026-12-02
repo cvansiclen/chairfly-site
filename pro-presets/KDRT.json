@@ -1,0 +1,133 @@
+{
+ "ILS OR LOC RWY 13": {
+  "type": "ILS",
+  "finalCourse": 132.4,
+  "threshold": {
+   "e": -0.347,
+   "n": 0.316,
+   "elev": 1002,
+   "tch": 48
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "KOTTI+4",
+    "e": -6.898,
+    "n": 6.292,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KOTTI",
+    "e": -3.944,
+    "n": 3.595,
+    "alt": 2700,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW13",
+    "e": -0.347,
+    "n": 0.316,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DLF",
+    "e": 8.159,
+    "n": 0.34,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "VA",
+    "course": 122.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 4000,
+    "fix": {
+     "id": "DLF",
+     "e": 8.159,
+     "n": 0.34
+    },
+    "navaid": {
+     "id": "DLF",
+     "e": 8.159,
+     "n": 0.34
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 269.0,
+    "alt": 4000,
+    "fix": {
+     "id": "DLF",
+     "e": 8.159,
+     "n": 0.34
+    },
+    "navaid": {
+     "id": "DLF",
+     "e": 8.159,
+     "n": 0.34
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 via heading 122\u00b0 then climbing left turn to 4000 direct DLF VORTAC and hold. Continue climb-in-hold to 4000.",
+  "minimums": [
+   {
+    "label": "S-ILS 13",
+    "kind": "ILS",
+    "altitudeFt": 1202,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "Radar required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 13",
+    "kind": "LOC",
+    "altitudeFt": 1420,
+    "heightFt": 418,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1440,
+    "heightFt": 438,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1560-1). Circling NA for Cat D southwest of Rwy 13-31."
+   }
+  ],
+  "localizer": {
+   "id": "I-DRT",
+   "e": 0.509,
+   "n": -0.465
+  },
+  "circleRunways": [
+   "13",
+   "31"
+  ],
+  "amdt": "0B",
+  "name": "ILS OR LOC RWY 13",
+  "runway": "13",
+  "pdfs": [
+   "05268IL13.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

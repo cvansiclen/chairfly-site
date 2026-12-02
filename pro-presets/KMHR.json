@@ -1,0 +1,182 @@
+{
+ "ILS Y OR LOC Y RWY 22L": {
+  "type": "ILS",
+  "finalCourse": 220.6,
+  "threshold": {
+   "e": 0.606,
+   "n": 0.618,
+   "elev": 98,
+   "tch": 56
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "NANEY",
+    "e": 7.933,
+    "n": 9.139,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ERNIF",
+    "e": 4.836,
+    "n": 5.543,
+    "alt": 2200,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "GADBE",
+    "e": 3.968,
+    "n": 4.535,
+    "alt": 1800,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "JEKAX",
+    "e": 1.971,
+    "n": 2.21,
+    "alt": 800,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW22L",
+    "e": 0.606,
+    "n": 0.618,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "COSKA",
+    "e": 11.201,
+    "n": 2.086,
+    "alt": 3500
+   }
+  ],
+  "missedAlt": 3500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 221.0,
+    "alt": 1000
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 90.0,
+    "alt": 3500
+   },
+   {
+    "pt": "CF",
+    "course": 58.0,
+    "alt": 3500,
+    "fix": {
+     "id": "COSKA",
+     "e": 11.201,
+     "n": 2.086
+    },
+    "navaid": {
+     "id": "SAC",
+     "e": -10.127,
+     "n": -9.208
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 58.0,
+    "alt": 3500,
+    "fix": {
+     "id": "COSKA",
+     "e": 11.201,
+     "n": 2.086
+    },
+    "navaid": {
+     "id": "SAC",
+     "e": -10.127,
+     "n": -9.208
+    }
+   }
+  ],
+  "missedText": "Climb to 1000, then climbing left turn to 3500 on heading 090\u00b0 and SAC VORTAC R-058 to COSKA INT/SAC 24.2 DME and hold, continue climb-in-hold to 3500.",
+  "minimums": [
+   {
+    "label": "S-ILS 22L",
+    "kind": "ILS",
+    "altitudeFt": 298,
+    "heightFt": 200,
+    "visibility": "RVR 2400"
+   },
+   {
+    "label": "S-LOC 22L",
+    "kind": "LOC",
+    "altitudeFt": 500,
+    "heightFt": 402,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B (Cat C\u2013E RVR 4000)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 560,
+    "heightFt": 462,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 600-1\u00bd). Circling NA northwest of Rwy 4R-22L."
+   }
+  ],
+  "localizer": {
+   "id": "I-MHR",
+   "e": -0.713,
+   "n": -0.921
+  },
+  "towerName": "Mather Tower",
+  "towerFreq": "120.65",
+  "circleRunways": [
+   "22L",
+   "4R"
+  ],
+  "circleDirection": "southeast",
+  "transitions": [
+   {
+    "id": "MOHOK",
+    "fixes": [
+     {
+      "id": "MOHOK",
+      "e": 3.321,
+      "n": 13.964,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "NANEY",
+      "e": 7.933,
+      "n": 9.139,
+      "alt": 2700,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0A",
+  "name": "ILS Y OR LOC Y RWY 22L",
+  "runway": "22L",
+  "pdfs": [
+   "00356IYLY22L.PDF"
+  ],
+  "amdtDate": "09/03/2026",
+  "flyable": true
+ }
+}

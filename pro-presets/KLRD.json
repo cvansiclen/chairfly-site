@@ -1,0 +1,233 @@
+{
+ "ILS OR LOC RWY 18R": {
+  "type": "ILS",
+  "finalCourse": 177.5,
+  "threshold": {
+   "e": -0.109,
+   "n": 0.731,
+   "elev": 504,
+   "tch": 57
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "HEPRI",
+    "e": -0.642,
+    "n": 13.219,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "JINSA",
+    "e": -0.343,
+    "n": 6.204,
+    "alt": 2300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ICANU",
+    "e": -0.203,
+    "n": 2.935,
+    "alt": 1260,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW18R",
+    "e": -0.109,
+    "n": 0.731,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LRD",
+    "e": 2.669,
+    "n": -3.709,
+    "alt": 2500
+   },
+   {
+    "id": "ELKOS",
+    "e": 13.046,
+    "n": -14.542,
+    "alt": 2500
+   }
+  ],
+  "missedAlt": 2500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 178.0,
+    "alt": 1100
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 2500,
+    "fix": {
+     "id": "LRD",
+     "e": 2.669,
+     "n": -3.709
+    },
+    "navaid": {
+     "id": "LRD",
+     "e": 2.669,
+     "n": -3.709
+    }
+   },
+   {
+    "pt": "CF",
+    "course": 132.0,
+    "alt": 2500,
+    "fix": {
+     "id": "ELKOS",
+     "e": 13.046,
+     "n": -14.542
+    },
+    "navaid": {
+     "id": "LRD",
+     "e": 2.669,
+     "n": -3.709
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 312.0,
+    "alt": 2500,
+    "fix": {
+     "id": "ELKOS",
+     "e": 13.046,
+     "n": -14.542
+    },
+    "navaid": {
+     "id": "LRD",
+     "e": 2.669,
+     "n": -3.709
+    }
+   }
+  ],
+  "missedText": "Climb to 1100 then climbing right turn to 2500 direct LRD VORTAC and on LRD VORTAC R-132 to ELKOS/LRD 15 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 18R",
+    "kind": "ILS",
+    "altitudeFt": 704,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 18R",
+    "kind": "LOC",
+    "altitudeFt": 920,
+    "heightFt": 416,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013C (Cat D\u2013E \u00be). DME required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 940,
+    "heightFt": 432,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 980-1). Circling NA southwest of Rwy 14 and west of Rwy 36L."
+   }
+  ],
+  "localizer": {
+   "id": "I-LRD",
+   "e": -0.041,
+   "n": -0.861
+  },
+  "towerName": "Laredo Tower",
+  "towerFreq": "120.1",
+  "circleRunways": [
+   "18R",
+   "36L",
+   "18L",
+   "36R",
+   "14",
+   "32"
+  ],
+  "transitions": [
+   {
+    "id": "SAROY",
+    "fixes": [
+     {
+      "id": "SAROY",
+      "e": -7.319,
+      "n": 10.079,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HEPRI",
+      "e": -0.642,
+      "n": 13.219,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "IRICI",
+    "fixes": [
+     {
+      "id": "IRICI",
+      "e": 5.629,
+      "n": 13.074,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HEPRI",
+      "e": -0.642,
+      "n": 13.219,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "LRD",
+    "fixes": [
+     {
+      "id": "LRD",
+      "e": 2.669,
+      "n": -3.709,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "JINSA",
+      "e": -0.343,
+      "n": 6.204,
+      "alt": 2300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "12A",
+  "name": "ILS OR LOC RWY 18R",
+  "runway": "18R",
+  "pdfs": [
+   "00226IL18R.PDF"
+  ],
+  "amdtDate": "07/10/2025",
+  "flyable": true
+ }
+}

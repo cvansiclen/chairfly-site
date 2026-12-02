@@ -1,0 +1,148 @@
+{
+ "ILS OR LOC RWY 17": {
+  "type": "ILS",
+  "finalCourse": 174.9,
+  "threshold": {
+   "e": -0.052,
+   "n": 0.575,
+   "elev": 25,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "FRATI+4",
+    "e": -0.943,
+    "n": 10.591,
+    "alt": 2500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "FRATI",
+    "e": -0.587,
+    "n": 6.607,
+    "alt": 2000,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "WUPEN",
+    "e": -0.292,
+    "n": 3.283,
+    "alt": 920,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.052,
+    "n": 0.575,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DELVE",
+    "e": 10.501,
+    "n": 2.459,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 175.0,
+    "alt": 600
+   },
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 90.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 243.0,
+    "alt": 3000,
+    "fix": {
+     "id": "DELVE",
+     "e": 10.501,
+     "n": 2.459
+    },
+    "navaid": {
+     "id": "VUH",
+     "e": 30.199,
+     "n": 12.321
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 63.0,
+    "alt": 3000,
+    "fix": {
+     "id": "DELVE",
+     "e": 10.501,
+     "n": 2.459
+    },
+    "navaid": {
+     "id": "VUH",
+     "e": 30.199,
+     "n": 12.321
+    }
+   }
+  ],
+  "missedText": "Climb to 600 then climbing left turn to 3000 on heading 090\u00b0 and VUH VOR/DME R-243 to DELVE/VUH 22.1 DME and hold, continue climb-in-hold to 3000.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 225,
+    "heightFt": 200,
+    "visibility": "\u00bd SM",
+    "note": "DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 340,
+    "heightFt": 315,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 500,
+    "heightFt": 475,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA east of Rwy 17-35."
+   }
+  ],
+  "localizer": {
+   "id": "I-LBX",
+   "e": 0.065,
+   "n": -0.744
+  },
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "circleDirection": "west",
+  "amdt": "8",
+  "name": "ILS OR LOC RWY 17",
+  "runway": "17",
+  "pdfs": [
+   "06453IL17.PDF"
+  ],
+  "amdtDate": "11/03/2022",
+  "flyable": true
+ }
+}

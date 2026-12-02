@@ -1,0 +1,165 @@
+{
+ "ILS OR LOC RWY 35": {
+  "type": "ILS",
+  "finalCourse": 345.9,
+  "threshold": {
+   "e": 0.238,
+   "n": -0.606,
+   "elev": 311,
+   "tch": 57
+  },
+  "gpaDeg": 2.9,
+  "fixes": [
+   {
+    "id": "JERBA",
+    "e": 3.277,
+    "n": -12.762,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ROWDY",
+    "e": 1.489,
+    "n": -5.603,
+    "alt": 2000,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW35",
+    "e": 0.238,
+    "n": -0.606,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DERRS",
+    "e": -2.9,
+    "n": 11.898,
+    "alt": 2500
+   }
+  ],
+  "missedAlt": 2500,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "course": 346.0,
+    "alt": 2500,
+    "fix": {
+     "id": "DERRS",
+     "e": -2.9,
+     "n": 11.898
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 166.0,
+    "alt": 2500,
+    "fix": {
+     "id": "DERRS",
+     "e": -2.9,
+     "n": 11.898
+    }
+   }
+  ],
+  "missedText": "Climb to 2500 on I-CLL north course to DERRS INT/I-CLL 11.5 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 35",
+    "kind": "ILS",
+    "altitudeFt": 511,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 35",
+    "kind": "LOC",
+    "altitudeFt": 760,
+    "heightFt": 449,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215e)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 860,
+    "heightFt": 539,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 880-1)."
+   }
+  ],
+  "localizer": {
+   "id": "I-CLL",
+   "e": -0.084,
+   "n": 0.679
+  },
+  "towerName": "Easterwood Tower",
+  "towerFreq": "118.5",
+  "circleRunways": [
+   "35",
+   "17",
+   "11",
+   "29"
+  ],
+  "transitions": [
+   {
+    "id": "OSUME",
+    "fixes": [
+     {
+      "id": "OSUME",
+      "e": -17.426,
+      "n": -3.294,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "JERBA",
+      "e": 3.277,
+      "n": -12.762,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "COUTH",
+    "fixes": [
+     {
+      "id": "COUTH",
+      "e": 7.976,
+      "n": -16.916,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "JERBA",
+      "e": 3.277,
+      "n": -12.762,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "15",
+  "name": "ILS OR LOC RWY 35",
+  "runway": "35",
+  "pdfs": [
+   "00928IL35.PDF"
+  ],
+  "amdtDate": "05/14/2026",
+  "flyable": true
+ }
+}

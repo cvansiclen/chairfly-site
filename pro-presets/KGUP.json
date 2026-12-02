@@ -1,0 +1,125 @@
+{
+ "LOC RWY 06": {
+  "type": "LOC",
+  "finalCourse": 61.9,
+  "threshold": {
+   "e": -0.529,
+   "n": -0.283,
+   "elev": 6465,
+   "tch": 45
+  },
+  "gpaDeg": null,
+  "fixes": [
+   {
+    "id": "DODAH",
+    "e": -11.584,
+    "n": -6.877,
+    "alt": 8200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "KINLY",
+    "e": -5.014,
+    "n": -2.659,
+    "alt": 8200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW06",
+    "e": -0.529,
+    "n": -0.283,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GUP",
+    "e": -3.542,
+    "n": -2.903,
+    "alt": 9000
+   }
+  ],
+  "missedAlt": 9000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 62.0,
+    "alt": 7500
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 9000,
+    "fix": {
+     "id": "GUP",
+     "e": -3.542,
+     "n": -2.903
+    },
+    "navaid": {
+     "id": "GUP",
+     "e": -3.542,
+     "n": -2.903
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 47.0,
+    "alt": 9000,
+    "fix": {
+     "id": "GUP",
+     "e": -3.542,
+     "n": -2.903
+    },
+    "navaid": {
+     "id": "GUP",
+     "e": -3.542,
+     "n": -2.903
+    }
+   }
+  ],
+  "missedText": "Climb to 7500 then climbing right turn to 9000 direct GUP VORTAC and hold.",
+  "minimums": [
+   {
+    "label": "S-6",
+    "kind": "LOC",
+    "altitudeFt": 7280,
+    "heightFt": 815,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1\u00bc)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 7280,
+    "heightFt": 808,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1\u00bc)."
+   }
+  ],
+  "localizer": {
+   "id": "I-GUP",
+   "e": 0.679,
+   "n": 0.363
+  },
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "amdt": "3E",
+  "name": "LOC RWY 06",
+  "runway": "06",
+  "pdfs": [
+   "00526L6.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

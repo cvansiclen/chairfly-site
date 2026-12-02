@@ -1,0 +1,146 @@
+{
+ "ILS OR LOC RWY 01": {
+  "type": "ILS",
+  "finalCourse": 12.2,
+  "threshold": {
+   "e": -0.146,
+   "n": -0.675,
+   "elev": 6649,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TARGY+4",
+    "e": -2.441,
+    "n": -11.328,
+    "alt": 9600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TARGY",
+    "e": -1.596,
+    "n": -7.418,
+    "alt": 9000,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW01",
+    "e": -0.146,
+    "n": -0.675,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "TARGY",
+    "e": -1.596,
+    "n": -7.418,
+    "alt": 10800
+   }
+  ],
+  "missedAlt": 10800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 12.0,
+    "alt": 9000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 10800,
+    "fix": {
+     "id": "TARGY",
+     "e": -1.596,
+     "n": -7.418
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 12.0,
+    "alt": 10800,
+    "fix": {
+     "id": "TARGY",
+     "e": -1.596,
+     "n": -7.418
+    }
+   }
+  ],
+  "missedText": "Climb to 9000, then climbing right turn to 10800 direct TARGY LOM and hold, continue climb-in-hold to 10800.",
+  "minimums": [
+   {
+    "label": "S-ILS 1",
+    "kind": "ILS",
+    "altitudeFt": 6869,
+    "heightFt": 220,
+    "visibility": "\u00bd SM",
+    "note": "Procedure NA at night (per plate notes). Missed requires 300 ft/NM to 10800."
+   },
+   {
+    "label": "S-LOC 1",
+    "kind": "LOC",
+    "altitudeFt": 7880,
+    "heightFt": 1231,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1 SM)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 7880,
+    "heightFt": 1231,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd)."
+   }
+  ],
+  "localizer": {
+   "id": "I-LOW",
+   "e": 0.181,
+   "n": 0.841
+  },
+  "circleRunways": [
+   "1",
+   "19"
+  ],
+  "transitions": [
+   {
+    "id": "DBS",
+    "fixes": [
+     {
+      "id": "DBS",
+      "e": -36.483,
+      "n": -46.17,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "TARGY",
+      "e": -1.596,
+      "n": -7.418,
+      "alt": 11800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "4C",
+  "name": "ILS OR LOC RWY 01",
+  "runway": "01",
+  "pdfs": [
+   "00632IL1.PDF"
+  ],
+  "amdtDate": "09/03/2026",
+  "flyable": true
+ }
+}

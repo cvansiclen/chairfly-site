@@ -1,0 +1,159 @@
+{
+ "ILS OR LOC RWY 17": {
+  "type": "ILS",
+  "finalCourse": 167.0,
+  "threshold": {
+   "e": -0.092,
+   "n": 0.401,
+   "elev": 294,
+   "tch": 52
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "TIW10",
+    "e": -2.342,
+    "n": 10.145,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "SCENN",
+    "e": -1.221,
+    "n": 5.29,
+    "alt": 2000,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.092,
+    "n": 0.401,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SCENN",
+    "e": -1.221,
+    "n": 5.29,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 167.0,
+    "alt": 1500
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 290.0,
+    "alt": 2000
+   },
+   {
+    "pt": "CF",
+    "course": 227.0,
+    "alt": 2000,
+    "fix": {
+     "id": "SCENN",
+     "e": -1.221,
+     "n": 5.29
+    },
+    "navaid": {
+     "id": "SEA",
+     "e": 6.836,
+     "n": 13.179
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 167.0,
+    "alt": 2000,
+    "fix": {
+     "id": "SCENN",
+     "e": -1.221,
+     "n": 5.29
+    }
+   }
+  ],
+  "missedText": "Climb to 1500, then climbing right turn to 2000 via heading 290\u00b0 and SEA VORTAC R-227 to SCENN INT and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 494,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 760,
+    "heightFt": 466,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 760,
+    "heightFt": 465,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA east of Rwy 17-35."
+   }
+  ],
+  "localizer": {
+   "id": "I-TIW",
+   "e": 0.131,
+   "n": -0.567
+  },
+  "towerName": "Tacoma Tower",
+  "towerFreq": "118.5",
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "circleDirection": "west",
+  "transitions": [
+   {
+    "id": "SEA",
+    "fixes": [
+     {
+      "id": "SEA",
+      "e": 6.836,
+      "n": 13.179,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SCENN",
+      "e": -1.221,
+      "n": 5.29,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "8D",
+  "name": "ILS OR LOC RWY 17",
+  "runway": "17",
+  "pdfs": [
+   "05186IL17.PDF"
+  ],
+  "amdtDate": "01/27/2022",
+  "flyable": true
+ }
+}

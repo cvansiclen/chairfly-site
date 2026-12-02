@@ -1,0 +1,154 @@
+{
+ "ILS Y OR LOC Y RWY 17": {
+  "type": "ILS",
+  "finalCourse": 175.7,
+  "threshold": {
+   "e": -0.049,
+   "n": 0.661,
+   "elev": 534,
+   "tch": 57
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "ENDUE",
+    "e": -0.821,
+    "n": 11.008,
+    "alt": 2200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "POCNI",
+    "e": -0.429,
+    "n": 5.754,
+    "alt": 2200,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW17",
+    "e": -0.049,
+    "n": 0.661,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CAJAN",
+    "e": -1.432,
+    "n": -15.012,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "turn": "R",
+    "course": 186.0,
+    "alt": 3000,
+    "fix": {
+     "id": "CAJAN",
+     "e": -1.432,
+     "n": -15.012
+    },
+    "navaid": {
+     "id": "MJF",
+     "e": 0.205,
+     "n": -0.076
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 6.0,
+    "alt": 3000,
+    "fix": {
+     "id": "CAJAN",
+     "e": -1.432,
+     "n": -15.012
+    },
+    "navaid": {
+     "id": "MJF",
+     "e": 0.205,
+     "n": -0.076
+    }
+   }
+  ],
+  "missedText": "Climbing right turn to 3000 on MJF TACAN R-186 to CAJAN/MJF TACAN 15 DME and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 17",
+    "kind": "ILS",
+    "altitudeFt": 734,
+    "heightFt": 200,
+    "visibility": "1 SM",
+    "note": "Plate is marked for military aircraft only, TACAN required."
+   },
+   {
+    "label": "S-LOC 17",
+    "kind": "LOC",
+    "altitudeFt": 1060,
+    "heightFt": 526,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1060,
+    "heightFt": 525,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1080-1)."
+   }
+  ],
+  "localizer": {
+   "id": "I-GVT",
+   "e": 0.063,
+   "n": -0.83
+  },
+  "towerName": "Majors Tower",
+  "towerFreq": "118.65",
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "WOLFI",
+    "fixes": [
+     {
+      "id": "WOLFI",
+      "e": -3.171,
+      "n": 14.566,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "ENDUE",
+      "e": -0.821,
+      "n": 11.008,
+      "alt": 2200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "1C",
+  "name": "ILS Y OR LOC Y RWY 17",
+  "runway": "17",
+  "pdfs": [
+   "05138IYLY17.PDF"
+  ],
+  "amdtDate": "03/19/2026",
+  "flyable": true
+ }
+}

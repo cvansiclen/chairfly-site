@@ -1,0 +1,202 @@
+{
+ "ILS Z OR LOC Z RWY 21": {
+  "type": "ILS",
+  "finalCourse": 215.0,
+  "threshold": {
+   "e": 0.999,
+   "n": 0.872,
+   "elev": 3633,
+   "tch": 61
+  },
+  "gpaDeg": 2.7,
+  "fixes": [
+   {
+    "id": "FRAIZ",
+    "e": 8.5,
+    "n": 11.541,
+    "alt": 5600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TOPAN",
+    "e": 3.63,
+    "n": 4.623,
+    "alt": 5100,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW21",
+    "e": 0.999,
+    "n": 0.872,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CME",
+    "e": -4.927,
+    "n": 1.422,
+    "alt": 6000
+   }
+  ],
+  "missedAlt": 6000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 215.0,
+    "alt": 5000
+   },
+   {
+    "pt": "CF",
+    "turn": "R",
+    "course": 15.0,
+    "alt": 6000,
+    "fix": {
+     "id": "CME",
+     "e": -4.927,
+     "n": 1.422
+    },
+    "navaid": {
+     "id": "CME",
+     "e": -4.927,
+     "n": 1.422
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 98.0,
+    "alt": 6000,
+    "fix": {
+     "id": "CME",
+     "e": -4.927,
+     "n": 1.422
+    },
+    "navaid": {
+     "id": "CME",
+     "e": -4.927,
+     "n": 1.422
+    }
+   }
+  ],
+  "missedText": "Climb to 5000 then climbing right turn to 6000 on CME VORTAC R-195 to CME VORTAC, continue climb-in-hold to 6000.",
+  "minimums": [
+   {
+    "label": "S-ILS 21",
+    "kind": "ILS",
+    "altitudeFt": 3833,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 21",
+    "kind": "LOC",
+    "altitudeFt": 4020,
+    "heightFt": 387,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u215d)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 4140,
+    "heightFt": 469,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1\u00bd)."
+   }
+  ],
+  "localizer": {
+   "id": "I-ROW",
+   "e": -0.325,
+   "n": -1.019
+  },
+  "towerName": "Roswell Tower",
+  "towerFreq": "118.5",
+  "circleRunways": [
+   "21",
+   "3",
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "ONSOM",
+    "fixes": [
+     {
+      "id": "ONSOM",
+      "e": 18.591,
+      "n": 9.914,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "FRAIZ",
+      "e": 8.5,
+      "n": 11.541,
+      "alt": 6000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "WOKUM",
+    "fixes": [
+     {
+      "id": "WOKUM",
+      "e": 10.874,
+      "n": -4.764,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "FRAIZ",
+      "e": 8.5,
+      "n": 11.541,
+      "alt": 5600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "IPNUC",
+    "fixes": [
+     {
+      "id": "IPNUC",
+      "e": 2.84,
+      "n": -13.727,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "FRAIZ",
+      "e": 8.5,
+      "n": 11.541,
+      "alt": 5600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "18D",
+  "name": "ILS Z OR LOC Z RWY 21",
+  "runway": "21",
+  "pdfs": [
+   "00354IZLZ21.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

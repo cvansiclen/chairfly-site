@@ -1,0 +1,182 @@
+{
+ "ILS OR LOC RWY 06R": {
+  "type": "ILS",
+  "finalCourse": 58.2,
+  "threshold": {
+   "e": -0.209,
+   "n": -0.171,
+   "elev": 2402,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "DRIBB",
+    "e": -8.903,
+    "n": -5.574,
+    "alt": 4300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "NIKEE",
+    "e": -4.942,
+    "n": -3.163,
+    "alt": 4300,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW06R",
+    "e": -0.209,
+    "n": -0.171,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "DRIBB",
+    "e": -8.903,
+    "n": -5.574,
+    "alt": 5000
+   }
+  ],
+  "missedAlt": 5000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 58.0,
+    "alt": 3000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 5000,
+    "fix": {
+     "id": "RBJ",
+     "e": -8.377,
+     "n": -5.945
+    }
+   },
+   {
+    "pt": "CF",
+    "course": 305.0,
+    "alt": 5000,
+    "fix": {
+     "id": "DRIBB",
+     "e": -8.903,
+     "n": -5.574
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 125.0,
+    "alt": 5000,
+    "fix": {
+     "id": "DRIBB",
+     "e": -8.903,
+     "n": -5.574
+    }
+   }
+  ],
+  "missedText": "Climb to 3000, then climbing right turn to 5000 via direct RBJ NDB and 305\u00b0 bearing from RBJ to DRIBB INT and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 6R",
+    "kind": "ILS",
+    "altitudeFt": 2652,
+    "heightFt": 250,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "S-LOC 6R",
+    "kind": "LOC",
+    "altitudeFt": 2900,
+    "heightFt": 498,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. ADF required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2960,
+    "heightFt": 541,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA east of Rwy 15."
+   }
+  ],
+  "localizer": {
+   "id": "I-IVI",
+   "e": 0.703,
+   "n": 0.395
+  },
+  "towerName": "Ryan Tower",
+  "towerFreq": "125.8",
+  "circleRunways": [
+   "6R",
+   "24L",
+   "6L",
+   "24R",
+   "15",
+   "33"
+  ],
+  "transitions": [
+   {
+    "id": "JIPSY",
+    "fixes": [
+     {
+      "id": "JIPSY",
+      "e": -16.797,
+      "n": -0.026,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DRIBB",
+      "e": -8.903,
+      "n": -5.574,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "TUS",
+    "fixes": [
+     {
+      "id": "TUS",
+      "e": 13.493,
+      "n": -0.015,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "DRIBB",
+      "e": -8.903,
+      "n": -5.574,
+      "alt": 6000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "5E",
+  "name": "ILS OR LOC RWY 06R",
+  "runway": "06R",
+  "pdfs": [
+   "06513IL6R.PDF"
+  ],
+  "amdtDate": "04/21/2022",
+  "flyable": true
+ }
+}

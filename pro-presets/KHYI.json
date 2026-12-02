@@ -1,0 +1,173 @@
+{
+ "ILS OR LOC RWY 13": {
+  "type": "ILS",
+  "finalCourse": 126.0,
+  "threshold": {
+   "e": -0.394,
+   "n": 0.21,
+   "elev": 593,
+   "tch": 57
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GARYS+4",
+    "e": -8.116,
+    "n": 5.819,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GARYS",
+    "e": -4.88,
+    "n": 3.468,
+    "alt": 2700,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW13",
+    "e": -0.394,
+    "n": 0.21,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GARYS",
+    "e": -4.88,
+    "n": 3.468,
+    "alt": 3200
+   }
+  ],
+  "missedAlt": 3200,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 126.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 3200,
+    "fix": {
+     "id": "GARYS",
+     "e": -4.88,
+     "n": 3.468
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 126.0,
+    "alt": 3200,
+    "fix": {
+     "id": "GARYS",
+     "e": -4.88,
+     "n": 3.468
+    }
+   }
+  ],
+  "missedText": "Climb to 2000 then climbing left turn to 3200 direct GARYS LOM/INT and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 13",
+    "kind": "ILS",
+    "altitudeFt": 793,
+    "heightFt": 200,
+    "visibility": "\u00be SM",
+    "note": "ADF required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-LOC 13",
+    "kind": "LOC",
+    "altitudeFt": 1260,
+    "heightFt": 667,
+    "visibility": "\u00be SM",
+    "note": "Cat A (Cat B\u2013C 1\u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1260,
+    "heightFt": 665,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1260-1\u215e)."
+   }
+  ],
+  "localizer": {
+   "id": "I-RUM",
+   "e": 0.49,
+   "n": -0.432
+  },
+  "towerName": "San Marcos Tower",
+  "towerFreq": "126.825",
+  "circleRunways": [
+   "13",
+   "31",
+   "8",
+   "26",
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "CWK",
+    "fixes": [
+     {
+      "id": "CWK",
+      "e": 13.648,
+      "n": 31.043,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GARYS",
+      "e": -4.88,
+      "n": 3.468,
+      "alt": 3700,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "SAT",
+    "fixes": [
+     {
+      "id": "SAT",
+      "e": -29.072,
+      "n": -18.605,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GARYS",
+      "e": -4.88,
+      "n": 3.468,
+      "alt": 3500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "6D",
+  "name": "ILS OR LOC RWY 13",
+  "runway": "13",
+  "pdfs": [
+   "00502IL13.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

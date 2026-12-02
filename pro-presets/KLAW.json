@@ -1,0 +1,157 @@
+{
+ "ILS OR LOC RWY 35": {
+  "type": "ILS",
+  "finalCourse": 350.9,
+  "threshold": {
+   "e": 0.13,
+   "n": -0.756,
+   "elev": 1089,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GULRE",
+    "e": 1.79,
+    "n": -11.164,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "LAW",
+    "e": 0.623,
+    "n": -4.25,
+    "alt": 2400,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW35",
+    "e": 0.13,
+    "n": -0.756,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LAW",
+    "e": 0.623,
+    "n": -4.25,
+    "alt": 2800
+   }
+  ],
+  "missedAlt": 2800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 351.0,
+    "alt": 1500
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 2800,
+    "fix": {
+     "id": "LAW",
+     "e": 0.623,
+     "n": -4.25
+    },
+    "navaid": {
+     "id": "LAW",
+     "e": 0.623,
+     "n": -4.25
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 351.0,
+    "alt": 2800,
+    "fix": {
+     "id": "LAW",
+     "e": 0.623,
+     "n": -4.25
+    },
+    "navaid": {
+     "id": "LAW",
+     "e": 0.623,
+     "n": -4.25
+    }
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing left turn to 2800 direct LAW VOR/DME and hold, continue climb-in-hold to 2800.",
+  "minimums": [
+   {
+    "label": "S-ILS 35",
+    "kind": "ILS",
+    "altitudeFt": 1289,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 35",
+    "kind": "LOC",
+    "altitudeFt": 1500,
+    "heightFt": 411,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B (Cat C\u2013D \u00be)."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1620,
+    "heightFt": 510,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "localizer": {
+   "id": "I-LAW",
+   "e": -0.12,
+   "n": 0.812
+  },
+  "towerName": "Lawton Tower",
+  "towerFreq": "127.05",
+  "circleRunways": [
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "SPS",
+    "fixes": [
+     {
+      "id": "SPS",
+      "e": -5.049,
+      "n": -35.548,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "GULRE",
+      "e": 1.79,
+      "n": -11.164,
+      "alt": 2600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "8A",
+  "name": "ILS OR LOC RWY 35",
+  "runway": "35",
+  "pdfs": [
+   "00924IL35.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

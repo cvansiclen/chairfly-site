@@ -1,0 +1,150 @@
+{
+ "LOC/DME RWY 31": {
+  "type": "LOC",
+  "finalCourse": 308.7,
+  "threshold": {
+   "e": 0.376,
+   "n": -0.391,
+   "elev": 174,
+   "tch": 47
+  },
+  "gpaDeg": null,
+  "fixes": [
+   {
+    "id": "CITCU+4",
+    "e": 7.332,
+    "n": -5.96,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CITCU",
+    "e": 4.21,
+    "n": -3.459,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW31",
+    "e": 0.376,
+    "n": -0.391,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ALI",
+    "e": 0.303,
+    "n": -0.034,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 308.0,
+    "alt": 1500
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 2000,
+    "fix": {
+     "id": "ALI",
+     "e": 0.303,
+     "n": -0.034
+    },
+    "navaid": {
+     "id": "ALI",
+     "e": 0.303,
+     "n": -0.034
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 131.0,
+    "alt": 2000,
+    "fix": {
+     "id": "ALI",
+     "e": 0.303,
+     "n": -0.034
+    },
+    "navaid": {
+     "id": "ALI",
+     "e": 0.303,
+     "n": -0.034
+    }
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing left turn to 2000 on direct ALI VOR and hold.",
+  "minimums": [
+   {
+    "label": "S-31",
+    "kind": "LOC",
+    "altitudeFt": 520,
+    "heightFt": 346,
+    "visibility": "\u00be SM",
+    "note": "Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 600,
+    "heightFt": 422,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 640-1)."
+   }
+  ],
+  "localizer": {
+   "id": "I-ALI",
+   "e": -0.528,
+   "n": 0.332
+  },
+  "circleRunways": [
+   "31",
+   "13",
+   "17",
+   "35"
+  ],
+  "transitions": [
+   {
+    "id": "ALI",
+    "fixes": [
+     {
+      "id": "ALI",
+      "e": 0.303,
+      "n": -0.034,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CITCU",
+      "e": 4.21,
+      "n": -3.459,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "0F",
+  "name": "LOC/DME RWY 31",
+  "runway": "31",
+  "pdfs": [
+   "00481LD31.PDF"
+  ],
+  "amdtDate": "10/05/2023",
+  "flyable": true
+ }
+}

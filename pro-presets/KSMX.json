@@ -1,0 +1,155 @@
+{
+ "LOC/DME BC-A": {
+  "type": "LOC",
+  "finalCourse": 301.6,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 261,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "KOAKS",
+    "e": 10.71,
+    "n": -6.436,
+    "alt": 4600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CAMCO",
+    "e": 5.78,
+    "n": -3.398,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "PATER",
+    "e": 2.546,
+    "n": -1.41,
+    "alt": 1720,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.392,
+    "n": -0.139,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "localizer": {
+   "id": "I-SMX",
+   "e": 0.818,
+   "n": -0.401
+  },
+  "transitions": [
+   {
+    "id": "RZS",
+    "fixes": [
+     {
+      "id": "RZS",
+      "e": 38.474,
+      "n": -14.549,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "MADOO",
+      "e": 24.245,
+      "n": -10.368,
+      "alt": 6000,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "KOAKS",
+      "e": 10.71,
+      "n": -6.436,
+      "alt": 4600,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "GLJ",
+    "e": -3.788,
+    "n": 2.298,
+    "alt": 2100
+   }
+  ],
+  "missedAlt": 2100,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "alt": 2100,
+    "fix": {
+     "id": "GLJ",
+     "e": -3.788,
+     "n": 2.298
+    },
+    "navaid": {
+     "id": "GLJ",
+     "e": -3.788,
+     "n": 2.298
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 120.0,
+    "alt": 2100,
+    "fix": {
+     "id": "GLJ",
+     "e": -3.788,
+     "n": 2.298
+    },
+    "navaid": {
+     "id": "GLJ",
+     "e": -3.788,
+     "n": 2.298
+    }
+   }
+  ],
+  "missedText": "Climb to 2100 direct GLJ VOR and hold.",
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1100,
+    "heightFt": 839,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A\u2013B. Back course: the needle is reverse-sensing on a basic CDI. Circling to Rwy 2 NA at night."
+   }
+  ],
+  "towerName": "Santa Maria Tower",
+  "towerFreq": "118.3",
+  "circleRunways": [
+   "30",
+   "12",
+   "2",
+   "20"
+  ],
+  "amdt": "10F",
+  "name": "LOC/DME BC-A",
+  "runway": null,
+  "pdfs": [
+   "00379LDBCA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

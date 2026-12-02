@@ -1,0 +1,207 @@
+{
+ "ILS OR LOC RWY 35": {
+  "type": "ILS",
+  "finalCourse": 349.0,
+  "threshold": {
+   "e": 0.308,
+   "n": -0.686,
+   "elev": 96,
+   "tch": 55
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "MORKE",
+    "e": 2.304,
+    "n": -10.963,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "AKULE",
+    "e": 1.361,
+    "n": -6.111,
+    "alt": 1900,
+    "altDesc": "@",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "RW35",
+    "e": 0.308,
+    "n": -0.686,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "KREEN",
+    "e": 11.423,
+    "n": 3.461,
+    "alt": 3000
+   },
+   {
+    "id": "LIH",
+    "e": 0.17,
+    "n": -0.622,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 349.0,
+    "alt": 600
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 110.0,
+    "alt": 3000
+   },
+   {
+    "pt": "CF",
+    "course": 70.0,
+    "alt": 3000,
+    "fix": {
+     "id": "KREEN",
+     "e": 11.423,
+     "n": 3.461
+    },
+    "navaid": {
+     "id": "LIH",
+     "e": 0.17,
+     "n": -0.622
+    }
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 4000,
+    "fix": {
+     "id": "LIH",
+     "e": 0.17,
+     "n": -0.622
+    },
+    "navaid": {
+     "id": "LIH",
+     "e": 0.17,
+     "n": -0.622
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 250.0,
+    "alt": 4000,
+    "fix": {
+     "id": "LIH",
+     "e": 0.17,
+     "n": -0.622
+    },
+    "navaid": {
+     "id": "LIH",
+     "e": 0.17,
+     "n": -0.622
+    }
+   }
+  ],
+  "missedText": "Climb to 600 then climbing right turn to 3000 on heading 110\u00b0 and LIH VORTAC R-070 then climbing right turn to 4000 direct LIH VORTAC and hold.",
+  "minimums": [
+   {
+    "label": "S-ILS 35",
+    "kind": "ILS",
+    "altitudeFt": 296,
+    "heightFt": 200,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "S-LOC 35",
+    "kind": "LOC",
+    "altitudeFt": 420,
+    "heightFt": 324,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 520,
+    "heightFt": 368,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 620-1). Circling NA at night; NA west of Rwy 17-35."
+   }
+  ],
+  "localizer": {
+   "id": "I-LIH",
+   "e": 0.071,
+   "n": 0.535
+  },
+  "towerName": "Lihue Tower",
+  "towerFreq": "118.9",
+  "circleRunways": [
+   "35",
+   "17",
+   "3",
+   "21"
+  ],
+  "circleDirection": "east",
+  "transitions": [
+   {
+    "id": "NAPUA",
+    "fixes": [
+     {
+      "id": "NAPUA",
+      "e": 7.927,
+      "n": -13.105,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "MORKE",
+      "e": 2.304,
+      "n": -10.963,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "LIH",
+    "fixes": [
+     {
+      "id": "LIH",
+      "e": 0.17,
+      "n": -0.622,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "MORKE",
+      "e": 2.304,
+      "n": -10.963,
+      "alt": 4500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "amdt": "7",
+  "name": "ILS OR LOC RWY 35",
+  "runway": "35",
+  "pdfs": [
+   "00776IL35.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}
