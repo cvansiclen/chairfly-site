@@ -596,11 +596,21 @@ def build_procedure(T, icao, ref, proc, pid=None):
 VOR_WORK_REASONS = {"no coded procedure of this type", "no coded procedure for this runway", "naming mismatch"}
 
 
-def write_vor_work(work_dir, cycle, airports, T, unmatched):
+# 12/2/26: "military" work set — every approach at an airport the FAA's coded data has no approaches for
+# at all (mostly military fields: NAS, MCAS, AFB, AAF...), any type (ILS, RNAV, TACAN-style VOR...).
+MIL_WORK_REASON = "no coded approaches at this airport"
+
+
+def write_vor_work(work_dir, cycle, airports, T, unmatched, mode="vor"):
     os.makedirs(os.path.join(work_dir, "plates"), exist_ok=True)
     jobs = []
     for u in unmatched:
-        if u["type"] != "VOR" or u["reason"] not in VOR_WORK_REASONS or not u["hasAirport"]:
+        if not u["hasAirport"]:
+            continue
+        if mode == "military":
+            if not u["reason"].startswith(MIL_WORK_REASON):
+                continue
+        elif u["type"] != "VOR" or u["reason"] not in VOR_WORK_REASONS:
             continue
         icao = u["apt"]
         ref = T["apt"].get(icao)
@@ -645,7 +655,7 @@ def write_vor_work(work_dir, cycle, airports, T, unmatched):
         jobs.append({
             "apt": icao, "faa": airports[icao]["faa"], "name": airports[icao]["name"],
             "city": airports[icao]["city"], "state": airports[icao]["state"],
-            "procedure": proc["name"], "runway": proc["runway"], "variant": proc.get("variant"),
+            "procedure": proc["name"], "type": proc["type"], "runway": proc["runway"], "variant": proc.get("variant"),
             "amdt": proc.get("amdt"), "amdtDate": proc.get("amdtDate"), "pdfs": proc["pdfs"],
             "plates": files, "reason": u["reason"], "cifpIds": u["cifpIds"],
             "airport": {"lat": ref["lat"], "lon": ref["lon"], "magVar": ref["var"], "elevFt": ref["elev"]},
@@ -657,10 +667,10 @@ def write_vor_work(work_dir, cycle, airports, T, unmatched):
         })
     with open(os.path.join(work_dir, "index.json"), "w") as fh:
         json.dump({"cycle": cycle, "count": len(jobs), "approaches": jobs}, fh, indent=1)
-    print(f"VOR work bundle: {len(jobs)} approaches", flush=True)
+    print(f"{mode} work bundle: {len(jobs)} approaches", flush=True)
 
 
-def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None):
+def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None, mil_work=None):
     dtpp_cycle, airports = parse_dtpp(dtpp_bytes)
     cycle = cycle or dtpp_cycle
     print(f"d-TPP: {len(airports)} airports with supported approaches", flush=True)
@@ -763,6 +773,8 @@ def build(out_dir, cycle, dtpp_bytes, cifp_text, vor_work=None):
         json.dump({"count": len(unmatched), "reasons": reasons, "items": unmatched}, fh, separators=(",", ":"))
     if vor_work:
         write_vor_work(vor_work, cycle, airports, T, unmatched)
+    if mil_work:
+        write_vor_work(mil_work, cycle, airports, T, unmatched, mode="military")
     with open(os.path.join(pro, "presets-stale.json"), "w") as fh:
         json.dump({"count": len(preset_stale), "items": preset_stale}, fh, indent=1)
 
@@ -790,6 +802,7 @@ def main():
     ap.add_argument("--dtpp", help="local d-TPP metafile (testing)")
     ap.add_argument("--cifp", help="local FAACIFP18 file (testing)")
     ap.add_argument("--force", action="store_true", help="rebuild even if pro/meta.json is current")
+    ap.add_argument("--mil-work", help="also write the military-field hand-build bundle (every approach at airports with no coded approaches) to this folder")
     ap.add_argument("--vor-work", help="also write the VOR hand-build bundle (plates + nearby fixes) to this folder")
     args = ap.parse_args()
 
@@ -797,14 +810,14 @@ def main():
     cycle = args.cycle or cycle
     eff = airac_effective(cycle)
     meta_path = os.path.join(args.out, "pro", "meta.json")
-    if not args.force and not args.dtpp and not args.vor_work and os.path.exists(meta_path):
+    if not args.force and not args.dtpp and not args.vor_work and not args.mil_work and os.path.exists(meta_path):
         with open(meta_path) as fh:
             if json.load(fh).get("cycle") == cycle:
                 print(f"pro data already on cycle {cycle}; nothing to do")
                 return 0
     dtpp = open(args.dtpp, "rb").read() if args.dtpp else download_dtpp(cycle)
     cifp = open(args.cifp, encoding="latin-1").read() if args.cifp else download_cifp(eff)
-    build(args.out, cycle, dtpp, cifp, vor_work=args.vor_work)
+    build(args.out, cycle, dtpp, cifp, vor_work=args.vor_work, mil_work=args.mil_work)
     return 0
 
 
