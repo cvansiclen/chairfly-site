@@ -3,12 +3,12 @@
  "effective": "2026-11-26",
  "expires": "2026-12-24",
  "plateBaseURL": "https://aeronav.faa.gov/d-tpp/2612/",
- "generated": "2026-12-02T03:05:54Z",
+ "generated": "2026-12-02T04:51:26Z",
  "airportCount": 3161,
  "approachCount": 9262,
- "flyableCount": 8460,
+ "flyableCount": 8481,
  "fallbackMatchedCount": 6,
  "fallbackFlyableCount": 6,
- "handBuiltCount": 62,
+ "handBuiltCount": 83,
  "handBuiltStaleCount": 0
 }
