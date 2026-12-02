@@ -1,0 +1,134 @@
+{
+ "VOR RWY 12": {
+  "finalCourse": 109.0,
+  "threshold": {
+   "e": -0.808,
+   "n": 0.482,
+   "elev": 4443,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "BZN10",
+    "e": -9.757,
+    "n": 3.597,
+    "alt": 6700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "BZN06",
+    "e": -5.975,
+    "n": 2.294,
+    "alt": 6700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "BZN",
+    "e": -0.302,
+    "n": 0.341,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "BRIGR",
+    "e": -11.373,
+    "n": -9.703,
+    "alt": 8000
+   }
+  ],
+  "missedAlt": 8000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 104.0,
+    "alt": 5500
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 250.0,
+    "alt": 8000
+   },
+   {
+    "pt": "CF",
+    "course": 223.0,
+    "alt": 8000,
+    "fix": {
+     "id": "BRIGR",
+     "e": -11.373,
+     "n": -9.703
+    },
+    "navaid": {
+     "id": "BZN",
+     "e": -0.302,
+     "n": 0.341
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 94.0,
+    "alt": 8000,
+    "fix": {
+     "id": "BRIGR",
+     "e": -11.373,
+     "n": -9.703
+    },
+    "navaid": {
+     "id": "HIA",
+     "e": -42.705,
+     "n": -4.653
+    }
+   }
+  ],
+  "navaid": {
+   "id": "BZN",
+   "e": -0.302,
+   "n": 0.341
+  },
+  "minimums": [
+   {
+    "label": "S-12",
+    "kind": "STRAIGHT",
+    "altitudeFt": 5440,
+    "heightFt": 997,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). No FAF: Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 5440,
+    "heightFt": 967,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). Circling NA to Rwys 3-21 and 11-29."
+   }
+  ],
+  "missedText": "Climb to 5500 then climbing right turn to 8000 on heading 250\u00b0 and BZN VOR/DME R-223 to BRIGR INT/15 DME and hold.",
+  "circleRunways": [
+   "12",
+   "30"
+  ],
+  "towerName": "Bozeman Tower",
+  "towerFreq": "118.2",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "15C",
+  "name": "VOR RWY 12",
+  "runway": "12",
+  "pdfs": [
+   "00059V12.PDF"
+  ],
+  "amdtDate": "01/03/2019",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

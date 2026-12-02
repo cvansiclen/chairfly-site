@@ -1,0 +1,289 @@
+{
+ "VOR RWY 33": {
+  "finalCourse": 337.0,
+  "threshold": {
+   "e": 0.212,
+   "n": -0.549,
+   "elev": 6305,
+   "tch": 62
+  },
+  "gpaDeg": 3.33,
+  "fixes": [
+   {
+    "id": "SAF07",
+    "e": 4.331,
+    "n": -10.918,
+    "alt": 7800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "SAF",
+    "e": 1.822,
+    "n": -4.383,
+    "alt": 7800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": 0.181,
+    "n": -0.517,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SAF",
+    "e": 1.822,
+    "n": -4.383,
+    "alt": 9000
+   }
+  ],
+  "missedAlt": 9000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 9000,
+    "fix": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    },
+    "navaid": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 332.0,
+    "alt": 9000,
+    "fix": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    },
+    "navaid": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    }
+   }
+  ],
+  "navaid": {
+   "id": "SAF",
+   "e": 1.822,
+   "n": -4.383
+  },
+  "transitions": [
+   {
+    "id": "LACRO",
+    "fixes": [
+     {
+      "id": "LACRO",
+      "e": 5.001,
+      "n": -12.816,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "SAF",
+      "e": 1.822,
+      "n": -4.383,
+      "alt": 7800,
+      "navaid": true,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-33",
+    "kind": "STRAIGHT",
+    "altitudeFt": 6720,
+    "heightFt": 415,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 6840,
+    "heightFt": 491,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 6920-1)."
+   }
+  ],
+  "missedText": "Climbing right turn to 9000 direct SAF VORTAC and hold, continue climb-in-hold to 9000.",
+  "circleRunways": [
+   "33",
+   "15",
+   "2",
+   "20",
+   "10",
+   "28"
+  ],
+  "towerName": "Santa Fe Tower",
+  "towerFreq": "119.5",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "9C",
+  "name": "VOR RWY 33",
+  "runway": "33",
+  "pdfs": [
+   "00548V33.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ },
+ "VOR/DME-A": {
+  "finalCourse": 163.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 6349,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "SAF15",
+    "e": -2.564,
+    "n": 9.962,
+    "alt": 8300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "MITUM",
+    "e": -1.101,
+    "n": 5.196,
+    "alt": 8300,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.272,
+    "n": 0.685,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SAF",
+    "e": 1.822,
+    "n": -4.383,
+    "alt": 9000
+   }
+  ],
+  "missedAlt": 9000,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "alt": 9000,
+    "fix": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    },
+    "navaid": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 332.0,
+    "alt": 9000,
+    "fix": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    },
+    "navaid": {
+     "id": "SAF",
+     "e": 1.822,
+     "n": -4.383
+    }
+   }
+  ],
+  "navaid": {
+   "id": "SAF",
+   "e": 1.822,
+   "n": -4.383
+  },
+  "transitions": [
+   {
+    "id": "POAKE",
+    "fixes": [
+     {
+      "id": "POAKE",
+      "e": 1.368,
+      "n": 17.643,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "SAF15",
+      "e": -2.564,
+      "n": 9.962,
+      "alt": 8300,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 6960,
+    "heightFt": 611,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. If local altimeter isn't received, use Los Alamos and add 160 ft."
+   }
+  ],
+  "missedText": "Climb to 9000 direct SAF VORTAC and hold, continue climb-in-hold to 9000.",
+  "circleRunways": [
+   "33",
+   "15",
+   "2",
+   "20",
+   "10",
+   "28"
+  ],
+  "towerName": "Santa Fe Tower",
+  "towerFreq": "119.5",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "1C",
+  "name": "VOR/DME-A",
+  "runway": null,
+  "pdfs": [
+   "00548VDA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

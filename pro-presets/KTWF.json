@@ -1,0 +1,308 @@
+{
+ "VOR RWY 26": {
+  "finalCourse": 253.0,
+  "threshold": {
+   "e": 0.738,
+   "n": 0.103,
+   "elev": 4154,
+   "tch": 55
+  },
+  "gpaDeg": 3.43,
+  "fixes": [
+   {
+    "id": "TWF10",
+    "e": 9.515,
+    "n": 2.792,
+    "alt": 6000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TWF06",
+    "e": 5.69,
+    "n": 1.622,
+    "alt": 6000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "XULXU",
+    "e": 2.812,
+    "n": 0.743,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "TWF",
+    "e": -0.048,
+    "n": -0.132,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "TWF",
+    "e": -0.048,
+    "n": -0.132,
+    "alt": 6000
+   }
+  ],
+  "missedAlt": 6000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 248.0,
+    "alt": 6000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 6000,
+    "fix": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    },
+    "navaid": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 113.0,
+    "alt": 6000,
+    "fix": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    },
+    "navaid": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    }
+   }
+  ],
+  "navaid": {
+   "id": "TWF",
+   "e": -0.048,
+   "n": -0.132
+  },
+  "minimums": [
+   {
+    "label": "S-26 XULXU",
+    "kind": "STRAIGHT",
+    "altitudeFt": 4600,
+    "heightFt": 446,
+    "visibility": "\u00bd SM",
+    "note": "With XULXU. Cat A (Cat B \u00be). Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-26",
+    "kind": "STRAIGHT",
+    "altitudeFt": 5000,
+    "heightFt": 846,
+    "visibility": "\u00bd SM",
+    "note": "Without XULXU."
+   },
+   {
+    "label": "CIRCLING XULXU",
+    "kind": "CIRCLING",
+    "altitudeFt": 4700,
+    "heightFt": 546,
+    "visibility": "1 SM",
+    "note": "With XULXU. Cat A (Cat B 4780-1). Rwy 30 NA at night."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 5000,
+    "heightFt": 846,
+    "visibility": "1\u00bc SM",
+    "note": "Without XULXU."
+   }
+  ],
+  "missedText": "Climb to 6000 on TWF VORTAC R-248 then right turn direct TWF VORTAC and hold.",
+  "circleRunways": [
+   "8",
+   "26",
+   "12",
+   "30"
+  ],
+  "towerName": "Twin Falls Tower",
+  "towerFreq": "118.2",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "16A",
+  "name": "VOR RWY 26",
+  "runway": "26",
+  "pdfs": [
+   "00885V26.PDF"
+  ],
+  "amdtDate": "04/28/2016",
+  "flyable": true
+ },
+ "VOR RWY 08": {
+  "finalCourse": 82.0,
+  "threshold": {
+   "e": -0.66,
+   "n": -0.186,
+   "elev": 4149,
+   "tch": 49
+  },
+  "gpaDeg": 3.02,
+  "fixes": [
+   {
+    "id": "TWF10",
+    "e": -9.951,
+    "n": -1.524,
+    "alt": 6000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TWF06",
+    "e": -5.99,
+    "n": -0.967,
+    "alt": 6000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "AZAJI",
+    "e": -3.305,
+    "n": -0.589,
+    "alt": 5060,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "TWF",
+    "e": -0.048,
+    "n": -0.132,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "TWF",
+    "e": -0.048,
+    "n": -0.132,
+    "alt": 6000
+   }
+  ],
+  "missedAlt": 6000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 77.0,
+    "alt": 6000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 6000,
+    "fix": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    },
+    "navaid": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 113.0,
+    "alt": 6000,
+    "fix": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    },
+    "navaid": {
+     "id": "TWF",
+     "e": -0.048,
+     "n": -0.132
+    }
+   }
+  ],
+  "navaid": {
+   "id": "TWF",
+   "e": -0.048,
+   "n": -0.132
+  },
+  "minimums": [
+   {
+    "label": "S-8 AZAJI",
+    "kind": "STRAIGHT",
+    "altitudeFt": 4640,
+    "heightFt": 491,
+    "visibility": "1 SM",
+    "note": "With AZAJI. Cat A\u2013B. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "S-8",
+    "kind": "STRAIGHT",
+    "altitudeFt": 5060,
+    "heightFt": 911,
+    "visibility": "1\u00bc SM",
+    "note": "Without AZAJI."
+   },
+   {
+    "label": "CIRCLING AZAJI",
+    "kind": "CIRCLING",
+    "altitudeFt": 4700,
+    "heightFt": 546,
+    "visibility": "1 SM",
+    "note": "With AZAJI. Cat A (Cat B 4780-1). Rwy 30 NA at night."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 5060,
+    "heightFt": 906,
+    "visibility": "1\u00bc SM",
+    "note": "Without AZAJI."
+   }
+  ],
+  "missedText": "Climb to 6000 then left turn direct TWF VORTAC and hold.",
+  "circleRunways": [
+   "8",
+   "26",
+   "12",
+   "30"
+  ],
+  "towerName": "Twin Falls Tower",
+  "towerFreq": "118.2",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "5B",
+  "name": "VOR RWY 08",
+  "runway": "08",
+  "pdfs": [
+   "00885V8.PDF"
+  ],
+  "amdtDate": "04/21/2022",
+  "flyable": true
+ }
+}

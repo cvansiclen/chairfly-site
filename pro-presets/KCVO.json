@@ -1,0 +1,116 @@
+{
+ "VOR-A": {
+  "finalCourse": 255.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 250,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "CVO10",
+    "e": 9.443,
+    "n": 2.697,
+    "alt": 2900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CVO06",
+    "e": 5.58,
+    "n": 1.662,
+    "alt": 2900,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "CVO",
+    "e": -0.216,
+    "n": 0.109,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "SHEDD",
+    "e": 8.646,
+    "n": 1.008,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "turn": "L",
+    "course": 81.0,
+    "alt": 3000,
+    "fix": {
+     "id": "SHEDD",
+     "e": 8.646,
+     "n": 1.008
+    },
+    "navaid": {
+     "id": "CVO",
+     "e": -0.216,
+     "n": 0.109
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 180.0,
+    "alt": 3000,
+    "fix": {
+     "id": "SHEDD",
+     "e": 8.646,
+     "n": 1.008
+    },
+    "navaid": {
+     "id": "EUG",
+     "e": 8.593,
+     "n": -21.052
+    }
+   }
+  ],
+  "navaid": {
+   "id": "CVO",
+   "e": -0.216,
+   "n": 0.109
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1400,
+    "heightFt": 1150,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). Circling Rwy 28 NA at night. No FAF: Pro starts you inbound after the procedure turn."
+   }
+  ],
+  "missedText": "Climbing left turn to 3000 on CVO VOR/DME R-081 to SHEDD INT/EUG 22.1 DME and hold, continue climb-in-hold to 3000.",
+  "circleRunways": [
+   "17",
+   "35",
+   "10",
+   "28"
+  ],
+  "navaidDeclinationOffset": 3.0,
+  "type": "VOR",
+  "amdt": "11A",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00782VA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

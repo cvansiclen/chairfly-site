@@ -1,0 +1,124 @@
+{
+ "VOR-B": {
+  "finalCourse": 259.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 38,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "ITO10",
+    "e": 11.883,
+    "n": 2.376,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ITO",
+    "e": 2.067,
+    "n": 0.468,
+    "alt": 700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": 1.085,
+    "n": 0.277,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "ITO",
+    "e": 2.067,
+    "n": 0.468,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 2.0,
+    "alt": 3000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 3000,
+    "fix": {
+     "id": "ITO",
+     "e": 2.067,
+     "n": 0.468
+    },
+    "navaid": {
+     "id": "ITO",
+     "e": 2.067,
+     "n": 0.468
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 259.0,
+    "alt": 3000,
+    "fix": {
+     "id": "ITO",
+     "e": 2.067,
+     "n": 0.468
+    },
+    "navaid": {
+     "id": "ITO",
+     "e": 2.067,
+     "n": 0.468
+    }
+   }
+  ],
+  "navaid": {
+   "id": "ITO",
+   "e": 2.067,
+   "n": 0.468
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 500,
+    "heightFt": 462,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 540-1). Circling NA south of Rwy 8-26. Pro starts you inbound after the procedure turn."
+   }
+  ],
+  "missedText": "Climbing right turn to 3000 on ITO VORTAC R-002 then direct ITO VORTAC and hold.",
+  "circleRunways": [
+   "8",
+   "26",
+   "3",
+   "21"
+  ],
+  "circleDirection": "north",
+  "towerName": "Hilo Tower",
+  "towerFreq": "118.1",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "0E",
+  "name": "VOR-B",
+  "runway": null,
+  "pdfs": [
+   "00756VB.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

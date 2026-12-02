@@ -1,0 +1,138 @@
+{
+ "VOR-A": {
+  "finalCourse": 175.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 208,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "OLM09",
+    "e": -0.791,
+    "n": 9.103,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HABOR",
+    "e": -0.412,
+    "n": 5.193,
+    "alt": 2700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "OLM",
+    "e": -0.007,
+    "n": 0.137,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "ZIMBU",
+    "e": 0.382,
+    "n": -4.66,
+    "alt": 4200
+   },
+   {
+    "id": "OLM",
+    "e": -0.007,
+    "n": 0.137,
+    "alt": 4200
+   }
+  ],
+  "missedAlt": 4200,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "course": 171.0,
+    "alt": 4200,
+    "fix": {
+     "id": "ZIMBU",
+     "e": 0.382,
+     "n": -4.66
+    },
+    "navaid": {
+     "id": "OLM",
+     "e": -0.007,
+     "n": 0.137
+    }
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 4200,
+    "fix": {
+     "id": "OLM",
+     "e": -0.007,
+     "n": 0.137
+    },
+    "navaid": {
+     "id": "OLM",
+     "e": -0.007,
+     "n": 0.137
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 356.0,
+    "alt": 4200,
+    "fix": {
+     "id": "OLM",
+     "e": -0.007,
+     "n": 0.137
+    },
+    "navaid": {
+     "id": "OLM",
+     "e": -0.007,
+     "n": 0.137
+    }
+   }
+  ],
+  "navaid": {
+   "id": "OLM",
+   "e": -0.007,
+   "n": 0.137
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 880,
+    "heightFt": 672,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1020-2\u00bd). DME or radar required."
+   }
+  ],
+  "missedText": "Climb to 4200 on OLM VORTAC R-171 to ZIMBU/OLM 4.8 DME and climbing right turn direct OLM VORTAC and hold, continue climb-in-hold to 4200.",
+  "circleRunways": [
+   "17",
+   "35",
+   "8",
+   "26"
+  ],
+  "towerName": "Olympia Tower",
+  "towerFreq": "124.4",
+  "navaidDeclinationOffset": 4.0,
+  "type": "VOR",
+  "amdt": "2",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00645VA.PDF"
+  ],
+  "amdtDate": "01/03/2019",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

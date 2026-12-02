@@ -1,0 +1,306 @@
+{
+ "VOR RWY 14": {
+  "finalCourse": 139.0,
+  "threshold": {
+   "e": -0.429,
+   "n": 0.379,
+   "elev": 107,
+   "tch": 55
+  },
+  "gpaDeg": 3.15,
+  "fixes": [
+   {
+    "id": "WOPSI",
+    "e": -8.632,
+    "n": 9.713,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "MISSI",
+    "e": -4.201,
+    "n": 4.382,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.503,
+    "n": 0.328,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MFE",
+    "e": -0.109,
+    "n": -0.125,
+    "alt": 2000
+   }
+  ],
+  "missedAlt": 2000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 134.0,
+    "alt": 1000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 2000,
+    "fix": {
+     "id": "MFE",
+     "e": -0.109,
+     "n": -0.125
+    },
+    "navaid": {
+     "id": "MFE",
+     "e": -0.109,
+     "n": -0.125
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 314.0,
+    "alt": 2000,
+    "fix": {
+     "id": "MFE",
+     "e": -0.109,
+     "n": -0.125
+    },
+    "navaid": {
+     "id": "MFE",
+     "e": -0.109,
+     "n": -0.125
+    }
+   }
+  ],
+  "navaid": {
+   "id": "MFE",
+   "e": -0.109,
+   "n": -0.125
+  },
+  "transitions": [
+   {
+    "id": "MEKVE",
+    "fixes": [
+     {
+      "id": "MEKVE",
+      "e": 7.132,
+      "n": 10.69,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "WOPSI",
+      "e": -8.632,
+      "n": 9.713,
+      "alt": 2000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-14",
+    "kind": "STRAIGHT",
+    "altitudeFt": 620,
+    "heightFt": 513,
+    "visibility": "\u00bd SM",
+    "note": "Cat A\u2013B. ADF or DME required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 620,
+    "heightFt": 513,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. Circling NA northeast of Rwy 14-32."
+   }
+  ],
+  "missedText": "Climb to 1000 then climbing left turn to 2000 direct MFE VOR/DME and hold.",
+  "circleRunways": [
+   "14",
+   "32",
+   "18",
+   "36"
+  ],
+  "circleDirection": "southwest",
+  "towerName": "McAllen Tower",
+  "towerFreq": "118.5",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "16",
+  "name": "VOR RWY 14",
+  "runway": "14",
+  "pdfs": [
+   "00985V14.PDF"
+  ],
+  "amdtDate": "12/10/2015",
+  "flyable": true
+ },
+ "VOR RWY 32": {
+  "finalCourse": 310.0,
+  "threshold": {
+   "e": 0.36,
+   "n": -0.458,
+   "elev": 102,
+   "tch": 52
+  },
+  "gpaDeg": 3.09,
+  "fixes": [
+   {
+    "id": "MFE12",
+    "e": 9.084,
+    "n": -7.838,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RABOD",
+    "e": 4.858,
+    "n": -4.32,
+    "alt": 2100,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "DIVAN",
+    "e": 1.65,
+    "n": -1.61,
+    "alt": 660,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.351,
+    "n": -0.511,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "MFE",
+    "e": -0.109,
+    "n": -0.125,
+    "alt": 2100
+   }
+  ],
+  "missedAlt": 2100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 305.0,
+    "alt": 900
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 2100,
+    "fix": {
+     "id": "MFE",
+     "e": -0.109,
+     "n": -0.125
+    },
+    "navaid": {
+     "id": "MFE",
+     "e": -0.109,
+     "n": -0.125
+    }
+   }
+  ],
+  "navaid": {
+   "id": "MFE",
+   "e": -0.109,
+   "n": -0.125
+  },
+  "transitions": [
+   {
+    "id": "ZARAL",
+    "fixes": [
+     {
+      "id": "ZARAL",
+      "e": 6.574,
+      "n": 9.858,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "MFE12",
+      "e": 9.084,
+      "n": -7.838,
+      "alt": 2100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-32 DIVAN",
+    "kind": "STRAIGHT",
+    "altitudeFt": 480,
+    "heightFt": 378,
+    "visibility": "1 SM",
+    "note": "With DIVAN (DME or radar)."
+   },
+   {
+    "label": "S-32",
+    "kind": "STRAIGHT",
+    "altitudeFt": 660,
+    "heightFt": 558,
+    "visibility": "1 SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 580,
+    "heightFt": 473,
+    "visibility": "1 SM",
+    "note": "With DIVAN; without it 660-1. Circling NA northeast of Rwy 14-32."
+   }
+  ],
+  "missedText": "Climb to 900 then climbing right turn to 2100 direct MFE VOR/DME.",
+  "circleRunways": [
+   "14",
+   "32",
+   "18",
+   "36"
+  ],
+  "circleDirection": "southwest",
+  "towerName": "McAllen Tower",
+  "towerFreq": "118.5",
+  "navaidDeclinationOffset": 5.0,
+  "type": "VOR",
+  "amdt": "2",
+  "name": "VOR RWY 32",
+  "runway": "32",
+  "pdfs": [
+   "00985V32.PDF"
+  ],
+  "amdtDate": "12/10/2015",
+  "flyable": true
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "VOR RWY 21R": {
+  "finalCourse": 217.0,
+  "threshold": {
+   "e": 0.17,
+   "n": 0.333,
+   "elev": 404,
+   "tch": 54
+  },
+  "gpaDeg": 2.95,
+  "fixes": [
+   {
+    "id": "DMAGY",
+    "e": 8.391,
+    "n": 11.514,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RASPY",
+    "e": 3.589,
+    "n": 5.126,
+    "alt": 2300,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "FAMES",
+    "e": 1.794,
+    "n": 2.729,
+    "alt": 1360,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.905,
+    "n": 1.529,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "CITYS",
+    "e": 13.935,
+    "n": -0.306,
+    "alt": 3200
+   }
+  ],
+  "missedAlt": 3200,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 80.0,
+    "alt": 3200
+   },
+   {
+    "pt": "CF",
+    "course": 92.0,
+    "alt": 3200,
+    "fix": {
+     "id": "CITYS",
+     "e": 13.935,
+     "n": -0.306
+    },
+    "navaid": {
+     "id": "PSC",
+     "e": 0.002,
+     "n": 0.331
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 272.0,
+    "alt": 3200,
+    "fix": {
+     "id": "CITYS",
+     "e": 13.935,
+     "n": -0.306
+    },
+    "navaid": {
+     "id": "PSC",
+     "e": 0.002,
+     "n": 0.331
+    }
+   }
+  ],
+  "navaid": {
+   "id": "PSC",
+   "e": 0.002,
+   "n": 0.331
+  },
+  "transitions": [
+   {
+    "id": "CITYS",
+    "fixes": [
+     {
+      "id": "CITYS",
+      "e": 13.935,
+      "n": -0.306,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DMAGY",
+      "e": 8.391,
+      "n": 11.514,
+      "alt": 3200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "EXODE",
+    "fixes": [
+     {
+      "id": "EXODE",
+      "e": -11.355,
+      "n": 8.496,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "DMAGY",
+      "e": 8.391,
+      "n": 11.514,
+      "alt": 3200,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-21R",
+    "kind": "STRAIGHT",
+    "altitudeFt": 940,
+    "heightFt": 536,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B. DME required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 940,
+    "heightFt": 530,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B (Cat C 1040-1\u00be)."
+   }
+  ],
+  "missedText": "Climbing left turn to 3200 on heading 080\u00b0 and PSC VOR/DME R-092 to CITYS INT/PSC 14 DME and hold.",
+  "circleRunways": [
+   "21R",
+   "3L",
+   "21L",
+   "3R",
+   "12",
+   "30"
+  ],
+  "towerName": "Tri-Cities Tower",
+  "towerFreq": "135.3",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "7A",
+  "name": "VOR RWY 21R",
+  "runway": "21R",
+  "pdfs": [
+   "00474V21R.PDF"
+  ],
+  "amdtDate": "12/05/2019",
+  "flyable": true
+ }
+}

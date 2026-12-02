@@ -1,0 +1,128 @@
+{
+ "VOR RWY 08": {
+  "finalCourse": 70.0,
+  "threshold": {
+   "e": -0.427,
+   "n": -0.004,
+   "elev": 14,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "AST10",
+    "e": -9.525,
+    "n": -3.223,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "AST06",
+    "e": -5.766,
+    "n": -1.855,
+    "alt": 2000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "AST",
+    "e": -0.128,
+    "n": 0.197,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "AST",
+    "e": -0.128,
+    "n": 0.197,
+    "alt": 4800
+   }
+  ],
+  "missedAlt": 4800,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 70.0,
+    "alt": 1300
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 4800,
+    "fix": {
+     "id": "AST",
+     "e": -0.128,
+     "n": 0.197
+    },
+    "navaid": {
+     "id": "AST",
+     "e": -0.128,
+     "n": 0.197
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 299.0,
+    "alt": 4800,
+    "fix": {
+     "id": "AST",
+     "e": -0.128,
+     "n": 0.197
+    },
+    "navaid": {
+     "id": "AST",
+     "e": -0.128,
+     "n": 0.197
+    }
+   }
+  ],
+  "navaid": {
+   "id": "AST",
+   "e": -0.128,
+   "n": 0.197
+  },
+  "minimums": [
+   {
+    "label": "S-8",
+    "kind": "STRAIGHT",
+    "altitudeFt": 720,
+    "heightFt": 706,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. No FAF: Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 720,
+    "heightFt": 706,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 800-1)."
+   }
+  ],
+  "missedText": "Climb to 1300 then climbing left turn to 4800 in AST VOR/DME holding pattern, continue climb-in-hold to 4800.",
+  "circleRunways": [
+   "8",
+   "26",
+   "14",
+   "32"
+  ],
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "12C",
+  "name": "VOR RWY 08",
+  "runway": "08",
+  "pdfs": [
+   "00024V8.PDF"
+  ],
+  "amdtDate": "06/15/2023",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "VOR-A": {
+  "finalCourse": 270.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 3877,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "HLN10",
+    "e": 11.2,
+    "n": 0.261,
+    "alt": 8700,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "HLN06",
+    "e": 7.2,
+    "n": 0.261,
+    "alt": 8700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "HLN",
+    "e": 1.2,
+    "n": 0.261,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "WOKEN",
+    "e": -6.397,
+    "n": 21.653,
+    "alt": 9000
+   }
+  ],
+  "missedAlt": 9000,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "turn": "R",
+    "course": 340.0,
+    "alt": 9000,
+    "fix": {
+     "id": "WOKEN",
+     "e": -6.397,
+     "n": 21.653
+    },
+    "navaid": {
+     "id": "HLN",
+     "e": 1.2,
+     "n": 0.261
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 26.0,
+    "alt": 9000,
+    "fix": {
+     "id": "WOKEN",
+     "e": -6.397,
+     "n": 21.653
+    },
+    "navaid": {
+     "id": "GTF",
+     "e": 12.508,
+     "n": 54.384
+    }
+   }
+  ],
+  "navaid": {
+   "id": "HLN",
+   "e": 1.2,
+   "n": 0.261
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 7200,
+    "heightFt": 3323,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). Circling NA to Rwys 10 and 28; Rwy 5, 23, 35 NA at night. No FAF: Pro starts you inbound after the procedure turn."
+   }
+  ],
+  "missedText": "Climbing right turn to 9000 on HLN VORTAC R-340 to WOKEN INT/GTF 37.7 DME and hold.",
+  "circleRunways": [
+   "9",
+   "27",
+   "5",
+   "23",
+   "17",
+   "35"
+  ],
+  "towerName": "Helena Tower",
+  "towerFreq": "118.3",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "16",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00192VA.PDF"
+  ],
+  "amdtDate": "02/23/2023",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "VOR RWY 02": {
+  "finalCourse": 21.0,
+  "threshold": {
+   "e": -0.202,
+   "n": -0.497,
+   "elev": 1175,
+   "tch": 45
+  },
+  "gpaDeg": 3.05,
+  "fixes": [
+   {
+    "id": "ALW11",
+    "e": -4.203,
+    "n": -10.678,
+    "alt": 4800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CUCAB",
+    "e": -3.126,
+    "n": -7.863,
+    "alt": 3500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "ORAHU",
+    "e": -2.06,
+    "n": -5.086,
+    "alt": 2800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ALW",
+    "e": -0.261,
+    "n": -0.409,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "ALW10",
+    "e": -3.845,
+    "n": -9.745,
+    "alt": 4900
+   },
+   {
+    "id": "ALW",
+    "e": -0.261,
+    "n": -0.409,
+    "alt": 4900
+   }
+  ],
+  "missedAlt": 4900,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "turn": "L",
+    "course": 201.0,
+    "alt": 4900,
+    "fix": {
+     "id": "ALW10",
+     "e": -3.845,
+     "n": -9.745
+    },
+    "navaid": {
+     "id": "ALW",
+     "e": -0.261,
+     "n": -0.409
+    }
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 4900,
+    "fix": {
+     "id": "ALW",
+     "e": -0.261,
+     "n": -0.409
+    },
+    "navaid": {
+     "id": "ALW",
+     "e": -0.261,
+     "n": -0.409
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 21.0,
+    "alt": 4900,
+    "fix": {
+     "id": "ALW",
+     "e": -0.261,
+     "n": -0.409
+    },
+    "navaid": {
+     "id": "ALW",
+     "e": -0.261,
+     "n": -0.409
+    }
+   }
+  ],
+  "navaid": {
+   "id": "ALW",
+   "e": -0.261,
+   "n": -0.409
+  },
+  "minimums": [
+   {
+    "label": "S-2",
+    "kind": "STRAIGHT",
+    "altitudeFt": 1580,
+    "heightFt": 405,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. DME required. Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1760,
+    "heightFt": 566,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1820-1)."
+   }
+  ],
+  "missedText": "Climbing left turn to 4900 on ALW VOR/DME R-201 within 10 DME then right turn direct ALW VOR/DME and hold, continue climb-in-hold to 4900.",
+  "circleRunways": [
+   "2",
+   "20"
+  ],
+  "towerName": "Walla Walla Tower",
+  "towerFreq": "118.5",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "0D",
+  "name": "VOR RWY 02",
+  "runway": "02",
+  "pdfs": [
+   "00440V2.PDF"
+  ],
+  "amdtDate": "09/08/2022",
+  "flyable": true
+ },
+ "VOR RWY 20": {
+  "finalCourse": 203.0,
+  "threshold": {
+   "e": 0.202,
+   "n": 0.497,
+   "elev": 1194,
+   "tch": 50
+  },
+  "gpaDeg": 3.26,
+  "fixes": [
+   {
+    "id": "HODIM",
+    "e": 5.614,
+    "n": 13.398,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TRINA",
+    "e": 2.329,
+    "n": 5.72,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "JOSBO",
+    "e": 1.297,
+    "n": 3.269,
+    "alt": 2140,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RW20",
+    "e": 0.202,
+    "n": 0.497,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "TRINA",
+    "e": 2.329,
+    "n": 5.72,
+    "alt": 5100
+   }
+  ],
+  "missedAlt": 5100,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 203.0,
+    "alt": 2300
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 5100,
+    "fix": {
+     "id": "TRINA",
+     "e": 2.329,
+     "n": 5.72
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 23.0,
+    "alt": 5100,
+    "fix": {
+     "id": "TRINA",
+     "e": 2.329,
+     "n": 5.72
+    }
+   }
+  ],
+  "navaid": {
+   "id": "ALW",
+   "e": -0.261,
+   "n": -0.409
+  },
+  "transitions": [
+   {
+    "id": "BUTOC",
+    "fixes": [
+     {
+      "id": "BUTOC",
+      "e": 1.751,
+      "n": 14.555,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "HODIM",
+      "e": 5.614,
+      "n": 13.398,
+      "alt": 3800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-20 DME",
+    "kind": "STRAIGHT",
+    "altitudeFt": 1760,
+    "heightFt": 566,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B. With JOSBO (DME required)."
+   },
+   {
+    "label": "S-20",
+    "kind": "STRAIGHT",
+    "altitudeFt": 2140,
+    "heightFt": 946,
+    "visibility": "RVR 4000"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1760,
+    "heightFt": 566,
+    "visibility": "1 SM",
+    "note": "Cat A with JOSBO (DME). Without DME: 2140-1\u00bc."
+   }
+  ],
+  "missedText": "Climb to 2300 then climbing right turn to 5100 direct TRINA LOM/ALW 6.7 DME and hold, continue climb-in-hold to 5100.",
+  "circleRunways": [
+   "2",
+   "20"
+  ],
+  "towerName": "Walla Walla Tower",
+  "towerFreq": "118.5",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "0A",
+  "name": "VOR RWY 20",
+  "runway": "20",
+  "pdfs": [
+   "00440V20.PDF"
+  ],
+  "amdtDate": "09/08/2022",
+  "flyable": true
+ }
+}

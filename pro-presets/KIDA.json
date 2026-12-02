@@ -1,0 +1,258 @@
+{
+ "VOR RWY 21": {
+  "finalCourse": 195.0,
+  "threshold": {
+   "e": 0.173,
+   "n": 0.546,
+   "elev": 4735,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "IDA10",
+    "e": 2.815,
+    "n": 10.034,
+    "alt": 6900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "IDA06",
+    "e": 1.78,
+    "n": 6.171,
+    "alt": 6900,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "IDA",
+    "e": 0.227,
+    "n": 0.375,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "IDA",
+    "e": 0.227,
+    "n": 0.375,
+    "alt": 7000
+   }
+  ],
+  "missedAlt": 7000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 192.0,
+    "alt": 7000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 7000,
+    "fix": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    },
+    "navaid": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 19.0,
+    "alt": 7000,
+    "fix": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    },
+    "navaid": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    }
+   }
+  ],
+  "navaid": {
+   "id": "IDA",
+   "e": 0.227,
+   "n": 0.375
+  },
+  "minimums": [
+   {
+    "label": "S-21",
+    "kind": "STRAIGHT",
+    "altitudeFt": 5400,
+    "heightFt": 665,
+    "visibility": "RVR 2400",
+    "note": "Cat A\u2013B. No FAF: Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 5400,
+    "heightFt": 656,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "missedText": "Climb to 7000 then right turn direct IDA VOR/DME and hold.",
+  "circleRunways": [
+   "3",
+   "21",
+   "17",
+   "35"
+  ],
+  "towerName": "Idaho Falls Tower",
+  "towerFreq": "118.5",
+  "navaidDeclinationOffset": 3.0,
+  "type": "VOR",
+  "amdt": "10B",
+  "name": "VOR RWY 21",
+  "runway": "21",
+  "pdfs": [
+   "00590V21.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ },
+ "VOR RWY 03": {
+  "finalCourse": 31.0,
+  "threshold": {
+   "e": -0.473,
+   "n": -0.785,
+   "elev": 4744,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "IDA10",
+    "e": -4.923,
+    "n": -8.197,
+    "alt": 6500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "IDA06",
+    "e": -2.863,
+    "n": -4.768,
+    "alt": 6500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "IDA",
+    "e": 0.227,
+    "n": 0.375,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "IDA",
+    "e": 0.227,
+    "n": 0.375,
+    "alt": 7000
+   }
+  ],
+  "missedAlt": 7000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 28.0,
+    "alt": 6000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 7000,
+    "fix": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    },
+    "navaid": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 19.0,
+    "alt": 7000,
+    "fix": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    },
+    "navaid": {
+     "id": "IDA",
+     "e": 0.227,
+     "n": 0.375
+    }
+   }
+  ],
+  "navaid": {
+   "id": "IDA",
+   "e": 0.227,
+   "n": 0.375
+  },
+  "minimums": [
+   {
+    "label": "S-3",
+    "kind": "STRAIGHT",
+    "altitudeFt": 5300,
+    "heightFt": 556,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. No FAF: Pro starts you inbound after the procedure turn."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 5300,
+    "heightFt": 556,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "missedText": "Climb to 6000 then climbing left turn to 7000 direct IDA VOR/DME and hold.",
+  "circleRunways": [
+   "3",
+   "21",
+   "17",
+   "35"
+  ],
+  "towerName": "Idaho Falls Tower",
+  "towerFreq": "118.5",
+  "navaidDeclinationOffset": 3.0,
+  "type": "VOR",
+  "amdt": "6D",
+  "name": "VOR RWY 03",
+  "runway": "03",
+  "pdfs": [
+   "00590V3.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "VOR-A": {
+  "finalCourse": 149.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 1335,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "OED06",
+    "e": -4.972,
+    "n": 11.345,
+    "alt": 6300,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "OED",
+    "e": -3.419,
+    "n": 5.549,
+    "alt": 4600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": -0.432,
+    "n": 0.577,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "OED",
+    "e": -3.419,
+    "n": 5.549,
+    "alt": 6400
+   }
+  ],
+  "missedAlt": 6400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 146.0,
+    "alt": 2900
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 6400,
+    "fix": {
+     "id": "OED",
+     "e": -3.419,
+     "n": 5.549
+    },
+    "navaid": {
+     "id": "OED",
+     "e": -3.419,
+     "n": 5.549
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 153.0,
+    "alt": 6400,
+    "fix": {
+     "id": "OED",
+     "e": -3.419,
+     "n": 5.549
+    },
+    "navaid": {
+     "id": "OED",
+     "e": -3.419,
+     "n": 5.549
+    }
+   }
+  ],
+  "navaid": {
+   "id": "OED",
+   "e": -3.419,
+   "n": 5.549
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2680,
+    "heightFt": 1345,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). Circling NA for Cat C/D northeast of Rwy 14-32. Pro starts you inbound after the procedure turn."
+   }
+  ],
+  "missedText": "Climb to 2900 then climbing right turn to 6400 direct OED VORTAC and hold, continue climb-in-hold to 6400.",
+  "circleRunways": [
+   "14",
+   "32"
+  ],
+  "towerName": "Medford Tower",
+  "towerFreq": "119.4",
+  "navaidDeclinationOffset": 3.0,
+  "type": "VOR",
+  "amdt": "4A",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00251VA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

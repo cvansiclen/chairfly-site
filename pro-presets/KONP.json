@@ -1,0 +1,120 @@
+{
+ "VOR-A": {
+  "finalCourse": 146.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 160,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "ONP10",
+    "e": -5.625,
+    "n": 7.97,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ONP06",
+    "e": -3.388,
+    "n": 4.654,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "ONP",
+    "e": -0.033,
+    "n": -0.32,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "ONP",
+    "e": -0.033,
+    "n": -0.32,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 146.0,
+    "alt": 2900
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 4000,
+    "fix": {
+     "id": "ONP",
+     "e": -0.033,
+     "n": -0.32
+    },
+    "navaid": {
+     "id": "ONP",
+     "e": -0.033,
+     "n": -0.32
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 349.0,
+    "alt": 4000,
+    "fix": {
+     "id": "ONP",
+     "e": -0.033,
+     "n": -0.32
+    },
+    "navaid": {
+     "id": "ONP",
+     "e": -0.033,
+     "n": -0.32
+    }
+   }
+  ],
+  "navaid": {
+   "id": "ONP",
+   "e": -0.033,
+   "n": -0.32
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1060,
+    "heightFt": 900,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A\u2013B. No FAF: Pro starts you inbound after the procedure turn."
+   }
+  ],
+  "missedText": "Climb to 2900 then climbing right turn to 4000 direct ONP VORTAC and hold, continue climb-in-hold to 4000.",
+  "circleRunways": [
+   "16",
+   "34",
+   "2",
+   "20"
+  ],
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "5A",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00735VA.PDF"
+  ],
+  "amdtDate": "03/30/2017",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

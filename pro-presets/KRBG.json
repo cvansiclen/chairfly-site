@@ -1,0 +1,136 @@
+{
+ "VOR-A": {
+  "finalCourse": 343.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 534,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "RBG10",
+    "e": 3.903,
+    "n": -12.839,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "D4.0",
+    "e": 2.148,
+    "n": -7.101,
+    "alt": 3800,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RBG",
+    "e": 0.979,
+    "n": -3.276,
+    "alt": 3800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": 0.102,
+    "n": -0.407,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "RBG",
+    "e": 0.979,
+    "n": -3.276,
+    "alt": 5000
+   }
+  ],
+  "missedAlt": 5000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 337.0,
+    "alt": 4000
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 5000,
+    "fix": {
+     "id": "RBG",
+     "e": 0.979,
+     "n": -3.276
+    },
+    "navaid": {
+     "id": "RBG",
+     "e": 0.979,
+     "n": -3.276
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 163.0,
+    "alt": 5000,
+    "fix": {
+     "id": "RBG",
+     "e": 0.979,
+     "n": -3.276
+    },
+    "navaid": {
+     "id": "RBG",
+     "e": 0.979,
+     "n": -3.276
+    }
+   }
+  ],
+  "navaid": {
+   "id": "RBG",
+   "e": 0.979,
+   "n": -3.276
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING DME",
+    "kind": "CIRCLING",
+    "altitudeFt": 1740,
+    "heightFt": 1206,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). DME minimums. Circling NA east of Rwy 16-34. Procedure NA at night."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2600,
+    "heightFt": 2066,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd). Without DME."
+   }
+  ],
+  "missedText": "Climb to 4000 on RBG VOR/DME R-337 within 15 NM; then climbing left turn to 5000 direct RBG VOR/DME and hold.",
+  "circleRunways": [
+   "16",
+   "34"
+  ],
+  "circleDirection": "west",
+  "navaidDeclinationOffset": 6.0,
+  "type": "VOR",
+  "amdt": "6B",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00888VA.PDF"
+  ],
+  "amdtDate": "03/25/2021",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

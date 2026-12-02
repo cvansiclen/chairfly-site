@@ -1,0 +1,170 @@
+{
+ "VOR RWY 31": {
+  "finalCourse": 313.0,
+  "threshold": {
+   "e": 1.353,
+   "n": -0.153,
+   "elev": 3601,
+   "tch": 40
+  },
+  "gpaDeg": 2.93,
+  "fixes": [
+   {
+    "id": "STYES",
+    "e": 8.183,
+    "n": -6.584,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CRASS",
+    "e": 4.559,
+    "n": -3.144,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 1.373,
+    "n": -0.111,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "JILPY",
+    "e": 0.977,
+    "n": -10.01,
+    "alt": 5300
+   }
+  ],
+  "missedAlt": 5300,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "turn": "L",
+    "course": 176.0,
+    "alt": 5300,
+    "fix": {
+     "id": "JILPY",
+     "e": 0.977,
+     "n": -10.01
+    },
+    "navaid": {
+     "id": "PNH",
+     "e": 0.203,
+     "n": 0.98
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 356.0,
+    "alt": 5300,
+    "fix": {
+     "id": "JILPY",
+     "e": 0.977,
+     "n": -10.01
+    },
+    "navaid": {
+     "id": "PNH",
+     "e": 0.203,
+     "n": 0.98
+    }
+   }
+  ],
+  "navaid": {
+   "id": "PNH",
+   "e": 0.203,
+   "n": 0.98
+  },
+  "transitions": [
+   {
+    "id": "FASOG",
+    "fixes": [
+     {
+      "id": "FASOG",
+      "e": 11.047,
+      "n": 2.641,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "STYES",
+      "e": 8.183,
+      "n": -6.584,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "JILPY",
+    "fixes": [
+     {
+      "id": "JILPY",
+      "e": 0.977,
+      "n": -10.01,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "STYES",
+      "e": 8.183,
+      "n": -6.584,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-31",
+    "kind": "STRAIGHT",
+    "altitudeFt": 3960,
+    "heightFt": 359,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B. DME required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 4080,
+    "heightFt": 473,
+    "visibility": "1 SM",
+    "note": "Cat A\u2013B."
+   }
+  ],
+  "missedText": "Climbing left turn to 5300 on PNH VORTAC R-176 to JILPY/11 DME and hold.",
+  "circleRunways": [
+   "4",
+   "22",
+   "13",
+   "31"
+  ],
+  "towerName": "Amarillo Tower",
+  "towerFreq": "118.3",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "0B",
+  "name": "VOR RWY 31",
+  "runway": "31",
+  "pdfs": [
+   "00019V31.PDF"
+  ],
+  "amdtDate": "10/10/2019",
+  "flyable": true
+ }
+}
