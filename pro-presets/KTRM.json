@@ -1,0 +1,120 @@
+{
+ "VOR-A": {
+  "finalCourse": 307.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": -115,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "TRM10",
+    "e": 7.94,
+    "n": -5.941,
+    "alt": 2900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "TRM05",
+    "e": 3.947,
+    "n": -2.932,
+    "alt": 2900,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "TRM",
+    "e": -0.046,
+    "n": 0.077,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "TRM",
+    "e": -0.046,
+    "n": 0.077,
+    "alt": 5400
+   }
+  ],
+  "missedAlt": 5400,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 304.0,
+    "alt": 2000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 5400,
+    "fix": {
+     "id": "TRM",
+     "e": -0.046,
+     "n": 0.077
+    },
+    "navaid": {
+     "id": "TRM",
+     "e": -0.046,
+     "n": 0.077
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 289.0,
+    "alt": 5400,
+    "fix": {
+     "id": "TRM",
+     "e": -0.046,
+     "n": 0.077
+    },
+    "navaid": {
+     "id": "TRM",
+     "e": -0.046,
+     "n": 0.077
+    }
+   }
+  ],
+  "navaid": {
+   "id": "TRM",
+   "e": -0.046,
+   "n": 0.077
+  },
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1400,
+    "heightFt": 1515,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd SM). No FAF on the plate: the procedure turn on R-127 at 2900 is the final segment's start; Pro starts you on the inbound leg."
+   }
+  ],
+  "missedText": "Climb to 2000 on TRM VORTAC R-304 then climbing right turn to 5400 direct TRM VORTAC and hold, continue climb-in-hold to 5400.",
+  "circleRunways": [
+   "17",
+   "35",
+   "12",
+   "30"
+  ],
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "1",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00529VA.PDF"
+  ],
+  "amdtDate": "07/19/2018",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

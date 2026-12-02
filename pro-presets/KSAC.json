@@ -1,0 +1,124 @@
+{
+ "VOR RWY 02": {
+  "finalCourse": 19.0,
+  "threshold": {
+   "e": -0.227,
+   "n": -0.53,
+   "elev": 21,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "COUPS",
+    "e": -4.404,
+    "n": -13.255,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "SAC",
+    "e": -1.655,
+    "n": -4.687,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": -0.223,
+    "n": -0.527,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SAC",
+    "e": -1.655,
+    "n": -4.687,
+    "alt": 1600
+   }
+  ],
+  "missedAlt": 1600,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 1600,
+    "fix": {
+     "id": "SAC",
+     "e": -1.655,
+     "n": -4.687
+    },
+    "navaid": {
+     "id": "SAC",
+     "e": -1.655,
+     "n": -4.687
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 16.0,
+    "alt": 1600,
+    "fix": {
+     "id": "SAC",
+     "e": -1.655,
+     "n": -4.687
+    },
+    "navaid": {
+     "id": "SAC",
+     "e": -1.655,
+     "n": -4.687
+    }
+   }
+  ],
+  "navaid": {
+   "id": "SAC",
+   "e": -1.655,
+   "n": -4.687
+  },
+  "minimums": [
+   {
+    "label": "S-2",
+    "kind": "STRAIGHT",
+    "altitudeFt": 520,
+    "heightFt": 499,
+    "visibility": "\u00bd SM"
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 520,
+    "heightFt": 496,
+    "visibility": "1 SM",
+    "note": "Cat A/B (Cat C 560-1\u00bd)."
+   }
+  ],
+  "missedText": "Climbing left turn to 1600 direct SAC VORTAC and hold.",
+  "circleRunways": [
+   "2",
+   "20",
+   "12",
+   "30"
+  ],
+  "towerName": "Executive Tower",
+  "towerFreq": "119.5",
+  "navaidDeclinationOffset": 3.0,
+  "type": "VOR",
+  "amdt": "10F",
+  "name": "VOR RWY 02",
+  "runway": "02",
+  "pdfs": [
+   "00358V2.PDF"
+  ],
+  "amdtDate": "04/22/2021",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

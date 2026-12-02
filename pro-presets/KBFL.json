@@ -1,0 +1,154 @@
+{
+ "VOR-A": {
+  "finalCourse": 137.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 507,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "DELNO",
+    "e": -11.516,
+    "n": 14.578,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "EHF",
+    "e": -2.616,
+    "n": 2.483,
+    "alt": 1800,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": -0.843,
+    "n": 0.581,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "EHF",
+    "e": -2.616,
+    "n": 2.483,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 137.0,
+    "alt": 1500
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 3000,
+    "fix": {
+     "id": "EHF",
+     "e": -2.616,
+     "n": 2.483
+    },
+    "navaid": {
+     "id": "EHF",
+     "e": -2.616,
+     "n": 2.483
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 144.0,
+    "alt": 3000,
+    "fix": {
+     "id": "EHF",
+     "e": -2.616,
+     "n": 2.483
+    },
+    "navaid": {
+     "id": "EHF",
+     "e": -2.616,
+     "n": 2.483
+    }
+   }
+  ],
+  "navaid": {
+   "id": "EHF",
+   "e": -2.616,
+   "n": 2.483
+  },
+  "transitions": [
+   {
+    "id": "TTE",
+    "fixes": [
+     {
+      "id": "TTE",
+      "e": -5.207,
+      "n": 28.333,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "DELNO",
+      "e": -11.516,
+      "n": 14.578,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EHF",
+      "e": -2.616,
+      "n": 2.483,
+      "alt": 1800,
+      "navaid": true,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1000,
+    "heightFt": 493,
+    "visibility": "1 SM",
+    "note": "Cat A/B (Cat C 1\u00bd SM). Circling NA northeast of Rwy 12L-30R."
+   }
+  ],
+  "missedText": "Climb to 1500 then climbing right turn to 3000 direct EHF VORTAC and hold, continue climb-in-hold to 3000.",
+  "circleRunways": [
+   "12L",
+   "30R",
+   "12R",
+   "30L"
+  ],
+  "circleDirection": "southwest",
+  "towerName": "Bakersfield Tower",
+  "towerFreq": "118.1",
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "0B",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00036VA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

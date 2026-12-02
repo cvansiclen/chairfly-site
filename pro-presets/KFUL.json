@@ -1,0 +1,165 @@
+{
+ "VOR-A": {
+  "finalCourse": 21.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 96,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "SLI",
+    "e": -2.336,
+    "n": -6.068,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "BWALT",
+    "e": -1.01,
+    "n": -2.614,
+    "alt": 1500,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "JUDLO",
+    "e": -0.078,
+    "n": -0.186,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "SLI",
+    "e": -2.336,
+    "n": -6.068,
+    "alt": 2600
+   }
+  ],
+  "missedAlt": 2600,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 145.0,
+    "alt": 2600
+   },
+   {
+    "pt": "CF",
+    "course": 238.0,
+    "alt": 2600,
+    "fix": {
+     "id": "SLI",
+     "e": -2.336,
+     "n": -6.068
+    },
+    "navaid": {
+     "id": "SLI",
+     "e": -2.336,
+     "n": -6.068
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 238.0,
+    "alt": 2600,
+    "fix": {
+     "id": "SLI",
+     "e": -2.336,
+     "n": -6.068
+    },
+    "navaid": {
+     "id": "SLI",
+     "e": -2.336,
+     "n": -6.068
+    }
+   }
+  ],
+  "navaid": {
+   "id": "SLI",
+   "e": -2.336,
+   "n": -6.068
+  },
+  "transitions": [
+   {
+    "id": "ALBAS",
+    "fixes": [
+     {
+      "id": "ALBAS",
+      "e": -0.791,
+      "n": -17.06,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "SLI",
+      "e": -2.336,
+      "n": -6.068,
+      "alt": 2600,
+      "navaid": true,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "WILMA",
+    "fixes": [
+     {
+      "id": "WILMA",
+      "e": -12.132,
+      "n": -9.251,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "SLI",
+      "e": -2.336,
+      "n": -6.068,
+      "alt": 2600,
+      "navaid": true,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1500,
+    "heightFt": 1404,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd SM). With BWALT: 760-1."
+   }
+  ],
+  "missedText": "Climbing right turn to 2600 via heading 145\u00b0 and SLI R-058 to SLI VORTAC and hold.",
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "towerName": "Fullerton Tower",
+  "towerFreq": "119.1",
+  "navaidDeclinationOffset": 1.0,
+  "type": "VOR",
+  "amdt": "7C",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "05136VA.PDF"
+  ],
+  "amdtDate": "07/15/2021",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

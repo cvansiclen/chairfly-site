@@ -1,0 +1,139 @@
+{
+ "VOR-A": {
+  "finalCourse": 270.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 819,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "DANNL",
+    "e": 12.857,
+    "n": 0.129,
+    "alt": 5000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "BOBBE",
+    "e": 6.872,
+    "n": 0.136,
+    "alt": 3600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.472,
+    "n": 0.136,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "PDZ",
+    "e": -3.612,
+    "n": -2.975,
+    "alt": 4500
+   }
+  ],
+  "missedAlt": 4500,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 4500,
+    "fix": {
+     "id": "PDZ",
+     "e": -3.612,
+     "n": -2.975
+    },
+    "navaid": {
+     "id": "PDZ",
+     "e": -3.612,
+     "n": -2.975
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 269.0,
+    "alt": 4500,
+    "fix": {
+     "id": "PDZ",
+     "e": -3.612,
+     "n": -2.975
+    },
+    "navaid": {
+     "id": "PDZ",
+     "e": -3.612,
+     "n": -2.975
+    }
+   }
+  ],
+  "navaid": {
+   "id": "RAL",
+   "e": -0.276,
+   "n": 0.135
+  },
+  "transitions": [
+   {
+    "id": "HDF",
+    "fixes": [
+     {
+      "id": "HDF",
+      "e": 15.094,
+      "n": -7.093,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "DANNL",
+      "e": 12.857,
+      "n": 0.129,
+      "alt": 5000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2300,
+    "heightFt": 1481,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd SM). If Riverside altimeter isn't received, use Chino and add 60 ft."
+   }
+  ],
+  "missedText": "Climbing left turn to 4500 direct PDZ VORTAC and hold, continue climb-in-hold to 4500.",
+  "circleRunways": [
+   "9",
+   "27",
+   "16",
+   "34"
+  ],
+  "towerName": "Riverside Tower",
+  "towerFreq": "121.0",
+  "type": "VOR",
+  "amdt": "0B",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "00769VA.PDF"
+  ],
+  "amdtDate": "12/03/2020",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "VOR/DME-A": {
+  "finalCourse": 4.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 2181,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "KACCY",
+    "e": -1.465,
+    "n": -16.585,
+    "alt": 7100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CINDA",
+    "e": -1.196,
+    "n": -12.59,
+    "alt": 6100,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "NICZU",
+    "e": -0.993,
+    "n": -9.594,
+    "alt": 5400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "D5.5",
+    "e": -0.726,
+    "n": -5.593,
+    "alt": 4280,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.37,
+    "n": -0.505,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "BLD",
+    "e": 14.718,
+    "n": -2.307,
+    "alt": 6000
+   }
+  ],
+  "missedAlt": 6000,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 360.0,
+    "alt": 5000
+   },
+   {
+    "pt": "DF",
+    "turn": "R",
+    "alt": 6000,
+    "fix": {
+     "id": "BLD",
+     "e": 14.718,
+     "n": -2.307
+    },
+    "navaid": {
+     "id": "BLD",
+     "e": 14.718,
+     "n": -2.307
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 330.0,
+    "alt": 6000,
+    "fix": {
+     "id": "BLD",
+     "e": 14.718,
+     "n": -2.307
+    },
+    "navaid": {
+     "id": "BLD",
+     "e": 14.718,
+     "n": -2.307
+    }
+   }
+  ],
+  "navaid": {
+   "id": "LAS",
+   "e": -0.342,
+   "n": -0.106
+  },
+  "transitions": [
+   {
+    "id": "BLD",
+    "fixes": [
+     {
+      "id": "BLD",
+      "e": 14.718,
+      "n": -2.307,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "KACCY",
+      "e": -1.465,
+      "n": -16.585,
+      "alt": 7100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 3080,
+    "heightFt": 899,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A/B (Cat C 3280-3)."
+   }
+  ],
+  "missedText": "Climb to 5000 then climbing right turn to 6000 direct BLD VORTAC and hold.",
+  "circleRunways": [
+   "1L",
+   "19R",
+   "1R",
+   "19L",
+   "8L",
+   "26R",
+   "8R",
+   "26L"
+  ],
+  "towerName": "Las Vegas Tower",
+  "towerFreq": "119.9",
+  "navaidDeclinationOffset": 4.0,
+  "type": "VOR",
+  "amdt": "0E",
+  "name": "VOR/DME-A",
+  "runway": null,
+  "pdfs": [
+   "00662VDA.PDF"
+  ],
+  "amdtDate": "04/23/2020",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

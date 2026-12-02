@@ -1,0 +1,129 @@
+{
+ "VOR/DME RWY 01": {
+  "finalCourse": 13.0,
+  "threshold": {
+   "e": -0.029,
+   "n": -0.278,
+   "elev": 1690,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "D8.0",
+    "e": -2.694,
+    "n": -12.358,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "D15.0",
+    "e": -1.12,
+    "n": -5.537,
+    "alt": 3000,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.095,
+    "n": -0.276,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "LIN",
+    "e": -4.494,
+    "n": -20.153,
+    "alt": 3000
+   }
+  ],
+  "missedAlt": 3000,
+  "missedLegs": [
+   {
+    "pt": "CF",
+    "turn": "L",
+    "course": 192.0,
+    "alt": 3000,
+    "fix": {
+     "id": "LIN",
+     "e": -4.494,
+     "n": -20.153
+    },
+    "navaid": {
+     "id": "LIN",
+     "e": -4.494,
+     "n": -20.153
+    }
+   }
+  ],
+  "navaid": {
+   "id": "LIN",
+   "e": -4.494,
+   "n": -20.153
+  },
+  "transitions": [
+   {
+    "id": "LIN",
+    "fixes": [
+     {
+      "id": "LIN",
+      "e": -4.494,
+      "n": -20.153,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "D8.0",
+      "e": -2.694,
+      "n": -12.358,
+      "alt": 3000,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-1",
+    "kind": "STRAIGHT",
+    "altitudeFt": 2080,
+    "heightFt": 390,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1\u00bc). With Sacramento Exec altimeter: 2380-1."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2200,
+    "heightFt": 506,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1\u00bc). Circling Rwy 19 NA at night. With Sacramento Exec altimeter: 2520-1."
+   }
+  ],
+  "missedText": "Climbing left turn to 3000 via LIN R-012 to LIN VOR/DME.",
+  "circleRunways": [
+   "1",
+   "19"
+  ],
+  "navaidDeclinationOffset": 1.0,
+  "type": "VOR",
+  "amdt": "1D",
+  "name": "VOR/DME RWY 01",
+  "runway": "01",
+  "pdfs": [
+   "09086VD1.PDF"
+  ],
+  "amdtDate": "07/15/2021",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

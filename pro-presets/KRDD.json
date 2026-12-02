@@ -1,0 +1,145 @@
+{
+ "VOR RWY 35": {
+  "finalCourse": 359.0,
+  "threshold": {
+   "e": 0.048,
+   "n": -0.475,
+   "elev": 499,
+   "tch": 55
+  },
+  "gpaDeg": 3.08,
+  "fixes": [
+   {
+    "id": "RDD10",
+    "e": 0.314,
+    "n": -10.237,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "RDD06",
+    "e": 0.244,
+    "n": -6.238,
+    "alt": 2600,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MACHL",
+    "e": 0.207,
+    "n": -3.943,
+    "alt": 1680,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "RDD",
+    "e": 0.139,
+    "n": -0.239,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "ITMOR",
+    "e": 9.0,
+    "n": 7.74,
+    "alt": 5300
+   }
+  ],
+  "missedAlt": 5300,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 355.0,
+    "alt": 2100
+   },
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 90.0,
+    "alt": 5300
+   },
+   {
+    "pt": "CF",
+    "course": 44.0,
+    "alt": 5300,
+    "fix": {
+     "id": "ITMOR",
+     "e": 9.0,
+     "n": 7.74
+    },
+    "navaid": {
+     "id": "RDD",
+     "e": 0.139,
+     "n": -0.239
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 357.0,
+    "alt": 5300,
+    "fix": {
+     "id": "ITMOR",
+     "e": 9.0,
+     "n": 7.74
+    },
+    "navaid": {
+     "id": "RBL",
+     "e": 8.477,
+     "n": -23.244
+    }
+   }
+  ],
+  "navaid": {
+   "id": "RDD",
+   "e": 0.139,
+   "n": -0.239
+  },
+  "minimums": [
+   {
+    "label": "S-35",
+    "kind": "STRAIGHT",
+    "altitudeFt": 1680,
+    "heightFt": 1181,
+    "visibility": "\u00be SM",
+    "note": "Cat A (Cat B 1 SM). With MACHL: 1260-\u00be."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1680,
+    "heightFt": 1175,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A (Cat B 1\u00bd SM). With MACHL: 1260-1. Circling Rwy 13 NA at night."
+   }
+  ],
+  "missedText": "Climb to 2100 then climbing right turn to 5300 on heading 090\u00b0 and on RDD VOR/DME R-044 to ITMOR INT/RBL 31 DME and hold, continue climb-in-hold to 5300.",
+  "circleRunways": [
+   "35",
+   "17",
+   "13",
+   "31"
+  ],
+  "towerName": "Redding Tower",
+  "towerFreq": "119.8",
+  "navaidDeclinationOffset": 4.0,
+  "type": "VOR",
+  "amdt": "12",
+  "name": "VOR RWY 35",
+  "runway": "35",
+  "pdfs": [
+   "00688V35.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

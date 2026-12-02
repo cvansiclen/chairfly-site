@@ -1,0 +1,160 @@
+{
+ "VOR RWY 05": {
+  "finalCourse": 71.0,
+  "threshold": {
+   "e": -0.411,
+   "n": -0.233,
+   "elev": 1564,
+   "tch": 40
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "WEMRU",
+    "e": -14.622,
+    "n": -5.075,
+    "alt": 3800,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "WARDI",
+    "e": -9.925,
+    "n": -3.47,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "AZEKE",
+    "e": -5.186,
+    "n": -1.856,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": -0.437,
+    "n": -0.18,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "AZEKE",
+    "e": -5.186,
+    "n": -1.856,
+    "alt": 3500
+   }
+  ],
+  "missedAlt": 3500,
+  "missedLegs": [
+   {
+    "pt": "CA",
+    "course": 71.0,
+    "alt": 2300
+   },
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 3500,
+    "fix": {
+     "id": "AZEKE",
+     "e": -5.186,
+     "n": -1.856
+    },
+    "navaid": {
+     "id": "TFD",
+     "e": -23.129,
+     "n": -7.994
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 71.0,
+    "alt": 3500,
+    "fix": {
+     "id": "AZEKE",
+     "e": -5.186,
+     "n": -1.856
+    },
+    "navaid": {
+     "id": "TFD",
+     "e": -23.129,
+     "n": -7.994
+    }
+   }
+  ],
+  "navaid": {
+   "id": "TFD",
+   "e": -23.129,
+   "n": -7.994
+  },
+  "transitions": [
+   {
+    "id": "TFD",
+    "fixes": [
+     {
+      "id": "TFD",
+      "e": -23.129,
+      "n": -7.994,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "WEMRU",
+      "e": -14.622,
+      "n": -5.075,
+      "alt": 3800,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-5",
+    "kind": "STRAIGHT",
+    "altitudeFt": 2200,
+    "heightFt": 636,
+    "visibility": "1 SM",
+    "note": "Cat A/B. DME required."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2200,
+    "heightFt": 624,
+    "visibility": "1 SM",
+    "note": "Cat A/B. Circling Rwy 17-35 NA at night."
+   }
+  ],
+  "missedText": "Climb to 2300 then climbing left turn to 3500 on TFD VORTAC R-071 to AZEKE/19 DME and hold.",
+  "circleRunways": [
+   "5",
+   "23",
+   "17",
+   "35"
+  ],
+  "navaidDeclinationOffset": 0.0,
+  "type": "VOR",
+  "amdt": "1A",
+  "name": "VOR RWY 05",
+  "runway": "05",
+  "pdfs": [
+   "09213V5.PDF"
+  ],
+  "amdtDate": "01/27/2022",
+  "flyable": true
+ }
+}

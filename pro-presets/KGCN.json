@@ -1,0 +1,108 @@
+{
+ "VOR RWY 03": {
+  "finalCourse": 20.0,
+  "threshold": {
+   "e": -0.364,
+   "n": -0.644,
+   "elev": 6556,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "GCN10",
+    "e": -3.467,
+    "n": -8.918,
+    "alt": 8500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "GCN06",
+    "e": -2.099,
+    "n": -5.159,
+    "alt": 8500,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "GCN",
+    "e": -0.047,
+    "n": 0.479,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "GCN",
+    "e": -0.047,
+    "n": 0.479,
+    "alt": 9100
+   }
+  ],
+  "missedAlt": 9100,
+  "missedLegs": [
+   {
+    "pt": "HM",
+    "turn": "L",
+    "course": 16.0,
+    "alt": 9100,
+    "fix": {
+     "id": "GCN",
+     "e": -0.047,
+     "n": 0.479
+    },
+    "navaid": {
+     "id": "GCN",
+     "e": -0.047,
+     "n": 0.479
+    }
+   }
+  ],
+  "navaid": {
+   "id": "GCN",
+   "e": -0.047,
+   "n": 0.479
+  },
+  "minimums": [
+   {
+    "label": "S-3",
+    "kind": "STRAIGHT",
+    "altitudeFt": 7180,
+    "heightFt": 624,
+    "visibility": "1 SM",
+    "note": "No FAF: the procedure turn on R-196 at 8500 starts the final; Pro starts you on the inbound leg."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 7180,
+    "heightFt": 571,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 7200-1)."
+   }
+  ],
+  "missedText": "Climb to 9100 in GCN VOR/DME holding pattern.",
+  "circleRunways": [
+   "3",
+   "21"
+  ],
+  "towerName": "Canyon Tower",
+  "towerFreq": "119.0",
+  "navaidDeclinationOffset": 4.0,
+  "type": "VOR",
+  "amdt": "6",
+  "name": "VOR RWY 03",
+  "runway": "03",
+  "pdfs": [
+   "05381V3.PDF"
+  ],
+  "amdtDate": "04/27/2017",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

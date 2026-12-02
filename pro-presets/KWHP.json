@@ -1,0 +1,267 @@
+{
+ "VOR-A": {
+  "finalCourse": 47.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 1003,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "CANOG",
+    "e": -8.172,
+    "n": -4.259,
+    "alt": 3900,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "VNY",
+    "e": -3.244,
+    "n": -3.027,
+    "alt": 3200,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": -0.319,
+    "n": -0.299,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "VNY",
+    "e": -3.244,
+    "n": -3.027,
+    "alt": 3900
+   },
+   {
+    "id": "CANOG",
+    "e": -8.172,
+    "n": -4.259,
+    "alt": 3900
+   }
+  ],
+  "missedAlt": 3900,
+  "missedLegs": [
+   {
+    "pt": "DF",
+    "turn": "L",
+    "alt": 3900,
+    "fix": {
+     "id": "VNY",
+     "e": -3.244,
+     "n": -3.027
+    },
+    "navaid": {
+     "id": "VNY",
+     "e": -3.244,
+     "n": -3.027
+    }
+   },
+   {
+    "pt": "CF",
+    "course": 255.0,
+    "alt": 3900,
+    "fix": {
+     "id": "CANOG",
+     "e": -8.172,
+     "n": -4.259
+    },
+    "navaid": {
+     "id": "VNY",
+     "e": -3.244,
+     "n": -3.027
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 75.0,
+    "alt": 3900,
+    "fix": {
+     "id": "CANOG",
+     "e": -8.172,
+     "n": -4.259
+    },
+    "navaid": {
+     "id": "VNY",
+     "e": -3.244,
+     "n": -3.027
+    }
+   }
+  ],
+  "navaid": {
+   "id": "VNY",
+   "e": -3.244,
+   "n": -3.027
+  },
+  "transitions": [
+   {
+    "id": "GINNA",
+    "fixes": [
+     {
+      "id": "GINNA",
+      "e": -19.616,
+      "n": -7.139,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "SUANA",
+      "e": -14.263,
+      "n": -5.788,
+      "alt": 4400,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "CANOG",
+      "e": -8.172,
+      "n": -4.259,
+      "alt": 3900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "FIM",
+    "fixes": [
+     {
+      "id": "FIM",
+      "e": -23.925,
+      "n": 0.056,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SUANA",
+      "e": -14.263,
+      "n": -5.788,
+      "alt": 4400,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "CANOG",
+      "e": -8.172,
+      "n": -4.259,
+      "alt": 3900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "VTU",
+    "fixes": [
+     {
+      "id": "VTU",
+      "e": -28.512,
+      "n": -16.029,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "SUANA",
+      "e": -14.263,
+      "n": -5.788,
+      "alt": 4600,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "CANOG",
+      "e": -8.172,
+      "n": -4.259,
+      "alt": 3900,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "SMO",
+    "fixes": [
+     {
+      "id": "SMO",
+      "e": 1.533,
+      "n": -15.02,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CANOG",
+      "e": -8.172,
+      "n": -4.259,
+      "alt": 4400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "LAX",
+    "fixes": [
+     {
+      "id": "LAX",
+      "e": 3.84,
+      "n": -19.212,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "CANOG",
+      "e": -8.172,
+      "n": -4.259,
+      "alt": 4400,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1760,
+    "heightFt": 757,
+    "visibility": "1 SM",
+    "note": "Cat A (Cat B 1860-1\u00bc). Procedure NA at night. If local altimeter isn't received, use Burbank."
+   }
+  ],
+  "missedText": "Climbing left turn to 3900 direct VNY VOR/DME then on VNY VOR/DME R-255 to CANOG INT/5.1 DME and hold.",
+  "circleRunways": [
+   "12",
+   "30"
+  ],
+  "towerName": "Whiteman Tower",
+  "towerFreq": "135.0",
+  "navaidDeclinationOffset": 1.0,
+  "type": "VOR",
+  "amdt": "2C",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "09132VA.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "VOR-A": {
+  "finalCourse": 54.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 1444,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "POM",
+    "e": -4.323,
+    "n": -3.132,
+    "alt": 3700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": true
+   },
+   {
+    "id": "MAP",
+    "e": -0.197,
+    "n": -0.134,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "PDZ",
+    "e": 10.392,
+    "n": -9.36,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "R",
+    "course": 105.0,
+    "alt": 4000
+   },
+   {
+    "pt": "CF",
+    "course": 135.0,
+    "alt": 4000,
+    "fix": {
+     "id": "PDZ",
+     "e": 10.392,
+     "n": -9.36
+    },
+    "navaid": {
+     "id": "PDZ",
+     "e": 10.392,
+     "n": -9.36
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 258.0,
+    "alt": 4000,
+    "fix": {
+     "id": "PDZ",
+     "e": 10.392,
+     "n": -9.36
+    },
+    "navaid": {
+     "id": "PDZ",
+     "e": 10.392,
+     "n": -9.36
+    }
+   }
+  ],
+  "navaid": {
+   "id": "POM",
+   "e": -4.323,
+   "n": -3.132
+  },
+  "transitions": [
+   {
+    "id": "HOPUN",
+    "fixes": [
+     {
+      "id": "HOPUN",
+      "e": -10.334,
+      "n": -4.748,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "POM",
+      "e": -4.323,
+      "n": -3.132,
+      "alt": 3700,
+      "navaid": true,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 2240,
+    "heightFt": 796,
+    "visibility": "1 SM",
+    "note": "Cat A/B (Cat C 2\u00bc SM). Circling NA northwest of Rwy 6-24. Procedure NA at night."
+   }
+  ],
+  "missedText": "Climbing right turn to 4000 via heading 105\u00b0 and PDZ R-315 to PDZ VORTAC and hold.",
+  "circleRunways": [
+   "6",
+   "24"
+  ],
+  "circleDirection": "southeast",
+  "navaidDeclinationOffset": 1.0,
+  "type": "VOR",
+  "amdt": "0C",
+  "name": "VOR-A",
+  "runway": null,
+  "pdfs": [
+   "05203VA.PDF"
+  ],
+  "amdtDate": "03/26/2020",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}

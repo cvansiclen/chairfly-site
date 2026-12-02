@@ -1,0 +1,173 @@
+{
+ "VOR RWY 25": {
+  "finalCourse": 282.2,
+  "threshold": {
+   "e": 0.307,
+   "n": 0.183,
+   "elev": 14,
+   "tch": 50
+  },
+  "gpaDeg": 3.0,
+  "fixes": [
+   {
+    "id": "GVO24",
+    "e": 10.257,
+    "n": -1.92,
+    "alt": 4500,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "ZACKS",
+    "e": 5.326,
+    "n": -0.898,
+    "alt": 1700,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "WURGU",
+    "e": 3.427,
+    "n": -0.488,
+    "alt": 1080,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "MAP",
+    "e": 0.378,
+    "n": 0.18,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": false
+   }
+  ],
+  "missed": [
+   {
+    "id": "GOLET",
+    "e": 1.004,
+    "n": -8.706,
+    "alt": 4000
+   }
+  ],
+  "missedAlt": 4000,
+  "missedLegs": [
+   {
+    "pt": "VI",
+    "turn": "L",
+    "course": 205.0,
+    "alt": 4000
+   },
+   {
+    "pt": "CF",
+    "course": 127.0,
+    "alt": 4000,
+    "fix": {
+     "id": "GOLET",
+     "e": 1.004,
+     "n": -8.706
+    },
+    "navaid": {
+     "id": "GVO",
+     "e": -13.512,
+     "n": 3.132
+    }
+   },
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 307.0,
+    "alt": 4000,
+    "fix": {
+     "id": "GOLET",
+     "e": 1.004,
+     "n": -8.706
+    },
+    "navaid": {
+     "id": "GVO",
+     "e": -13.512,
+     "n": 3.132
+    }
+   }
+  ],
+  "navaid": {
+   "id": "GVO",
+   "e": -13.512,
+   "n": 3.132
+  },
+  "transitions": [
+   {
+    "id": "RZS",
+    "fixes": [
+     {
+      "id": "RZS",
+      "e": 2.176,
+      "n": 5.696,
+      "alt": null,
+      "navaid": true,
+      "role": ""
+     },
+     {
+      "id": "ZACKS",
+      "e": 5.326,
+      "n": -0.898,
+      "alt": 6500,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "GVO24",
+      "e": 10.257,
+      "n": -1.92,
+      "alt": 4500,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "S-25",
+    "kind": "STRAIGHT",
+    "altitudeFt": 920,
+    "heightFt": 906,
+    "visibility": "1\u00bc SM",
+    "note": "With WURGU."
+   },
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 920,
+    "heightFt": 906,
+    "visibility": "1\u00bc SM",
+    "note": "Cat A/B (Cat C 2\u00be, D 3). Circling Rwy 15L/R and 33L/R NA at night; NA for Cat C/D north of Rwy 7-25."
+   }
+  ],
+  "missedText": "Climbing left turn to 4000 on heading 205\u00b0 and GVO VORTAC R-127 to GOLET INT/18.7 DME and hold, continue climb-in-hold to 4000.",
+  "circleRunways": [
+   "25",
+   "7",
+   "15L",
+   "15R",
+   "33L",
+   "33R"
+  ],
+  "towerName": "Santa Barbara Tower",
+  "towerFreq": "119.7",
+  "navaidDeclinationOffset": 2.0,
+  "type": "VOR",
+  "amdt": "8",
+  "name": "VOR RWY 25",
+  "runway": "25",
+  "pdfs": [
+   "00378V25.PDF"
+  ],
+  "amdtDate": "",
+  "flyable": true
+ }
+}

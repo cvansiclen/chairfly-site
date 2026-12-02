@@ -1,0 +1,174 @@
+{
+ "VOR-B": {
+  "finalCourse": 314.0,
+  "threshold": {
+   "e": 0,
+   "n": 0,
+   "elev": 839,
+   "tch": 50
+  },
+  "fixes": [
+   {
+    "id": "EXUPY",
+    "e": 9.033,
+    "n": -8.67,
+    "alt": 5100,
+    "altDesc": "+",
+    "role": "IF",
+    "navaid": false
+   },
+   {
+    "id": "CEBON",
+    "e": 4.342,
+    "n": -4.173,
+    "alt": 3100,
+    "altDesc": "+",
+    "role": "",
+    "navaid": false
+   },
+   {
+    "id": "ILSIC",
+    "e": 2.174,
+    "n": -2.098,
+    "alt": 2400,
+    "altDesc": "+",
+    "role": "FAF",
+    "navaid": false
+   },
+   {
+    "id": "PRB",
+    "e": 0.005,
+    "n": -0.025,
+    "alt": null,
+    "altDesc": "+",
+    "role": "MAP",
+    "navaid": true
+   }
+  ],
+  "missed": [
+   {
+    "id": "PRB",
+    "e": 0.005,
+    "n": -0.025,
+    "alt": 5000
+   }
+  ],
+  "missedAlt": 5000,
+  "missedLegs": [
+   {
+    "pt": "HM",
+    "turn": "R",
+    "course": 313.0,
+    "alt": 5000,
+    "fix": {
+     "id": "PRB",
+     "e": 0.005,
+     "n": -0.025
+    },
+    "navaid": {
+     "id": "PRB",
+     "e": 0.005,
+     "n": -0.025
+    }
+   }
+  ],
+  "navaid": {
+   "id": "PRB",
+   "e": 0.005,
+   "n": -0.025
+  },
+  "transitions": [
+   {
+    "id": "JEBNO",
+    "fixes": [
+     {
+      "id": "JEBNO",
+      "e": 12.179,
+      "n": 2.639,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EXUPY",
+      "e": 9.033,
+      "n": -8.67,
+      "alt": 5100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "JEDGI",
+    "fixes": [
+     {
+      "id": "JEDGI",
+      "e": 0.135,
+      "n": -12.539,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EXUPY",
+      "e": 9.033,
+      "n": -8.67,
+      "alt": 5100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   },
+   {
+    "id": "KIKII",
+    "fixes": [
+     {
+      "id": "KIKII",
+      "e": 11.557,
+      "n": -11.093,
+      "alt": null,
+      "navaid": false,
+      "role": ""
+     },
+     {
+      "id": "EXUPY",
+      "e": 9.033,
+      "n": -8.67,
+      "alt": 5100,
+      "navaid": false,
+      "role": ""
+     }
+    ]
+   }
+  ],
+  "minimums": [
+   {
+    "label": "CIRCLING",
+    "kind": "CIRCLING",
+    "altitudeFt": 1560,
+    "heightFt": 721,
+    "visibility": "1 SM",
+    "note": "Cat A/B (Cat C 1560-2). DME required."
+   }
+  ],
+  "missedText": "Climbing right turn to 5000 in PRB VORTAC holding pattern.",
+  "circleRunways": [
+   "13",
+   "31",
+   "1",
+   "19"
+  ],
+  "navaidDeclinationOffset": 1.0,
+  "type": "VOR",
+  "amdt": "3B",
+  "name": "VOR-B",
+  "runway": null,
+  "pdfs": [
+   "00858VB.PDF"
+  ],
+  "amdtDate": "09/03/2026",
+  "flyable": true,
+  "gpaDeg": null
+ }
+}
