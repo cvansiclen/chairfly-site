@@ -1,0 +1,38 @@
+name: ChairFly military work bundle
+
+# 12/2/26: the FAA's coded data has no approaches at all for most military fields (NAS, MCAS, AFB, AAF...),
+# so ChairFly Pro hides every approach there. This job gathers the raw material to hand-build them:
+# each one's plate PDF plus the runways, VORs, NDBs and named fixes around its airport, pushed to a
+# separate branch called "milwork" (the live site and /pro/ are not touched).
+# Run it from the Actions tab ("Run workflow"). Takes about 10-20 minutes.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the military work bundle
+        run: |
+          python3 tools/build_pro_data.py --out /tmp/prodata --force --mil-work /tmp/vorwork
+          ls /tmp/vorwork/plates | wc -l
+
+      - name: Push it to the milwork branch
+        run: |
+          cd /tmp/vorwork
+          git init -q -b milwork
+          git config user.name "chairfly-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Military work bundle: $(python3 -c "import json;d=json.load(open('index.json'));print(d['cycle'], d['count'], 'approaches')")"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" milwork
