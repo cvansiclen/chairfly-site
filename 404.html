@@ -17,7 +17,9 @@
     var ua = navigator.userAgent;
     var isIPad = /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
     if (path.indexOf("/pro/") === 0) {
-      location.replace(isIPad ? APP_STORE : "/pro");
+      var parts = path.split("/").filter(Boolean); // ["pro", "<airport>", "<approach>"]
+      var challenge = parts.length >= 3 ? "/pro/?challenge=" + encodeURIComponent(parts[1] + "/" + parts[2]) + "#compete" : "/pro";
+      location.replace(isIPad ? APP_STORE : challenge);
     } else {
       location.replace("/");
     }
