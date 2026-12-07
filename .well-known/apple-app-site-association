@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "56ANU62D48.dev.cvansiclen.cross-check"
+        ],
+        "components": [
+          {
+            "/": "/pro/apt/*",
+            "exclude": true,
+            "comment": "Pro data files"
+          },
+          {
+            "/": "/pro/*/*",
+            "comment": "Shared ChairFly Pro scores open that approach"
+          }
+        ]
+      }
+    ]
+  }
+}
