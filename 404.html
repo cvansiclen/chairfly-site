@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChairFly</title>
+<meta name="robots" content="noindex">
+<script>
+  // Shared ChairFly Pro scores link to chairflytrainer.com/pro/<airport>/<approach>.
+  // Those pages don't exist on their own, so Netlify serves this file and we route:
+  //   iPad  -> ChairFly on the App Store
+  //   phone / anything else -> chairflytrainer.com/pro
+  // Once universal links ship, an iPad with ChairFly installed opens the approach before this ever loads.
+  (function () {
+    var APP_STORE = "https://apps.apple.com/app/chairfly/id6805243067";
+    var path = location.pathname.toLowerCase();
+    var ua = navigator.userAgent;
+    var isIPad = /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if (path.indexOf("/pro/") === 0) {
+      location.replace(isIPad ? APP_STORE : "/pro");
+    } else {
+      location.replace("/");
+    }
+  })();
+</script>
+<style>
+  body { background:#000; color:#fff; font-family:-apple-system,system-ui,sans-serif;
+         display:flex; align-items:center; justify-content:center; height:100vh; margin:0; }
+  a { color:#f5d90a; }
+</style>
+</head>
+<body>
+  <p>Taking you to <a href="/pro">ChairFly Pro</a>…</p>
+</body>
+</html>
