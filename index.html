@@ -1475,7 +1475,21 @@
     next.addEventListener('click', function () { go(idx() + 1); });
     var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(paint, 60); }, { passive: true });
     window.addEventListener('resize', paint); paint();
+    // 12/9/26: autoscroll so people see there's more than one screen. Loops, pauses while it's
+    // off screen, and stops for good once someone swipes, taps an arrow, or hovers on it.
+    if (n < 2 || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var auto = null, stopped = false, visible = false, programmatic = 0;
+    function tick() { programmatic = Date.now(); go(idx() >= n - 1 ? 0 : idx() + 1); }
+    function start() { if (!stopped && visible && !auto) auto = setInterval(tick, 3500); }
+    function pause() { clearInterval(auto); auto = null; }
+    function stop() { stopped = true; pause(); }
+    ['pointerdown', 'touchstart', 'wheel', 'mouseenter'].forEach(function (ev) { box.addEventListener(ev, stop, { passive: true }); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { visible = es[0].isIntersecting; visible ? setTimeout(start, box.dataset.shotsDelay || 0) : pause(); }, { threshold: 0.5 }).observe(box);
+    } else { visible = true; start(); }
   });
+  // offset the second slider so they don't flip at the same moment
+  var all = document.querySelectorAll('[data-shots]'); if (all[1]) all[1].dataset.shotsDelay = 1750;
 })();
 </script>
 
