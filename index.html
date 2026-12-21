@@ -452,7 +452,7 @@
   .tier-card.pro .pro-link:hover { text-decoration: underline; }
   .tier-card.pro .tier-shot { position: relative; }
   .pro-play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; border: 2px solid #ffd24a; background: rgba(5,5,5,0.72); color: #ffd24a; font-size: 1.5rem; line-height: 1; cursor: pointer; display: none; align-items: center; justify-content: center; padding-left: 4px; }
-  .tier-card.pro.needs-tap .pro-play { display: flex; }
+  .tier-card.pro .pro-play { display: none !important; }
   #pro-demo::-webkit-media-controls, #pro-demo::-webkit-media-controls-start-playback-button, #pro-demo::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }
   @media (max-width: 999px) {
     .tier-card.pro { padding: 22px 18px; }
@@ -1569,7 +1569,9 @@
     if (p && p.catch) p.catch(function () { card.classList.add('needs-tap'); });
   }
   v.addEventListener('playing', function () { card.classList.remove('needs-tap'); });
-  card.querySelector('.pro-play').addEventListener('click', function () { v.muted = true; v.play(); });
+  v.parentNode.addEventListener('click', function () { v.muted = true; v.play(); });
+  function onTouch() { if (v.paused) { v.muted = true; v.play(); } }
+  document.addEventListener('touchstart', onTouch, { passive: true, once: true });
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) tryPlay(); else v.pause(); });
