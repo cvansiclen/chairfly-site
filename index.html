@@ -434,6 +434,29 @@
   .tier-card.glass .tier-tag { color: rgba(246,244,239,0.55); }
   .tier-card.glass li { color: rgba(246,244,239,0.78); }
 
+  /* ---------- PRO CARD (black and Pro gold, like /pro) ---------- */
+  .tier-card.pro {
+    background: #050505;
+    color: var(--paper);
+    border-color: #ffd24a;
+  }
+  .tier-card.pro h3 { color: var(--paper); }
+  .tier-card.pro h3 b { color: #ffd24a; }
+  .tier-card.pro .tier-tag { color: #ffd24a; }
+  .tier-card.pro .tier-price { color: #ffd24a; }
+  .tier-card.pro li { color: rgba(246,244,239,0.82); }
+  .tier-card.pro li::before { background: #ffd24a; }
+  .tier-card.pro .tier-shot video { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .tier-card.pro .pro-note { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: #8b8b8b; margin-top: 2px; }
+  .tier-card.pro .pro-link { display: inline-block; margin-top: 18px; color: #ffd24a; font-weight: 600; text-decoration: none; }
+  .tier-card.pro .pro-link:hover { text-decoration: underline; }
+  @media (min-width: 821px) {
+    .tier-card.pro { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 28px; align-items: center; }
+    .tier-card.pro .tier-shot { margin: -26px 0 -26px -24px; border-radius: var(--radius) 0 0 var(--radius); grid-row: 1 / span 6; align-self: stretch; aspect-ratio: auto; min-height: 100%; }
+    .tier-card.pro .tier-shot video { min-height: 100%; }
+    .tier-card.pro > :not(.tier-shot) { grid-column: 2; }
+  }
+
   .whatitis-copy p + p { margin-top: 14px; }
   .whatitis-copy { color: var(--ink-soft); font-size: 1.02rem; max-width: 62ch; margin-bottom: 30px; }
 
@@ -1040,6 +1063,22 @@
             <li>RNAV approaches: LNAV &amp; LNAV+VNAV</li>
             <li>ATC clearances spoken out loud</li>
           </ul>
+        </div>
+        <div class="tier-card pro">
+          <div class="tier-shot"><video src="screens/pro-demo.mp4" poster="screens/pro-demo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ChairFly Pro: searching KLAX, picking an RNAV approach and flying it with the plate open"></video></div>
+          <p class="tier-tag">7-Day Free Trial</p>
+          <h3>ChairFly <b>Pro</b></h3>
+          <p class="tier-price">$9.99/mo</p>
+          <p class="pro-note">A subscription inside the ChairFly app. 7-day free trial, then $9.99/month. Cancel anytime.</p>
+          <ul>
+            <li>Everything in Glass Cockpit</li>
+            <li>Published FAA approaches at airports across the US</li>
+            <li>The official plate, one tap away mid-flight</li>
+            <li>A leaderboard for every approach, and send your score to a friend</li>
+            <li>Plates downloaded per airport, kept offline</li>
+            <li>Updated every 28-day FAA cycle</li>
+          </ul>
+          <a class="pro-link" href="/pro">See everything in Pro &rarr;</a>
         </div>
       </div>
     </div>
