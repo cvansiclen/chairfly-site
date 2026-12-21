@@ -450,7 +450,14 @@
   .tier-card.pro .pro-note { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: #8b8b8b; margin-top: 2px; }
   .tier-card.pro .pro-link { display: inline-block; margin-top: 18px; color: #ffd24a; font-weight: 600; text-decoration: none; }
   .tier-card.pro .pro-link:hover { text-decoration: underline; }
-  @media (min-width: 821px) {
+  .tier-card.pro .tier-shot { position: relative; }
+  .pro-play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; border: 2px solid #ffd24a; background: rgba(5,5,5,0.72); color: #ffd24a; font-size: 1.5rem; line-height: 1; cursor: pointer; display: none; align-items: center; justify-content: center; padding-left: 4px; }
+  .tier-card.pro.needs-tap .pro-play { display: flex; }
+  @media (max-width: 999px) {
+    .tier-card.pro { padding: 22px 18px; }
+    .tier-card.pro .tier-shot { margin: -22px -18px 18px; }
+  }
+  @media (min-width: 1000px) {
     .tier-card.pro { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 28px; align-items: center; }
     .tier-card.pro .tier-shot { margin: -26px 0 -26px -24px; border-radius: var(--radius) 0 0 var(--radius); grid-row: 1 / span 6; align-self: stretch; aspect-ratio: auto; min-height: 100%; }
     .tier-card.pro .tier-shot video { min-height: 100%; }
@@ -1065,7 +1072,7 @@
           </ul>
         </div>
         <div class="tier-card pro">
-          <div class="tier-shot"><video src="screens/pro-demo.mp4" poster="screens/pro-demo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ChairFly Pro: searching KLAX, picking an RNAV approach and flying it with the plate open"></video></div>
+          <div class="tier-shot"><video id="pro-demo" src="screens/pro-demo.mp4" poster="screens/pro-demo.jpg" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" aria-label="ChairFly Pro: searching KLAX, picking an RNAV approach and flying it with the plate open"></video><button type="button" class="pro-play" aria-label="Play the ChairFly Pro demo">&#9654;</button></div>
           <p class="tier-tag">7-Day Free Trial</p>
           <h3>ChairFly <b>Pro</b></h3>
           <p class="tier-price">$9.99/mo</p>
@@ -1548,6 +1555,25 @@
     es.forEach(function (e) { if (e.isIntersecting) { band.classList.add('go'); io.disconnect(); } });
   }, { threshold: 0.5 });
   io.observe(band);
+})();
+</script>
+<script>
+(function () {
+  var v = document.getElementById('pro-demo');
+  if (!v) return;
+  var card = v.closest('.tier-card');
+  v.muted = true; v.defaultMuted = true; v.setAttribute('muted', '');
+  function tryPlay() {
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { card.classList.add('needs-tap'); });
+  }
+  v.addEventListener('playing', function () { card.classList.remove('needs-tap'); });
+  card.querySelector('.pro-play').addEventListener('click', function () { v.muted = true; v.play(); });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) tryPlay(); else v.pause(); });
+    }, { threshold: 0.25 }).observe(v);
+  } else { tryPlay(); }
 })();
 </script>
 </body>
