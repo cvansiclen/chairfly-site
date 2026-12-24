@@ -1,4 +1,12 @@
 {
- "count": 0,
- "items": []
+ "count": 1,
+ "items": [
+  {
+   "apt": "TISX",
+   "name": "ILS OR LOC RWY 10",
+   "builtFrom": "7C",
+   "plateNow": "8",
+   "amdtDate": "12/24/2026"
+  }
+ ]
 }
